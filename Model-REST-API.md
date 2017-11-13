@@ -152,7 +152,7 @@ Schema of the REST-API response for the parsed Style-, Shape- and Diagram-DSL.
   "name": "String",
   "placings": [
     {
-      "positionDistance": "Int",
+      "positionDistance": "Integer",
       "positionOffset": "Double",
       "shape": {
         "curveHeight": "Integer",
