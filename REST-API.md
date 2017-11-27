@@ -9,93 +9,95 @@ Schema of the REST-API response for the parsed Style-DSL.
 ```json
 {
   "code": "String",
-  "model": {
-    "allowedHighlighting": {
-      "color": "String",
-      "gradient": {
-        "horizontal": "Boolean",
-        "area": [
-          {
-            "offset": "Integer",
-            "color": "String",
-          }
-        ],
-      }
-    },
-    "background": {
-      "color": "String",
-      "gradient": {
-        "horizontal": "Boolean",
-        "area": [
-          {
-            "offset": "Integer",
-            "color": "String",
-          }
-        ],
-      }
-    },
-    "fontBold": "Boolean",
-    "fontColor": {
-      "transparent": "Boolean",
-      "color": "String",
-      "gradient": {
-        "horizontal": "Boolean",
-        "area": [
-          {
-            "offset": "Integer",
-            "color": "String",
-          }
-        ],
-      }
-    },
-    "fontItalic": "Boolean",
-    "fontName": "String",
-    "fontSize": "Integer",
-    "lineColor": {
-      "transparent": "Boolean",
-      "color": "String",
-    },
-    "lineStyle": "String",
-    "lineWidth": "Integer",
-    "name": "String",
-    "multiselectedHighlighting": {
-      "color": "String",
-      "gradient": {
-        "horizontal": "Boolean",
-        "area": [
-          {
-            "offset": "Integer",
-            "color": "String",
-          }
-        ],
-      }
-    },
-    "selectedHighlighting": {
-      "color": "String",
-      "gradient": {
-        "horizontal": "Boolean",
-        "area": [
-          {
-            "offset": "Integer",
-            "color": "String",
-          }
-        ],
-      }
-    },
-    "transparency": "Double",
-    "unallowedHighlighting": {
-      "color": "String",
-      "gradient": {
-        "horizontal": "Boolean",
-        "area": [
-          {
-            "offset": "Integer",
-            "color": "String",
-          }
-        ],
-      }
-    },
-  }
+  "styles": [
+    {
+      "allowedHighlighting": {
+        "color": "String",
+        "gradient": {
+          "horizontal": "Boolean",
+          "area": [
+            {
+              "offset": "Integer",
+              "color": "String",
+            }
+          ],
+        }
+      },
+      "background": {
+        "color": "String",
+        "gradient": {
+          "horizontal": "Boolean",
+          "area": [
+            {
+              "offset": "Integer",
+              "color": "String",
+            }
+          ],
+        }
+      },
+      "fontBold": "Boolean",
+      "fontColor": {
+        "transparent": "Boolean",
+        "color": "String",
+        "gradient": {
+          "horizontal": "Boolean",
+          "area": [
+            {
+              "offset": "Integer",
+              "color": "String",
+            }
+          ],
+        }
+      },
+      "fontItalic": "Boolean",
+      "fontName": "String",
+      "fontSize": "Integer",
+      "lineColor": {
+        "transparent": "Boolean",
+        "color": "String",
+      },
+      "lineStyle": "String",
+      "lineWidth": "Integer",
+      "name": "String",
+      "multiselectedHighlighting": {
+        "color": "String",
+        "gradient": {
+          "horizontal": "Boolean",
+          "area": [
+            {
+              "offset": "Integer",
+              "color": "String",
+            }
+          ],
+        }
+      },
+      "selectedHighlighting": {
+        "color": "String",
+        "gradient": {
+          "horizontal": "Boolean",
+          "area": [
+            {
+              "offset": "Integer",
+              "color": "String",
+            }
+          ],
+        }
+      },
+      "transparency": "Double",
+      "unallowedHighlighting": {
+        "color": "String",
+        "gradient": {
+          "horizontal": "Boolean",
+          "area": [
+            {
+              "offset": "Integer",
+              "color": "String",
+            }
+          ],
+        }
+      },
+    }
+  ]
 }
 ```
 
