@@ -35,9 +35,8 @@ Schema of the REST-API response for the parsed Style-DSL.
           ],
         }
       },
-      "fontBold": "Boolean",
-      "fontColor": {
-        "transparent": "Boolean",
+      "font": {
+        "bold": "Boolean",
         "color": "String",
         "gradient": {
           "horizontal": "Boolean",
@@ -47,11 +46,12 @@ Schema of the REST-API response for the parsed Style-DSL.
               "color": "String",
             }
           ],
-        }
+        },
+        "italic": "Boolean",
+        "name": "String",
+        "size": "Integer",
+        "transparent": "Boolean",
       },
-      "fontItalic": "Boolean",
-      "fontName": "String",
-      "fontSize": "Integer",
       "lineColor": {
         "transparent": "Boolean",
         "color": "String",
