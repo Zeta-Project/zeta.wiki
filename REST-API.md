@@ -52,12 +52,12 @@ Schema of the REST-API response for the parsed Style-DSL.
         "size": "Integer",
         "transparent": "Boolean",
       },
-      "lineColor": {
-        "transparent": "Boolean",
+      "line": {
         "color": "String",
+        "style": "String",
+        "transparent": "Boolean",
+        "width": "Integer",
       },
-      "lineStyle": "String",
-      "lineWidth": "Integer",
       "name": "String",
       "multiselectedHighlighting": {
         "color": "String",
