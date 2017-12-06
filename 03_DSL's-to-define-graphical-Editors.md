@@ -9,15 +9,15 @@ The Style DSL is used for to present and design elements like CSS.
 ![Style_DSL_Example](https://github.com/Zeta-Project/zeta/blob/master/api/style_dsl_example_wiki.png)
 ```
 style corperateStyle {
-  background -color:red
-  line -color: blue
-  line -width: 4
-  line -style: dash
-  font -name: Arial
-  font -color: white
-  font -size: 16
-  font -italic: false
-  font -bold: false
+  background-color:red
+  line-color = blue
+  line-width = 4
+  line-style = dash
+  font-name = Arial
+  font-color = white
+  font-size = 16
+  font-italic = false
+  font-bold = false
 }
 ```
 ### Example with all defined Elements
