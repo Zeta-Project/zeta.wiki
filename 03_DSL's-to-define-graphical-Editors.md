@@ -1,10 +1,10 @@
 ## General
-Zeta defines three different textual DSL to enable a graphical modeling language.
+Zeta defines three different textual DSLs to enable a graphical modeling language.
 ## Style DSL
-The Style DSL is used for to present and design elements like CSS.
+The Style DSL is used for the design of elements like CSS.
 * A defined Style can inherit from one or more other Styles.
-* The attribute "description" is required (can also be an empty string). 
-* Colors can be defined as hex-code (#ff0000) or as color-name (red).
+* The attribute **description** is required (can also be an empty string). 
+* Colors can be defined as hex-code (e.g. #ff0000) or as color-name (e.g. red).
 ### Example with Image
 ![Style_DSL_Example](https://github.com/Zeta-Project/zeta/blob/master/api/style_dsl_example_wiki.png)
 ```
@@ -20,9 +20,9 @@ style corperateStyle {
   font-bold = false
 }
 ```
-### Example with all defined Elements
+### Example with all supported attributes inlcuding Style inheritance
 ```
-style X extends Y {
+style X extends Y, Z {
   description = "Style for a connection between an interface and its implementing class"
   transparency = 1.0
   background-color = #ffffff
