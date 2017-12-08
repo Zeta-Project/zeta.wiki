@@ -1,3 +1,5 @@
+## Zeta-Wiki
+
 ### Getting started
 
 1. [Installation Guide](https://github.com/Zeta-Project/zeta/wiki/02_Getting-Started)
