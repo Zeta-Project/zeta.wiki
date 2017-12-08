@@ -10,3 +10,7 @@
 
 1. [DSL to define graphical Editors](https://github.com/Zeta-Project/zeta/wiki/DSL's-to-define-graphical-Editors)
 2. [Rest Api](https://github.com/Zeta-Project/zeta/wiki/REST-API)
+
+### Development
+
+1. [Linter rules](https://github.com/Zeta-Project/zeta/wiki/Linter-Rules)
