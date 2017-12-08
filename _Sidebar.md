@@ -1,0 +1,8 @@
+### Getting started
+
+1. [Installation Guide](https://github.com/Zeta-Project/zeta/wiki/02_Getting-Started)
+
+### Dokumentation
+
+1. [DSL to define graphical Editors](https://github.com/Zeta-Project/zeta/wiki/DSL's-to-define-graphical-Editors)
+2. [Rest Api](https://github.com/Zeta-Project/zeta/wiki/REST-API)
