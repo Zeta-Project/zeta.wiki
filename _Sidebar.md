@@ -9,6 +9,9 @@
 ### Dokumentation
 
 1. [DSL to define graphical Editors](https://github.com/Zeta-Project/zeta/wiki/DSL's-to-define-graphical-Editors)
+   * [Style DSL](https://github.com/Zeta-Project/zeta/wiki/DSL's-to-define-graphical-Editors#style-dsl)
+   * [Shape DSL](https://github.com/Zeta-Project/zeta/wiki/DSL's-to-define-graphical-Editors#shape-dsl)
+   * [Diagram DSL](https://github.com/Zeta-Project/zeta/wiki/DSL's-to-define-graphical-Editors#diagram-dsl)
 2. [Rest Api](https://github.com/Zeta-Project/zeta/wiki/REST-API)
 
 ### Development
