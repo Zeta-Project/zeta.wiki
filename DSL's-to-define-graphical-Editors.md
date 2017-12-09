@@ -5,6 +5,7 @@ The Style DSL is used for the design of elements like CSS.
 * A defined Style can inherit from one or more other Styles.
 * The attribute **description** is required (can also be an empty string). 
 * Colors can be defined as hex-code (e.g. #ff0000) or as color-name (e.g. red).
+
 ### Example with Image
 ![Style_DSL_Example](https://github.com/Zeta-Project/zeta/blob/master/api/style_dsl_example_wiki.png)
 ```
@@ -39,5 +40,25 @@ style X extends Y, Z {
   gradient-area-offset = 2.0
 }
 ```
+### Attribute-Table
+| Attribute | Type |
+| ------------- |:-------------:|
+| description | String |
+| transparency | Double |
+| background-color | Color |
+| line-color | Color |
+| line-style | String |
+| line-width | Int |
+| font-color | Color |
+| font-name | String |
+| font-size | Int |
+| font-bold | Boolean |
+| font-italic | Boolean |
+| gradient-orientation | String |
+| gradient-area-color | Color |
+| gradient-area-offset | Double |
+
+*Color = javafx.scene.paint.Color
+
 ## Shape DSL
 ## Diagram DSL
