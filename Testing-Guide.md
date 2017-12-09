@@ -1,2 +1,2 @@
-# Testing Guide
-## Rules for tesing
+## Conveentions
+## Best Practices 
