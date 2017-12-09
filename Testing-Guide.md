@@ -1,2 +1,2 @@
-## Conveentions
+## Conventions
 ## Best Practices 
