@@ -11,5 +11,6 @@ Now click on the gear symbol to import the codeStyle.xml to import the Scheme.
 _Detailed instructions can be found here:_<br>
 https://www.jetbrains.com/help/idea/copying-code-style-settings.html
 
-_Note:_
-It is possible to configure the CodeStyle only for the project.
+_Note:_<br>
+It is possible to configure the CodeStyle only for the project.<br>
+Click on the gear symbol and copy to project.
