@@ -18,4 +18,5 @@
 ### Development
 
 1. [Linter rules](https://github.com/Zeta-Project/zeta/wiki/Linter-Rules)
-1. [Testing Guide](https://github.com/Zeta-Project/zeta/wiki/Testing-Guide)
+2. [Codestyle](https://github.com/Zeta-Project/zeta/wiki/Codestyle)
+3. [Testing Guide](https://github.com/Zeta-Project/zeta/wiki/Testing-Guide)
