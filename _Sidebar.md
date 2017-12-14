@@ -4,7 +4,7 @@
 
 ### Getting started
 
-1. [Installation Guide](https://github.com/Zeta-Project/zeta/wiki/Getting-Started#installation)
+1. [Installation Guide](https://github.com/Zeta-Project/zeta/wiki/Installation)
 2. [Docker](https://github.com/Zeta-Project/zeta/wiki/Getting-Started#docker)
 
 ### Dokumentation
