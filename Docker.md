@@ -1,0 +1,40 @@
+You can install and run Zeta fully automised via  docker-compose and also necessary for generator. This is the prefered way on Linux. First you have to install docker with docker-compose:
+
+1. Install [docker](https://docs.docker.com/engine/installation/linux/) (tested with Docker version 1.12.3]
+2. [Manage Docker as a non-root user](https://docs.docker.com/engine/installation/linux/linux-postinstall/)
+3. Install [docker-compose](https://docs.docker.com/compose/install/)
+
+After installation you have to checkout this repository on your local system.
+
+### Services
+
+List of docker-compose services:
+
+- **images** Build generator images
+- **api** Webpage, Auth, REST API,..
+- **mongodb** NoSQL database
+- **webapp** Webapplication for generators
+
+### Getting Started
+
+First all docker images need to be build.
+```sh
+docker-compose up images
+```
+
+To start all services simply run the below command.
+
+```sh
+docker-compose up -d api
+```
+
+On first run this can take up to 30min (thx to SBT). After this time Zeta is available via [http://localhost:9000](http://localhost:9000)
+
+## Create a Generator
+Two steps are required to create a generator.
+
+1. **Create a Docker Image**
+First you need to create a docker image for the execution of a generator. A few examples can be found in the [images](./api/images/generator) directory. An example how to build an image can be found in [createDockerImages.sh](/api/createDockerImages.sh), which is primarly used by the images service (docker-compose).
+
+2. **Make the Docker Image available**
+After an image was created we need to create a document in the database which link to the docker image. The created document will make the previous created docker image available for users.
