@@ -6,6 +6,9 @@
 
 Schema of the REST-API response for the parsed Style-DSL.
 
+<details>
+<summary>Definition:</summary>
+
 ```json
 {
   "code": "String",
@@ -100,10 +103,14 @@ Schema of the REST-API response for the parsed Style-DSL.
   ]
 }
 ```
+</details>
 
 ## GET: /rest/v1/meta-models/:metaModelId/shape
 
 Schema of the REST-API response for the parsed Shape-DSL.
+
+<details>
+<summary>Definition:</summary>
 
 ```json
 {
@@ -192,10 +199,14 @@ Schema of the REST-API response for the parsed Shape-DSL.
   ]
 }
 ```
+</details>
 
 ## GET: /rest/v1/meta-models/:metaModelId/diagram
 
 Schema of the REST-API response for the parsed Diagram-DSL.
+
+<details>
+<summary>Definition:</summary>
 
 ```json
 {
@@ -249,3 +260,4 @@ Schema of the REST-API response for the parsed Diagram-DSL.
   }
 }
 ```
+</details>
