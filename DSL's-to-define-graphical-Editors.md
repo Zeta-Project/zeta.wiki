@@ -7,7 +7,7 @@ The Style DSL is used for the design of elements like CSS.
 * Colors can be defined as hex-code (e.g. #ff0000) or as color-name (e.g. red).
 
 ### Example with Image
-![Style_DSL_Example](https://github.com/Zeta-Project/zeta/blob/master/api/style_dsl_example_wiki.png)
+![Style_DSL_Example](https://github.com/Zeta-Project/zeta/blob/master/api/wiki/style_dsl_example_wiki.png)
 ```
 style corperateStyle {
   background-color = red
