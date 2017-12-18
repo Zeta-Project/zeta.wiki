@@ -3,9 +3,14 @@ Zeta defines three different textual DSLs to enable a graphical modeling languag
 
 ## Shape
 
+The shape is one element in shape DSL and is described with:
+
 `shape <identifier> { [<sizeMin>] [<sizeMax>] [<resizing>] [<geometricFigure>] [<anchors>] }`
 
+The identifier is a string without a whitespace.
+
 Example with all attributes:
+(all attributes are described later)
 ```
 shape SimpleLine {
   sizeMin(width:10, height:15)
@@ -84,7 +89,7 @@ anchors {
 
 A line has two points.
 
-`line { point point }`
+`line { <point> <point> }`
 
 Example with all attributes:
 ```
@@ -98,15 +103,14 @@ line {
 
 A polyline has two or more points.
 
-`polyline { point point [...point] }`
+`polyline { <point> <point> [...<point>] }`
 
 Example with all attributes:
 ```
 polyline {
   point(x:1, y:4, curveBefore:1, curveAfter:1)
-  point(x:1, y:4, curveBefore:1, curveAfter:1)
-  point(x:1, y:4, curveBefore:1, curveAfter:1)
-  ...
+  point(x:2, y:4, curveBefore:1, curveAfter:1)
+  point(x:1, y:6, curveBefore:1, curveAfter:1)
 }
 ```
 
@@ -114,22 +118,23 @@ polyline {
 
 A polygon must have two or more points (and can contain other elements??).
 
-`polygon { point point [...point] }`
+`polygon { <point> <point> [...<point>] }`
 
 Example with all attributes:
 ```
 polygon {
   point(x:1, y:4, curveBefore:1, curveAfter:1)
-  point(x:1, y:4, curveBefore:1, curveAfter:1)
-  point(x:1, y:4, curveBefore:1, curveAfter:1)
-  ...
+  point(x:4, y:3, curveBefore:1, curveAfter:1)
+  point(x:1, y:2, curveBefore:1, curveAfter:1)
 }
 ```
 
 
 ### Rectangle
 
-`rectangle { [position] size [curve] [compartment] [geometricFigure] }`
+The curve attribute gives rounded corners to this rectangle. All corners has the same curve (see curve attribute).
+
+`rectangle { [<position>] <size> [<curve>] [<compartment>] [<geometricFigure>] }`
 
 Example with all attributes:
 ```
@@ -154,7 +159,7 @@ rectangle {
 
 ### Ellipse
 
-`ellipse { [position] size [compartment] [geometricFigure] }`
+`ellipse { [<position>] <size> [<compartment>] [<geometricFigure>] }`
 
 Example with all attributes:
 ```
@@ -178,7 +183,7 @@ ellipse {
 
 ### Textfield
 
-`textfield { identifier [position] size [align] }`
+`textfield { identifier: <string> [<position>] <size> [<align>] }`
 
 Example with all attributes:
 ```
@@ -192,7 +197,7 @@ textfield {
 
 ## Compartment
 
-`compartment { identifier [layout] [spacing] [margin] [stretching] [resizing] }`
+`compartment { identifier: <string> [<layout>] [<spacing>] [<margin>] [<stretching>] [<resizing>] }`
 
 Example with all attributes:
 ```
