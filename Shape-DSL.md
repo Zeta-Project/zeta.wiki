@@ -25,12 +25,15 @@ shape SimpleLine {
 #### point
 
 `point(x: <integer>, y: <integer>)`
+
 `point(x: <integer>, y: <integer>, curveBefore: <integer>, curveAfter: <integer>)`
 
 #### size
 
 `sizeMin(width: <integer>, height: <integer>)`
+
 `sizeMax(width: <integer>, height: <integer>)`
+
 `size(width: <integer>, height: <integer>)`
 
 #### position
@@ -47,6 +50,7 @@ Predefined:
 #### anchors
 
 `anchors { <position> [...<position>] }`
+
 The position element could be absolute, relative or predefined in this context.
 
 Example with all attributes:
@@ -76,6 +80,7 @@ anchors {
 ### Line
 
 A line has two points.
+
 `line { point point }`
 
 Example with all attributes:
@@ -89,6 +94,7 @@ line {
 ### Polyline
 
 A polyline has two or more points.
+
 `polyline { point point [...point] }`
 
 Example with all attributes:
@@ -104,6 +110,7 @@ polyline {
 ### Polygon
 
 A polygon must have two or more points (and can contain other elements??).
+
 `polygon { point point [...point] }`
 
 Example with all attributes:
