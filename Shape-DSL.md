@@ -1,0 +1,200 @@
+## Shape
+
+`shape <identifier> { [<sizeMin>] [<sizeMax>] [<resizing>] [<geometricFigure>] [<anchors>] }`
+
+Example with all attributes:
+```
+shape SimpleLine {
+  sizeMin(width:10, height:15)
+  sizeMax(width:20, height:25)
+  resizing(horizontal: true, vertical: false, proportional: true)
+  line {
+    point(x:1, y:4)
+    point(x:3, y:5)
+  }
+  anchors {
+    position(x:3, y:4)
+    position(xoffset:3, y: 10)
+    position(predefined:(corner))
+  }
+}
+```
+
+### Attributes
+
+#### point
+
+`point(x: <integer>, y: <integer>)`
+`point(x: <integer>, y: <integer>, curveBefore: <integer>, curveAfter: <integer>)`
+
+#### size
+
+`sizeMin(width: <integer>, height: <integer>)`
+`sizeMax(width: <integer>, height: <integer>)`
+`size(width: <integer>, height: <integer>)`
+
+#### position
+
+Absolute:
+`position(x: <integer>, y: <integer>)`
+
+Relative:
+`position(xoffset: <integer>, y: <integer>)`
+
+Predefined:
+`position(predefined: corner|center|edges)`
+
+#### anchors
+
+`anchors { <position> [...<position>] }`
+The position element could be absolute, relative or predefined in this context.
+
+Example with all attributes:
+```
+anchors {
+  position(x:3, y:4)
+  position(xoffset:3, y: 10)
+  position(predefined:(corner))
+}
+```
+
+#### resizing
+
+`resizing(horizontal: <boolean>, vertical: <boolean>, proportional: <boolean>)`
+
+#### curve
+
+`curve(width: <integer>, height: <integer>)`
+
+#### align
+
+`align(horizontal: <right|center|left>, vertical: <top|middle|bottom>)`
+
+
+## Geometric Figures
+
+### Line
+
+A line has two points.
+`line { point point }`
+
+Example with all attributes:
+```
+line {
+  point(x:1, y:4)
+  point(x:3, y:5)
+}
+```
+
+### Polyline
+
+A polyline has two or more points.
+`polyline { point point [...point] }`
+
+Example with all attributes:
+```
+polyline {
+  point(x:1, y:4, curveBefore:1, curveAfter:1)
+  point(x:1, y:4, curveBefore:1, curveAfter:1)
+  point(x:1, y:4, curveBefore:1, curveAfter:1)
+  ...
+}
+```
+
+### Polygon
+
+A polygon must have two or more points (and can contain other elements??).
+`polygon { point point [...point] }`
+
+Example with all attributes:
+```
+polygon {
+  point(x:1, y:4, curveBefore:1, curveAfter:1)
+  point(x:1, y:4, curveBefore:1, curveAfter:1)
+  point(x:1, y:4, curveBefore:1, curveAfter:1)
+  ...
+}
+```
+
+
+### Rectangle
+
+`rectangle { [position] size [curve] [compartment] [geometricFigure] }`
+
+Example with all attributes:
+```
+rectangle {
+  position(x:3, y:4)
+  size(width:10, height:15)
+  curve(width:3, height:10)
+  compartment {
+    identifier: id
+    layout(fixed)
+    spacing: 2
+    margin: 4
+    stretching(horizontal: true, vertical: false)
+    resizing: true
+  }
+  line {
+    point(x:1, y:4)
+    point(x:3, y:5)
+  }
+}
+```
+
+### Ellipse
+
+`ellipse { [position] size [compartment] [geometricFigure] }`
+
+Example with all attributes:
+```
+ellipse {
+  position(x:3, y:4)
+  size(width:10, height:15)
+  compartment {
+    identifier: id
+    layout(fixed)
+    spacing: 2
+    margin: 4
+    stretching(horizontal: true, vertical: false)
+    resizing: true
+  }
+  line {
+    point(x:1, y:4)
+    point(x:3, y:5)
+  }
+}
+```
+
+### Textfield
+
+`textfield { identifier [position] size [align] }`
+
+Example with all attributes:
+```
+textfield {
+  identifier: id
+  position(x:3, y:4)
+  size(width:10, height:15)
+  align(horizontal: right, vertical: middle)
+}
+```
+
+## Compartment
+
+`compartment { identifier [layout] [spacing] [margin] [stretching] [resizing] }`
+
+Example with all attributes:
+```
+compartment {
+  identifier: id
+  layout(fixed)
+  spacing: 2
+  margin: 4
+  stretching(horizontal: true, vertical: false)
+  resizing: true
+}
+```
+
+
+## Connections
