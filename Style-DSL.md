@@ -1,5 +1,6 @@
 ## General
 Zeta defines three different textual DSLs to enable a graphical modeling language.
+
 ## Style DSL
 The Style DSL is used for the design of elements like CSS.
 * A defined Style can inherit from one or more other Styles.
@@ -59,6 +60,3 @@ style X extends Y, Z {
 | gradient-area-offset | Double |
 
 *Color = javafx.scene.paint.Color
-
-## Shape DSL
-## Diagram DSL
