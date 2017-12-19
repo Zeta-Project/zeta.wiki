@@ -10,6 +10,9 @@ A diagram is described with:
 diagram <identifier> for <identifier> (style:<identifier>){ [<node>] | [<edge>] }
 ```
 *The style in diagram is optional
+
+***
+
 ### Node
 The Node is one element in diagram DSL and is described with:
 ```
@@ -28,6 +31,8 @@ node <identifier> for <identifier> (style:<identifier>){ [<nodeAttributes>] }
 **container**
 
 'container:<String>'
+
+***
 
 ### Edge
 The Edge is one element in diagram DSL and is described with:
