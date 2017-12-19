@@ -7,7 +7,7 @@ The Style DSL is used for the design of elements like CSS.
 * The attribute **description** is required (can also be an empty string). 
 * Colors can be defined as hex-code (e.g. #ff0000) or as color-name (e.g. red).
 
-The Style is described with:
+A Style is described with:
 ```
 Style <identifier> extends <identifier,identifier> { [Attributes] }
 ```
