@@ -1,5 +1,5 @@
 ## General
-Zeta defines three different textual DSLs to enable a graphical modeling language.
+Zeta defines three different textual DSLs to enable a graphical modeling language.<br>
 The Style is described with:
 ```
 Style <identifier> extends <identifier,identifier> { [Attributes] }
