@@ -1,5 +1,28 @@
 ## General
 Zeta defines three different textual DSLs to enable a graphical modeling language.
+The Style is described with:
+```
+Style <identifier> extends <identifier,identifier> { [Attributes] }
+```
+### Attributes
+| Attribute | Type |
+| ------------- |:-------------:|
+| description | String |
+| transparency | Double |
+| background-color | Color |
+| line-color | Color |
+| line-style | String |
+| line-width | Int |
+| font-color | Color |
+| font-name | String |
+| font-size | Int |
+| font-bold | Boolean |
+| font-italic | Boolean |
+| gradient-orientation | String |
+| gradient-area-color | Color |
+| gradient-area-offset | Double |
+
+*Color = javafx.scene.paint.Color
 
 ## Style DSL
 The Style DSL is used for the design of elements like CSS.
@@ -41,22 +64,3 @@ style X extends Y, Z {
   gradient-area-offset = 2.0
 }
 ```
-### Attribute-Table
-| Attribute | Type |
-| ------------- |:-------------:|
-| description | String |
-| transparency | Double |
-| background-color | Color |
-| line-color | Color |
-| line-style | String |
-| line-width | Int |
-| font-color | Color |
-| font-name | String |
-| font-size | Int |
-| font-bold | Boolean |
-| font-italic | Boolean |
-| gradient-orientation | String |
-| gradient-area-color | Color |
-| gradient-area-offset | Double |
-
-*Color = javafx.scene.paint.Color
