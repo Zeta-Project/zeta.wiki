@@ -13,6 +13,26 @@ diagram <identifier> for <identifier> (style:<identifier>){ [<node>] | [<edge>] 
 
 ***
 
+Example with all attributes: (all attributes are described later)
+```
+diagram MetamodelDiagram for Metamodel (style:X)  {
+ node classNode for MetaClass {
+  shape: classShape
+  palette: Class;
+ }
+ node inClassNode for MetaInterface {
+  shape: interfaceShape
+  palette: Interface;
+ }
+ edge BaseClassRealization for BaseClassRealization {
+  connection : realization
+  from : MetaClass
+  to : MetaInterface
+  palette : realizationConnection;
+ }
+}
+```
+
 ### Node
 The Node is one element in diagram DSL and is described with:
 ```
@@ -30,7 +50,7 @@ node <identifier> for <identifier> (style:<identifier>){ [<nodeAttributes>] }
 
 **container**
 
-'container:<String>'
+'container:<String>' ???
 
 ***
 
@@ -67,4 +87,4 @@ val:
 
 **container**
 
-`container:<String>`
+`container:<String>` ???
