@@ -1,5 +1,12 @@
 ## General
 Zeta defines three different textual DSLs to enable a graphical modeling language.<br>
+
+## Style DSL
+The Style DSL is used for the design of elements like CSS.
+* A defined Style can inherit from one or more other Styles.
+* The attribute **description** is required (can also be an empty string). 
+* Colors can be defined as hex-code (e.g. #ff0000) or as color-name (e.g. red).
+
 The Style is described with:
 ```
 Style <identifier> extends <identifier,identifier> { [Attributes] }
@@ -23,12 +30,6 @@ Style <identifier> extends <identifier,identifier> { [Attributes] }
 | gradient-area-offset | Double |
 
 *Color = javafx.scene.paint.Color
-
-## Style DSL
-The Style DSL is used for the design of elements like CSS.
-* A defined Style can inherit from one or more other Styles.
-* The attribute **description** is required (can also be an empty string). 
-* Colors can be defined as hex-code (e.g. #ff0000) or as color-name (e.g. red).
 
 ### Example with Image
 ![Style_DSL_Example](https://github.com/Zeta-Project/zeta/blob/master/api/wiki/style_dsl_example_wiki.png)
