@@ -5,7 +5,7 @@ Zeta defines three different textual DSLs to enable a graphical modeling languag
 
 The shape is one element in shape DSL and is described with:
 
-`shape <identifier> { [<sizeMin>] [<sizeMax>] [<resizing>] [<geometricFigure>] [<anchors>] }`
+`shape <identifier> [style <style>] { [<sizeMin>] [<sizeMax>] [<resizing>] [<geometricFigure>] [<anchors>] }`
 
 The identifier is a string without a whitespace.
 
@@ -89,11 +89,11 @@ anchors {
 
 A line has two points.
 
-`line { <point> <point> }`
+`line [(style: <style>)] { <point> <point> }`
 
 Example with all attributes:
 ```
-line {
+line (style: A) {
   point(x:1, y:4)
   point(x:3, y:5)
 }
@@ -103,11 +103,11 @@ line {
 
 A polyline has two or more points.
 
-`polyline { <point> <point> [...<point>] }`
+`polyline [(style: <style>)] { <point> <point> [...<point>] }`
 
 Example with all attributes:
 ```
-polyline {
+polyline (style: A) {
   point(x:1, y:4, curveBefore:1, curveAfter:1)
   point(x:2, y:4, curveBefore:1, curveAfter:1)
   point(x:1, y:6, curveBefore:1, curveAfter:1)
@@ -118,11 +118,11 @@ polyline {
 
 A polygon must have two or more points (and can contain other elements??).
 
-`polygon { <point> <point> [...<point>] }`
+`polygon [(style: <style>)] { <point> <point> [...<point>] }`
 
 Example with all attributes:
 ```
-polygon {
+polygon (style: A) {
   point(x:1, y:4, curveBefore:1, curveAfter:1)
   point(x:4, y:3, curveBefore:1, curveAfter:1)
   point(x:1, y:2, curveBefore:1, curveAfter:1)
@@ -134,11 +134,11 @@ polygon {
 
 The curve attribute gives rounded corners to this rectangle. All corners has the same curve (see curve attribute).
 
-`rectangle { [<position>] <size> [<curve>] [<compartment>] [<geometricFigure>] }`
+`rectangle [(style: <style>)] { [<position>] <size> [<curve>] [<compartment>] [<geometricFigure>] }`
 
 Example with all attributes:
 ```
-rectangle {
+rectangle (style: A) {
   position(x:3, y:4)
   size(width:10, height:15)
   curve(width:3, height:10)
@@ -159,11 +159,11 @@ rectangle {
 
 ### Ellipse
 
-`ellipse { [<position>] <size> [<compartment>] [<geometricFigure>] }`
+`ellipse [(style: <style>)] { [<position>] <size> [<compartment>] [<geometricFigure>] }`
 
 Example with all attributes:
 ```
-ellipse {
+ellipse (style: A) {
   position(x:3, y:4)
   size(width:10, height:15)
   compartment {
@@ -183,11 +183,11 @@ ellipse {
 
 ### Textfield
 
-`textfield { identifier: <string> [<position>] <size> [<align>] }`
+`textfield [(style: <style>)] { identifier: <string> [<position>] <size> [<align>] }`
 
 Example with all attributes:
 ```
-textfield {
+textfield (style: A) {
   identifier: id
   position(x:3, y:4)
   size(width:10, height:15)
