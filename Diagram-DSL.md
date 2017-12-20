@@ -65,7 +65,7 @@ edge <identifier> for <identifier> (style:<identifier>){ [<edgeAttributes>] }
 
 `connection:<identifier> ([properties])`
 
-**properties**
+**properties** ???
 
 var:
 `var:<identifier> -> <identifier>`
