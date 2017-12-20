@@ -105,6 +105,39 @@ Schema of the REST-API response for the parsed Style-DSL.
 ```
 </details>
 
+<details>
+<summary>Example:</summary>
+
+```json
+{
+  "code": "style Y {\n  description = \"Style for a connection between an interface and its implementing class\"\n  transparency = 1.0\n  background-color = white\n  line-color = black\n  line-style = dash\n  line-width = 1\n  font-color = black\n  font-name = Helvetica\n  font-size = 20\n  font-bold = true\n  font-italic = true\n  gradient-orientation = vertical\n  gradient-area-color = black\n  gradient-area-offset = 2.0\n}",
+  "styles": [
+    {
+      "background": {
+        "color": "#FFFFFF",
+      },
+      "font": {
+        "bold": true,
+        "color": "#000000",
+        "italic": true,
+        "name": "Helvetica",
+        "size": 20,
+        "transparent": "Boolean",
+      },
+      "line": {
+        "color": "#000000",
+        "style": "DASH",
+        "transparent": false,
+        "width": 1,
+      },
+      "name": "Y",
+      "transparency": 1.0,
+    }
+  ]
+}
+```
+</details>
+
 ## GET: /rest/v1/meta-models/:metaModelId/shape
 
 Schema of the REST-API response for the parsed Shape-DSL.
