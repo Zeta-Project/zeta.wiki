@@ -52,6 +52,9 @@ Absolute:
 Relative:
 `position(xoffset: <integer>, y: <integer>)`
 
+???:
+`position(offset: <double>)`
+
 Predefined:
 `position(predefined: corner|center|edges)`
 
@@ -213,3 +216,29 @@ compartment {
 
 
 ## Connections
+A connection is the second element in shape DSL and is described with:
+
+`connection <identifier> [style <style>] { <connectionType> [...<placing>] }`
+
+The identifier is a string without a whitespace.
+
+The connection type is described with:
+`connection-type: freeform|manhattan`
+
+The placing has a position attribute (see attributes) and a geometric figure or a shape element:
+`{ <position> <geometricFigure>|<shape> }`
+
+Example with all attributes:
+```
+connection Aggregation style X {
+  placing style A {
+    position (offset=1.0)
+    polygon {
+      point(x=0,y=0)
+      point(x=-20,y=10)
+      point(x=-40,y=0)
+      point(x=-20,y=-10)
+    }
+  }
+}
+```
