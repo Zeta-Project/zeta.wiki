@@ -7,7 +7,7 @@ It includes nodes and edges that link the meta-model to its graphical components
 
 A diagram is described with:
 ```
-diagram <identifier> for <identifier> (style:<identifier>){ [<node>] | [<edge>] }
+diagram <identifier> for <identifier> { [<node>] | [<edge>] }
 ```
 *The style in diagram is optional
 
