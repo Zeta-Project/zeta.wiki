@@ -105,7 +105,7 @@ node <Component> for <ConceptElement-Komponente> {
 			size(width:10, height:15)
 			textfield{
 				identifier: <klasse>.<name>
-				multiline = true
+				multiline = false
 				position(x:3, y:4)
 				size(width:10, height:15)
 				align(horizontal: right, vertical: middle)
