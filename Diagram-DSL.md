@@ -15,7 +15,7 @@ diagram <identifier> for <identifier> (style:<identifier>){ [<node>] | [<edge>] 
 
 Example with all attributes: (all attributes are described later)
 ```
-diagram MetamodelDiagram for Metamodel (style:X)  {
+diagram MetamodelDiagram for Metamodel {
  node classNode for MetaClass {
   shape: classShape
   palette: Class;
@@ -36,7 +36,7 @@ diagram MetamodelDiagram for Metamodel (style:X)  {
 ### Node
 The Node is one element in diagram DSL and is described with:
 ```
-node <identifier> for <identifier> (style:<identifier>){ [<nodeAttributes>] }
+node <identifier> for <identifier> { [<nodeAttributes>] }
 ```
 *The style in node is optional
 ### Attributes
@@ -48,30 +48,18 @@ node <identifier> for <identifier> (style:<identifier>){ [<nodeAttributes>] }
 
 `palette:<String>`
 
-**container**
-
-'container:<String>' ???
-
 ***
 
 ### Edge
 The Edge is one element in diagram DSL and is described with:
 ```
-edge <identifier> for <identifier> (style:<identifier>){ [<edgeAttributes>] }
+edge <identifier> for <identifier> { [<edgeAttributes>] }
 ```
 *The style in edge is optional
 ### Attributes
 **connection**
 
-`connection:<identifier> ([properties])`
-
-**properties** ???
-
-var:
-`var:<identifier> -> <identifier>`
-
-val:
-`val:<identifier> -> <identifier>`
+`connection:<identifier>`
 
 **from**
 
@@ -84,7 +72,3 @@ val:
 **palette**
 
 `palette:<String>`
-
-**container**
-
-`container:<String>` ???
