@@ -74,7 +74,7 @@ edge <ToKlasse> for <ConceptElement-Klasse>.<has> {
 
 
 edge <xxx> for <xxx> {
-	???
+	??? // secondary example to show that we have multiple edges per node. This is obviously not implemented
 }
 
 
