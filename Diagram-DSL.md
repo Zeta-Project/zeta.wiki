@@ -26,7 +26,6 @@ diagram MetamodelDiagram for Metamodel {
   shape: realization
   from : MetaClass
   to : MetaInterface
-  palette : realizationConnection
  }
 }
 ```
@@ -64,7 +63,3 @@ edge <identifier> for <identifier> { [<edgeAttributes>] }
 **to**
 
 `to:<identifier>`
-
-**palette**
-
-`palette:<String>`
