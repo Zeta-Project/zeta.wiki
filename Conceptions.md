@@ -38,10 +38,10 @@ node <Class_For_ClassDiagram> for <ConceptElement-Klasse> {
     position(x=3, y=4)
     size(width=10, height=15)
     textlabel {
-       identifier= <name>
-       position(x=3, y=4)
-             size(width=10, height=15)
-       align(horizontal= right, vertical= middle)
+      identifier= <name>
+      position(x=3, y=4)
+      size(width=10, height=15)
+      align(horizontal= right, vertical= middle)
     }
   }
   rectangle {
@@ -49,17 +49,17 @@ node <Class_For_ClassDiagram> for <ConceptElement-Klasse> {
     position(x=3, y=4)
     size(width=10, height=15)
     textfield{
-       identifier= <hasAttrib>.<name>
-       multiline = true
-       position(x=3, y=4)
-             size(width=10, height=15)
-       align(horizontal= right, vertical= middle)
+      identifier= <hasAttrib>.<name>
+      multiline = true
+      position(x=3, y=4)
+      size(width=10, height=15)
+      align(horizontal= right, vertical= middle)
     }
   }
 }
 
 edge <ToKlasse> for <ConceptElement-Klasse>.<has> {
-    target = <ConceptElement-Klasse>
+  target = <ConceptElement-Klasse>
   placing {
     style = B
     position (offset=1.0)
@@ -98,7 +98,7 @@ node <Component> for <ConceptElement-Komponente> {
     }
   }
   repeating {
-                editable = true
+    editable = true
     for <klasse> in <hasKlasse>
     ellipse {
       style = A
@@ -117,6 +117,5 @@ node <Component> for <ConceptElement-Komponente> {
       size(width= 10, height= 4)
     }
   }
-  
 }
 ```
