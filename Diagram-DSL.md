@@ -16,17 +16,17 @@ Example with all attributes: (all attributes are described later)
 diagram MetamodelDiagram for Metamodel {
  node classNode for MetaClass {
   shape: classShape
-  palette: Class;
+  palette: Class
  }
  node inClassNode for MetaInterface {
   shape: interfaceShape
-  palette: Interface;
+  palette: Interface
  }
  edge BaseClassRealization for BaseClassRealization {
   connection : realization
   from : MetaClass
   to : MetaInterface
-  palette : realizationConnection;
+  palette : realizationConnection
  }
 }
 ```
