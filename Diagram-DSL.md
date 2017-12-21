@@ -23,7 +23,7 @@ diagram MetamodelDiagram for Metamodel {
   palette: Interface
  }
  edge BaseClassRealization for BaseClassRealization {
-  connection : realization
+  shape: realization
   from : MetaClass
   to : MetaInterface
   palette : realizationConnection
@@ -53,9 +53,9 @@ The Edge is one element in diagram DSL and is described with:
 edge <identifier> for <identifier> { [<edgeAttributes>] }
 ```
 ### Attributes
-**connection**
+**shape**
 
-`connection:<identifier>`
+`shape:<identifier>`
 
 **from**
 
