@@ -1,6 +1,7 @@
 ## Zeta-Wiki
 
 [Wiki Home](https://github.com/Zeta-Project/zeta/wiki)
+[Concepts](https://github.com/Zeta-Project/zeta/wiki/Conceptions)
 
 ### Getting started
 
