@@ -98,6 +98,7 @@ node <Component> for <ConceptElement-Komponente> {
 		}
 	}
 	repeating {
+                editable = true
 		for <klasse> in <hasKlasse>
 		ellipse {
 			style = A
