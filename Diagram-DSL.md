@@ -9,8 +9,6 @@ A diagram is described with:
 ```
 diagram <identifier> for <identifier> { [<node>] | [<edge>] }
 ```
-*The style in diagram is optional
-
 ***
 
 Example with all attributes: (all attributes are described later)
@@ -38,7 +36,6 @@ The Node is one element in diagram DSL and is described with:
 ```
 node <identifier> for <identifier> { [<nodeAttributes>] }
 ```
-*The style in node is optional
 ### Attributes
 **shape**
 
@@ -55,7 +52,6 @@ The Edge is one element in diagram DSL and is described with:
 ```
 edge <identifier> for <identifier> { [<edgeAttributes>] }
 ```
-*The style in edge is optional
 ### Attributes
 **connection**
 
