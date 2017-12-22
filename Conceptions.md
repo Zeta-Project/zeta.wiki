@@ -1,32 +1,45 @@
+# Concept for Example
+
+![ConceptV1](https://github.com/Zeta-Project/zeta/blob/master/wiki/ConceptV1.png)
+
+# Class Diagram
+
+![KlassenDiagramV1](https://github.com/Zeta-Project/zeta/blob/master/wiki/KlassenDiagramV1.png)
+
+# Component Diagram
+
+![KomponentenV1](https://github.com/Zeta-Project/zeta/blob/master/wiki/KomponentenV1.png)
+
+
 # New Diagram - DSL
 ```
 diagram <ClassDiagram> {
   palette <Classes>{
-    <class>,
-    <enum>
+    <Class>,
+    <enum>  // this is not part of the example
   }
   palette <Abstract>{
-    <interface_standard>,
-    <abstractClass>
+    <interface_standard>,  // this is not part of the example
+    <abstractClass>  // this is not part of the example
   }
 }
 
 diagram <ComponentDiagram>{
   palette <Components>{
-    <package>,
-    <component>
+    <package>,  // this is not part of the example
+    <component> 
   }
   palette <Abstract>{
-    <interface_lolipop>
+    <interface_lolipop>  // this is not part of the example
   }
 }
 ```
 # New Shape - DSL
 ```
-node <Class_For_ClassDiagram> for <ConceptElement-Klasse> {
+node <Class> for <Klasse> {  // 'Class' is for diagram ClassDiagram; 'Klasse' is a Concept element (see Cocept)
   edges{
     <ToKlasse>,
-    <xxx>
+    <NamedReference>
   }
   
   sizeMin(width=10, height=15)
@@ -58,8 +71,8 @@ node <Class_For_ClassDiagram> for <ConceptElement-Klasse> {
   }
 }
 
-edge <ToKlasse> for <ConceptElement-Klasse>.<has> {
-  target = <ConceptElement-Klasse>
+edge <ToKlasse> for <Klasse>.<has> { // has is an association in Concept between Klasse and Klasse
+  target = <Klasse>
   placing {
     style = B
     position (offset=1.0)
@@ -73,12 +86,28 @@ edge <ToKlasse> for <ConceptElement-Klasse>.<has> {
 }
 
 
-edge <xxx> for <xxx> {
-  ??? // secondary example to show that we have multiple edges per node. This is obviously not implemented
+edge <NamedReference> for <KlassenElemente>.<ref>.<namedReference> { 'KlassenElemente', 'namedReference' are Concept elements
+  target = <has>.<KlassenElemente>
+  placing {
+    style = B
+    position (offset=0.5)
+    rectangle {
+      style = B
+      position(x=3, y=4)
+      size(width=10, height=15)
+      textfield{
+        identifier = <name> // this is the name attribute in Concept element 'namedReference'
+        multiline = false
+        position(x=3, y=4)
+        size(width=10, height=15)
+        align(horizontal= right, vertical= middle)
+      }
+    }
+  }
 }
 
 
-node <Component> for <ConceptElement-Komponente> {
+node <Component> for <Komponente> { // 'Komponente' is a Concept element
   edges {}
   
   sizeMin(width=10, height=15)
@@ -90,7 +119,7 @@ node <Component> for <ConceptElement-Komponente> {
     position(x=3, y=4)
     size(width=10, height=15)
     textfield{
-      identifier= <name>
+      identifier = <name>
       multiline = false
       position(x=3, y=4)
       size(width=10, height=15)
@@ -99,7 +128,7 @@ node <Component> for <ConceptElement-Komponente> {
   }
   repeating {
     editable = true
-    for <klasse> in <hasKlasse>
+    for <klasse> in <hasKlasse> // klasse is a variable name defined here. this has nothing to do with the element Klasse in Concept
     ellipse {
       style = A
       position(x=3, y=4)
