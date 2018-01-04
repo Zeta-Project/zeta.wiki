@@ -130,7 +130,7 @@ node <Component> for <Komponente> { // 'Komponente' is a Concept element
   }
   repeating {
     editable = true
-    for <klasse> in <hasKlasse> // klasse is a variable name defined here. this has nothing to do with the element Klasse in Concept
+    for(each=hasKlasse, as=klasse) // klasse is a variable name defined here. this has nothing to do with the element Klasse in Concept
     ellipse {
       style = A
       position(x=3, y=4)
