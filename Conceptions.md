@@ -75,7 +75,7 @@ edge <ToKlasse> for <Klasse>.<has> { // has is an association in Concept between
   target = <Klasse>
   placing {
     style = B
-    position (offset=1.0)
+    offset=1.0
     polygon {
       point(x=0,y=0)
       point(x=-20,y=10)
@@ -90,7 +90,7 @@ edge <NamedReference> for <KlassenElemente>.<ref>.<namedReference> { 'KlassenEle
   target = <has>.<KlassenElemente>
   placing {
     style = B
-    position (offset=0.5)
+    offset=0.5
     rectangle {
       style = B
       position(x=3, y=4)
