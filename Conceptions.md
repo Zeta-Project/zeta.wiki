@@ -45,7 +45,8 @@ node <Class> for <Klasse> {  // 'Class' is for diagram ClassDiagram; 'Klasse' is
   sizeMin(width=10, height=15)
   sizeMax(width=20, height=25)
   resizing(horizontal= true, vertical= false, proportional= true)
-  
+  style = X  
+
   rectangle {
     style = A
     position(x=3, y=4)
@@ -71,6 +72,7 @@ node <Class> for <Klasse> {  // 'Class' is for diagram ClassDiagram; 'Klasse' is
   }
 }
 
+// <Klasse> extends <KlassenElemente> and <has> is inherited from <KlassenElemente>
 edge <ToKlasse> for <Klasse>.<has> { // has is an association in Concept between Klasse and Klasse
   target = <Klasse>
   placing {
@@ -86,8 +88,8 @@ edge <ToKlasse> for <Klasse>.<has> { // has is an association in Concept between
 }
 
 
-edge <NamedReference> for <KlassenElemente>.<ref>.<namedReference> { 'KlassenElemente', 'namedReference' are Concept elements
-  target = <has>.<KlassenElemente>
+edge <NamedReference> for <KlassenElemente>.<ref>.<namedReference> { // 'KlassenElemente', 'namedReference' are Concept elements
+  target = /*<NamedReference>.*/<has>.<KlassenElemente>
   placing {
     style = B
     offset=0.5
