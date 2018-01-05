@@ -75,4 +75,31 @@ edge hatKindEdge for Knoten.hatKind {
     // ...
   }
 }
+node MatroschkaNode for Knoten {
+  // no edges 
+  // Node-Attributes
+  style: MatroschkaStyle
+  sizeMin(width: 10, height: 15)
+  sizeMax(width: 20, height: 25)
+  resizing(horizontal: false, vertical: false, proportional: true)
+  
+  // Geo-Models
+  rectangle {
+    style: abgerundeteEckenStyle
+	textlabel {
+	  identifier: überschrift
+	  // ...
+	}
+	repeating {
+	  for(each: hatAttribut, as: attribut)
+	  rectangle {
+	    style: abgerundeteEckenStyle
+	    textlabel {
+	      identifier: attribut.name
+		}
+		// ..
+	  }        
+	}
+  }
+}
 ```
