@@ -45,41 +45,41 @@ node KnotenNode for Knoten {
       multiline: false
       position(x: 3, y: 4)
       size(width: 10, height: 15)
-        align(horizontal: middle, vertical: middle)
+      align(horizontal: middle, vertical: middle)
+    }
+
+    compartement {
+      // ...
+      statictext {
+        text: "kennNummer = "
+        // ...
       }
+      textfield {
+	identifier: kennNummerWert
+        // ...
+      }
+    }
+
+    repeating {
+      editable: true
+      for(each: hatAttribut, as: attribut)
 
       compartement {
-        // ...
+        textfield {
+          identifier: attribut.name
+          // ...
+        }
         statictext {
-          text: "kennNummer = "
+          text: " = "
           // ...
-	}
-	textfield {
-	  identifier: kennNummerWert
+        }
+        textfield {
+          identifier: attribut.wert
           // ...
-	}
+        }
       }
-
-      repeating {
-        editable: true
-        for(each: hatAttribut, as: attribut)
-
-          compartement {
-            textfield {
-              identifier: attribut.name
-	      // ...
-            }
-            statictext {
-              text: " = "
-              // ...
-            }
-            textfield {
-              identifier: attribut.wert
-              // ...
-            }
-         }
     }
-  }
+  } 
 }
 
 edge hatKindEdge for Knoten.hatKind {
@@ -89,8 +89,10 @@ edge hatKindEdge for Knoten.hatKind {
     // ...
   }
 }
+
 node MatroschkaNode for Knoten {
-  // no edges 
+  // no edges
+ 
   // Node-Attributes
   style: MatroschkaStyle
   sizeMin(width: 10, height: 15)
@@ -100,21 +102,24 @@ node MatroschkaNode for Knoten {
   // Geo-Models
   rectangle {
     style: abgerundeteEckenStyle
-	textlabel {
-	  identifier: überschrift
-	  // ...
+    
+    textlabel {
+      identifier: überschrift
+      // ...
+    }
+    repeating {
+      editable: true
+      for(each: hatAttribut, as: attribut)
+	
+      rectangle {
+	style: abgerundeteEckenStyle
+	
+        textfield {
+          identifier: attribut.name
 	}
-	repeating {
-          editable: true
-	  for(each: hatAttribut, as: attribut)
-	  rectangle {
-	    style: abgerundeteEckenStyle
-	    textfield {
-	      identifier: attribut.name
-		}
-		// ..
-	  }        
-	}
+        // ..
+      }        
+    }
   }
 }
 ```
