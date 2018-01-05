@@ -5,6 +5,11 @@ diagram BaumDiagramm {
     KnotenNode
   }
 }
+diagram MatroschkaDiagramm {
+  palette MatroschkaElemente {
+    MatroschkaNode
+  }
+}
 ```
 
 ## Shape-DSL 2.0
