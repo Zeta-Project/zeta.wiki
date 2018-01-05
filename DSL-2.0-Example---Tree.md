@@ -1,9 +1,9 @@
 ## Diagram-DSL 2.0
 ```
 diagram BaumDiagramm {
- palette BaumElemente {
-   KnotenNode
- }
+  palette BaumElemente {
+    KnotenNode
+  }
 }
 ```
 
@@ -22,48 +22,49 @@ node KnotenNode for Knoten {
   
   // Geo-Models
   ellipse { 
-	style: BlackWhiteStyle
-	position(x: 3, y: 4)
+    style: BlackWhiteStyle
+    position(x: 3, y: 4)
     size(width: 10, height: 15)
 	
-	textfield {
-	  identifier: überschrift
-	  multiline: false
-	  position(x: 3, y: 4)
+    textfield {
+      identifier: überschrift
+      multiline: false
+      position(x: 3, y: 4)
       size(width: 10, height: 15)
-	  align(horizontal: middle, vertical: middle)
+        align(horizontal: middle, vertical: middle)
+      }
+
+      compartement {
+        // ...
+        statictext {
+          text: "kennNummer = "
+          // ...
 	}
-	
-	compartement {
-	  // ...
-	  statictext {
-	    text: "kennNummer = "
-		// ...
-	  }
-	  textfield {
-	    identifier: kennNummerWert
-		// ...
-	  }
+	textfield {
+	  identifier: kennNummerWert
+          // ...
 	}
-	
-	repeating {
-	  editable: true
-	  for(each: hatAttribut, as: attribut)
-		compartement {
-		  textfield {
-		    identifier: attribut.name
-		    // ...
-		  }
-		  statictext {
-		    text: " = "
-		    // ...
-		  }
-		  textfield {
-		    identifier: attribut.wert
-		    // ...
-		  }
-		}
-	}
+      }
+
+      repeating {
+        editable: true
+        for(each: hatAttribut, as: attribut)
+
+          compartement {
+            textfield {
+              identifier: attribut.name
+	      // ...
+            }
+            statictext {
+              text: " = "
+              // ...
+            }
+            textfield {
+              identifier: attribut.wert
+              // ...
+            }
+         }
+    }
   }
 }
 
@@ -71,7 +72,7 @@ edge hatKindEdge for Knoten.hatKind {
   target: Knoten
   placing {
     style: PfeilStyle
-	// ...
+    // ...
   }
 }
 ```
