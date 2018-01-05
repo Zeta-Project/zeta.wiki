@@ -1,8 +1,6 @@
 In the Zeta API project we use IntelliJ as favoured IDE.<br>
 Therefore we use our own CodeStyle to format the written code.
 
-## Description
-
 ## Load CodeStyle in Intellij
 Go to: File -> Settings -> Editor -> Code Sytle -> Scheme
 
