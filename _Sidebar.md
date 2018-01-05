@@ -2,6 +2,7 @@
 
 1. [Wiki Home](https://github.com/Zeta-Project/zeta/wiki). 
 2. [Concepts](https://github.com/Zeta-Project/zeta/wiki/Conceptions)
+2. [DSL 2.0 Example](https://github.com/Zeta-Project/zeta/wiki/DSL-2.0-Example---Tree)
 
 ### Getting started
 
