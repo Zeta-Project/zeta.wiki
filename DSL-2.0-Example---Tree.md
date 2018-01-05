@@ -5,7 +5,7 @@
 ### Matroschka
 
 
-## Graphical-DSL-Instance
+## Concept
 
 ## Diagram-DSL 2.0
 ```
