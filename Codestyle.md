@@ -4,7 +4,7 @@ Therefore we use our own CodeStyle to format the written code.
 ## Load CodeStyle in Intellij
 Go to: File -> Settings -> Editor -> Code Sytle -> Scheme
 
-Now click on the gear symbol to import the codeStyle.xml to import the Scheme.
+Now click on the gear symbol to import the [codeStyle.xml](https://github.com/Zeta-Project/zeta/blob/dev/api/codeStyle.xml) to import the Scheme.
 
 _Detailed instructions can be found here:_<br>
 https://www.jetbrains.com/help/idea/copying-code-style-settings.html
