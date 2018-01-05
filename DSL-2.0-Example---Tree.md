@@ -1,3 +1,10 @@
+## Diagram-DSL 2.0
+diagram BaumDiagramm {
+ palette BaumElemente {
+   KnotenNode
+ }
+}
+
 ## Shape-DSL 2.0
 ```
 node KnotenNode for Knoten {
