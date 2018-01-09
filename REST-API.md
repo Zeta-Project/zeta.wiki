@@ -11,7 +11,6 @@ Schema of the REST-API response for the parsed Style-DSL.
 
 ```json
 {
-  "code": "String",
   "styles": [
     {
       "allowedHighlighting": {
@@ -110,7 +109,6 @@ Schema of the REST-API response for the parsed Style-DSL.
 
 ```json
 {
-  "code": "style Y {\n  description = \"Style for a connection between an interface and its implementing class\"\n  transparency = 1.0\n  background-color = white\n  line-color = black\n  line-style = dash\n  line-width = 1\n  font-color = black\n  font-name = Helvetica\n  font-size = 20\n  font-bold = true\n  font-italic = true\n  gradient-orientation = vertical\n  gradient-area-color = black\n  gradient-area-offset = 2.0\n}",
   "styles": [
     {
       "background": {
@@ -147,7 +145,6 @@ Schema of the REST-API response for the parsed Shape-DSL.
 
 ```json
 {
-  "code": "String",
   "shapes": [
     {
       "elements": [
@@ -243,7 +240,6 @@ Schema of the REST-API response for the parsed Diagram-DSL.
 
 ```json
 {
-  "code": "String",
   "model": {
     "edges": [
       {
