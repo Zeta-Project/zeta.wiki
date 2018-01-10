@@ -108,13 +108,13 @@ node MatroschkaNode for Knoten {
     }
     repeating {
       editable: true
-      for(each: hatAttribut, as: attribut)
+      for(each: hatKind, as: kind)
 	
       rectangle {
 	style: abgerundeteEckenStyle
 	
         textfield {
-          identifier: attribut.name
+          identifier: kind.name
 	}
         // ...
       }        
