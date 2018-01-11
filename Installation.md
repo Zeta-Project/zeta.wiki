@@ -2,7 +2,7 @@
 
 Check out this repository. It needs to be located in an folder called **Zeta**
 
-To setup the Zeta for development mode. You need:
+To setup Zeta for development mode. You need:
 
 *  [IntelliJ Ultimate Edition.](https://www.jetbrains.com/idea/download/) This is [free for students.](https://www.jetbrains.com/student/)
 *  [MongoDB.](https://www.mongodb.com/download-center)
