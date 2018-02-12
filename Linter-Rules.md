@@ -27,7 +27,7 @@ Update attribute "enabled" in linter rule xml object:
 Add a comment to your code line:
 `// scalastyle:ignore <linter-rule-name>`
 
-#### For a whole file (f.e. in tests)
+#### For a whole file (e.g. in tests)
 
 Add the following comment on top of the page:
 `// scalastyle:off`
