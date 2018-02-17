@@ -280,6 +280,209 @@ Schema of the REST-API response for the parsed Shape-DSL.
 ```
 </details>
 
+<details>
+<summary>Example:</summary>
+
+```json
+{
+  "shapes": {
+    "nodes": [
+      {
+        "name": "KnotenNode",
+        "ConceptElement": "Knoten",
+        "edgesForNode": [
+          "hatKindEdge"
+        ],
+        "size": {
+          "width": 10,
+          "height": 15,
+          "widthMax": 20,
+          "widthMin": 10,
+          "heightMax": 25,
+          "heightMin": 15
+        },
+        "svg": "SVG",
+        "style": "Style",
+        "resizing": {
+          "horizontal": false,
+          "vertical": false,
+          "proportional": true
+        },
+        "geoModels": [
+          {
+            "identifier": "ellipse",
+            "size": {
+              "width": 10,
+              "height": 15
+            },
+            "position": {
+              "x": 3,
+              "y": 4
+            },
+            "childGeoModels": [
+              {
+                "identifier": "überschrift",
+                "size": {
+                  "width": 10,
+                  "height": 15
+                },
+                "position": {
+                  "x": 3,
+                  "y": 4
+                },
+                "multiline": false,
+                "align": {
+                  "horizontal": "middle",
+                  "vertical": "middle"
+                },
+                "style": "Style",
+                "type": "textfield"
+              },
+              {
+                "identifier": "compartment",
+                "size": {
+                  "width": 10,
+                  "height": 15
+                },
+                "position": {
+                  "x": 3,
+                  "y": 4
+                },
+                "childGeoModels": [
+                  {
+                    "identifier": "StaticTextForKennNummer",
+                    "text": "kennNummer = ",
+                    "size": {
+                      "width": 10,
+                      "height": 15
+                    },
+                    "position": {
+                      "x": 3,
+                      "y": 4
+                    },
+                    "style": "Style",
+                    "type": "statictext"
+                  },
+                  {
+                    "identifier": "kennNummerWert",
+                    "size": {
+                      "width": 10,
+                      "height": 15
+                    },
+                    "position": {
+                      "x": 3,
+                      "y": 4
+                    },
+                    "multiline": false,
+                    "align": {
+                      "horizontal": "middle",
+                      "vertical": "middle"
+                    },
+                    "style": "Style",
+                    "type": "textfield"
+                  }
+                ],
+                "style": "Style",
+                "type": "compartement"
+              }
+            ],
+            "style": "BlackWhiteStyle",
+            "type": "ellipse"
+          },
+          {
+            "identifier": "String",
+            "size": {
+              "width": 10,
+              "height": 15
+            },
+            "position": {
+              "x": 3,
+              "y": 4
+            },
+            "editable": true,
+            "for": {
+              "each": "hatAttribut",
+              "as": "attribut"
+            },
+            "childGeoModels": [
+              {
+                // textfield...
+              }
+            ],
+            "style": "Style",
+            "type": "repeating"
+          }
+        ]
+      },
+      {
+        "name": "MatroschkaNode",
+        "ConceptElement": "Knoten",
+        "edgesForNode": [],
+        "size": {
+          "width": 10,
+          "height": 15,
+          "widthMax": 20,
+          "widthMin": 10,
+          "heightMax": 25,
+          "heightMin": 15
+        },
+        "svg": "SVG",
+        "style": "Style",
+        "resizing": {
+          "horizontal": false,
+          "vertical": false,
+          "proportional": true
+        },
+        "geoModels": [
+          // rectangle...
+          // repeating...
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "name": "hatKindEdge",
+        "ConceptElement": "Knoten.hatKind",
+        "target": "Knoten",
+        "placings": [
+          {
+            "style": "PfeilStyle",
+            "positionDistance": 1,
+            "positionOffset": 1.0,
+            "geoModel": {
+              "identifier": "polygonForEdge",
+              "points": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 20,
+                  "y": 10
+                },
+                {
+                  "x": 40,
+                  "y": 0
+                },
+                {
+                  "x": 20,
+                  "y": -10
+                }
+              ],
+              "style": "Style",
+              "type": "polygon"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
+
+```
+
+</details>
+
 ### Geo-Models
 
 Definition for single Geo-Models as Element in REST-API (GeoModels)
