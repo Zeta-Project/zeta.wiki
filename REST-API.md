@@ -208,6 +208,11 @@ Schema of the REST-API response for the parsed Shape-DSL.
               "each": "String",
               "as": "String"
             },
+            "childGeoModels":[
+              {
+                //example: rectangle --> textfield
+              }
+            ],
             "style": "Style",
             "type": "String"
           }
@@ -279,42 +284,132 @@ Definition for single Geo-Models as Element in REST-API (GeoModels)
 
 <details>
 <summary>Line:</summary>
+
+```json
+{
+  "identifier": "String",
+  "startPoint": {
+    "x": "Integer",
+    "y": "Integer"
+  },
+  "endPoint": {
+    "x": "Integer",
+    "y": "Integer"
+  },
+  "childGeoModels": [
+    {
+      //example: rectangle --> textfield
+    }
+  ],
+  "style": "Style",
+  "type": "line"
+}
+```
+
 </details>
 
 <details>
 <summary>Polyline:</summary>
+
+```json
+{
+  "identifier": "String",
+  "points": [
+    {
+      "x": "Integer",
+      "y": "Integer"
+    }
+  ],
+  "childGeoModels": [
+    {
+      //example: rectangle --> textfield
+    }
+  ],
+  "style": "Style",
+  "type": "polyline"
+}
+```
+
 </details>
 
 <details>
 <summary>Polygon:</summary>
+
+```json
+{
+  "identifier": "String",
+  "points": [
+    {
+      "x": "Integer",
+      "y": "Integer"
+    }
+  ],
+  "childGeoModels": [
+    {
+      //example: rectangle --> textfield
+    }
+  ],
+  "style": "Style",
+  "type": "polygon"
+}
+```
+
 </details>
 
 <details>
 <summary>Rectangle:</summary>
+
+```json
+```
+
 </details>
 
 <details>
 <summary>RoundedRectangle:</summary>
+
+```json
+```
+
 </details>
 
 <details>
 <summary>Ellipse:</summary>
+
+```json
+```
+
 </details>
 
 <details>
 <summary>Statictext:</summary>
+
+```json
+```
+
 </details>
 
 <details>
 <summary>Textfield:</summary>
+
+```json
+```
+
 </details>
 
 <details>
 <summary>Compartement:</summary>
+
+```json
+```
+
 </details>
 
 <details>
 <summary>Repeating:</summary>
+
+```json
+```
+
 </details>
 
 
