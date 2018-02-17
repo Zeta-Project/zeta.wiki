@@ -145,89 +145,131 @@ Schema of the REST-API response for the parsed Shape-DSL.
 
 ```json
 {
-  "shapes": [
-    {
-      "elements": [
-        {
-          "curveHeight": "Integer",
-          "curveWidth": "Integer",
-          "endPoint": {
-            "x": "Integer",
-            "y": "Integer",
-          },
-          "id": "String",
-          "points": [
-            {
-              "x": "Integer",
-              "y": "Integer",
-            }
-          ],
-          "position": {
-            "x": "Integer",
-            "y": "Integer",
-          },
-          "sizeHeight": "Integer",
-          "sizeWidth": "Integer",
-          "startPoint": {
-            "x": "Integer",
-            "y": "Integer",
-          },
-          "style": "Style",
-          "type": "String",
-        }
-      ],
-      "name": "String",
-      "proportional": "Boolean",
-      "sizeHeightMax": "Integer",
-      "sizeHeightMin": "Integer",
-      "sizeWidthMax": "Integer",
-      "sizeWidthMin": "Integer",
-      "stretchingHorizontal": "Boolean",
-      "stretchingVertical": "Boolean",
-      "style": "Style",
-      "svg": "String",
-    }
-  ],
-  "connections": [
-    {
-      "name": "String",
-      "placings": [
-        {
-          "positionDistance": "Integer",
-          "positionOffset": "Double",
-          "shape": {
+  "shapes": {
+    "nodes": [
+      {
+        "name": "String",
+        "ConceptElement": "String",
+        "edgesForNode": [
+          "String",
+          "String"
+        ],
+        "size": {
+          "width": "Integer",
+          "height": "Integer",
+          "widthMax": "Integer",
+          "widthMin": "Integer",
+          "heightMax": "Integer",
+          "heightMin": "Integer"
+        },
+        "svg": "String",
+        "style": "Style",
+        "resizing": {
+          "horizontal": "Boolean",
+          "vertical": "Boolean",
+          "proportional": "Boolean"
+        },
+        "GeoModels": [
+          //Geo-Models (rectangle)
+          {
             "curveHeight": "Integer",
             "curveWidth": "Integer",
             "endPoint": {
               "x": "Integer",
-              "y": "Integer",
+              "y": "Integer"
             },
-            "id": "String",
+            "identifier": "String",
             "points": [
               {
                 "x": "Integer",
-                "y": "Integer",
+                "y": "Integer"
               }
             ],
             "position": {
               "x": "Integer",
-              "y": "Integer",
+              "y": "Integer"
             },
-            "sizeHeight": "Integer",
-            "sizeWidth": "Integer",
+            "size": {
+              "width": "Integer",
+              "height": "Integer"
+            },
             "startPoint": {
               "x": "Integer",
-              "y": "Integer",
+              "y": "Integer"
+            },
+            "text": "StaticString",
+            "multiline": "Boolean",
+            "align": {
+              "horizontal": "String",
+              "vertical": "String"
+            },
+            "editable": "Boolean",
+            "for": {
+              "each": "String",
+              "as": "String"
             },
             "style": "Style",
-            "type": "String",
+            "type": "String"
+          }
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "name": "String",
+        "ConceptElement": "String",
+        "target": "String",
+        "placing": {
+          "style": "String",
+          "positionDistance": "Integer",
+          "positionOffset": "Double",
+          "GeoModel": {
+            //Geo-Model (polygon)
+            "curveHeight": "Integer",
+            "curveWidth": "Integer",
+            "endPoint": {
+              "x": "Integer",
+              "y": "Integer"
+            },
+            "identifier": "String",
+            "points": [
+              {
+                "x": "Integer",
+                "y": "Integer"
+              }
+            ],
+            "position": {
+              "x": "Integer",
+              "y": "Integer"
+            },
+            "size": {
+              "width": "Integer",
+              "height": "Integer"
+            },
+            "startPoint": {
+              "x": "Integer",
+              "y": "Integer"
+            },
+            "text": "StaticString",
+            "multiline": "Boolean",
+            "align": {
+              "horizontal": "String",
+              "vertical": "String"
+            },
+            "editable": "Boolean",
+            "for": {
+              "each": "String",
+              "as": "String"
+            },
+            "style": "Style",
+            "type": "String"
           }
         }
-      ],
-      "style": "Style",
-    }
-  ]
+      }
+    ]
+  }
 }
+
 ```
 </details>
 
