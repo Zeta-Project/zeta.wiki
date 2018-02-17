@@ -208,7 +208,7 @@ Schema of the REST-API response for the parsed Shape-DSL.
               "each": "String",
               "as": "String"
             },
-            "childGeoModels":[
+            "childGeoModels": [
               {
                 //example: rectangle --> textfield
               }
@@ -224,52 +224,54 @@ Schema of the REST-API response for the parsed Shape-DSL.
         "name": "String",
         "ConceptElement": "String",
         "target": "String",
-        "placing": {
-          "style": "String",
-          "positionDistance": "Integer",
-          "positionOffset": "Double",
-          "geoModel": {
-            //Geo-Model (polygon)
-            "curveHeight": "Integer",
-            "curveWidth": "Integer",
-            "endPoint": {
-              "x": "Integer",
-              "y": "Integer"
-            },
-            "identifier": "String",
-            "points": [
-              {
+        "placings": [
+          {
+            "style": "String",
+            "positionDistance": "Integer",
+            "positionOffset": "Double",
+            "geoModel": {
+              //Geo-Model (polygon)
+              "curveHeight": "Integer",
+              "curveWidth": "Integer",
+              "endPoint": {
                 "x": "Integer",
                 "y": "Integer"
-              }
-            ],
-            "position": {
-              "x": "Integer",
-              "y": "Integer"
-            },
-            "size": {
-              "width": "Integer",
-              "height": "Integer"
-            },
-            "startPoint": {
-              "x": "Integer",
-              "y": "Integer"
-            },
-            "text": "StaticString",
-            "multiline": "Boolean",
-            "align": {
-              "horizontal": "String",
-              "vertical": "String"
-            },
-            "editable": "Boolean",
-            "for": {
-              "each": "String",
-              "as": "String"
-            },
-            "style": "Style",
-            "type": "String"
+              },
+              "identifier": "String",
+              "points": [
+                {
+                  "x": "Integer",
+                  "y": "Integer"
+                }
+              ],
+              "position": {
+                "x": "Integer",
+                "y": "Integer"
+              },
+              "size": {
+                "width": "Integer",
+                "height": "Integer"
+              },
+              "startPoint": {
+                "x": "Integer",
+                "y": "Integer"
+              },
+              "text": "StaticString",
+              "multiline": "Boolean",
+              "align": {
+                "horizontal": "String",
+                "vertical": "String"
+              },
+              "editable": "Boolean",
+              "for": {
+                "each": "String",
+                "as": "String"
+              },
+              "style": "Style",
+              "type": "String"
+            }
           }
-        }
+        ]
       }
     ]
   }
@@ -360,6 +362,24 @@ Definition for single Geo-Models as Element in REST-API (GeoModels)
 <summary>Rectangle:</summary>
 
 ```json
+{
+  "identifier": "String",
+  "size": {
+    "width": "Integer",
+    "height": "Integer"
+  },
+  "position": {
+    "x": "Integer",
+    "y": "Integer"
+  },
+  "childGeoModels": [
+    {
+      //example: rectangle --> textfield
+    }
+  ],
+  "style": "Style",
+  "type": "rectangle"
+}
 ```
 
 </details>
@@ -368,6 +388,26 @@ Definition for single Geo-Models as Element in REST-API (GeoModels)
 <summary>RoundedRectangle:</summary>
 
 ```json
+{
+  "identifier": "String",
+  "size": {
+    "width": "Integer",
+    "height": "Integer"
+  },
+  "curveHeight": "Integer",
+  "curveWidth": "Integer",
+  "position": {
+    "x": "Integer",
+    "y": "Integer"
+  },
+  "childGeoModels": [
+    {
+      //example: rectangle --> textfield
+    }
+  ],
+  "style": "Style",
+  "type": "roundedRectangle"
+}
 ```
 
 </details>
@@ -376,6 +416,24 @@ Definition for single Geo-Models as Element in REST-API (GeoModels)
 <summary>Ellipse:</summary>
 
 ```json
+{
+  "identifier": "String",
+  "size": {
+    "width": "Integer",
+    "height": "Integer"
+  },
+  "position": {
+    "x": "Integer",
+    "y": "Integer"
+  },
+  "childGeoModels": [
+    {
+      //example: rectangle --> textfield
+    }
+  ],
+  "style": "Style",
+  "type": "ellipse"
+}
 ```
 
 </details>
@@ -384,6 +442,25 @@ Definition for single Geo-Models as Element in REST-API (GeoModels)
 <summary>Statictext:</summary>
 
 ```json
+{
+  "identifier": "String",
+  "text": "StaticString",
+  "size": {
+    "width": "Integer",
+    "height": "Integer"
+  },
+  "position": {
+    "x": "Integer",
+    "y": "Integer"
+  },
+  "childGeoModels": [
+    {
+      //example: rectangle --> textfield
+    }
+  ],
+  "style": "Style",
+  "type": "statictext"
+}
 ```
 
 </details>
@@ -392,6 +469,29 @@ Definition for single Geo-Models as Element in REST-API (GeoModels)
 <summary>Textfield:</summary>
 
 ```json
+{
+  "identifier": "String",
+  "size": {
+    "width": "Integer",
+    "height": "Integer"
+  },
+  "position": {
+    "x": "Integer",
+    "y": "Integer"
+  },
+  "multiline": "Boolean",
+  "align": {
+    "horizontal": "String",
+    "vertical": "String"
+  },
+  "childGeoModels": [
+    {
+      //example: rectangle --> textfield
+    }
+  ],
+  "style": "Style",
+  "type": "textfield"
+}
 ```
 
 </details>
@@ -400,6 +500,24 @@ Definition for single Geo-Models as Element in REST-API (GeoModels)
 <summary>Compartement:</summary>
 
 ```json
+{
+  "identifier": "String",
+  "size": {
+    "width": "Integer",
+    "height": "Integer"
+  },
+  "position": {
+    "x": "Integer",
+    "y": "Integer"
+  },
+  "childGeoModels": [
+    {
+      //example: rectangle --> textfield
+    }
+  ],
+  "style": "Style",
+  "type": "compartement"
+}
 ```
 
 </details>
@@ -408,6 +526,29 @@ Definition for single Geo-Models as Element in REST-API (GeoModels)
 <summary>Repeating:</summary>
 
 ```json
+{
+  "identifier": "String",
+  "size": {
+    "width": "Integer",
+    "height": "Integer"
+  },
+  "position": {
+    "x": "Integer",
+    "y": "Integer"
+  },
+  "editable": "Boolean",
+  "for": {
+    "each": "String",
+    "as": "String"
+  },
+  "childGeoModels": [
+    {
+      //example: rectangle --> textfield
+    }
+  ],
+  "style": "Style",
+  "type": "repeating"
+}
 ```
 
 </details>
