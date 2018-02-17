@@ -169,7 +169,7 @@ Schema of the REST-API response for the parsed Shape-DSL.
           "vertical": "Boolean",
           "proportional": "Boolean"
         },
-        "GeoModels": [
+        "geoModels": [
           //Geo-Models (rectangle)
           {
             "curveHeight": "Integer",
@@ -223,7 +223,7 @@ Schema of the REST-API response for the parsed Shape-DSL.
           "style": "String",
           "positionDistance": "Integer",
           "positionOffset": "Double",
-          "GeoModel": {
+          "geoModel": {
             //Geo-Model (polygon)
             "curveHeight": "Integer",
             "curveWidth": "Integer",
@@ -272,6 +272,51 @@ Schema of the REST-API response for the parsed Shape-DSL.
 
 ```
 </details>
+
+### Geo-Models
+
+Definition for single Geo-Models as Element in REST-API (GeoModels)
+
+<details>
+<summary>Line:</summary>
+</details>
+
+<details>
+<summary>Polyline:</summary>
+</details>
+
+<details>
+<summary>Polygon:</summary>
+</details>
+
+<details>
+<summary>Rectangle:</summary>
+</details>
+
+<details>
+<summary>RoundedRectangle:</summary>
+</details>
+
+<details>
+<summary>Ellipse:</summary>
+</details>
+
+<details>
+<summary>Statictext:</summary>
+</details>
+
+<details>
+<summary>Textfield:</summary>
+</details>
+
+<details>
+<summary>Compartement:</summary>
+</details>
+
+<details>
+<summary>Repeating:</summary>
+</details>
+
 
 ## GET: /rest/v1/meta-models/:metaModelId/diagram
 
