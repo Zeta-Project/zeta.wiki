@@ -240,53 +240,64 @@ Schema of the REST-API response for the parsed Diagram-DSL.
 
 ```json
 {
-  "model": {
-    "edges": [
-      {
-        "connection": {
+  "diagrams": [
+    {
+      "name": "String",
+      "palettes": [
+        {
           "name": "String",
-          "vals": [
-            {
-              "key": "String",
-              "value": "String",
-            }
-          ],
-          "vars": [
-            {
-              "key": "String",
-              "value": "String",
-            }
-          ],
-        },
-        "from": "MClass",
-        "mReference": "MReference",
-        "name": "String",
-        "to": "MClass",
-      }
-    ],
-    "nodes": [
-      {
-        "mClass": "MClass",
-        "name": "String",
-        "palette": "String",
-        "shape": {
+          "nodes": [
+            "String",
+            "String"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "String",
+      "palettes": [
+        {
           "name": "String",
-          "vals": [
-            {
-              "key": "String",
-              "value": "String",
-            }
-          ],
-          "vars": [
-            {
-              "key": "String",
-              "value": "String",
-            }
-          ],
-        },
-      }
-    ],
-  }
+          "nodes": [
+            "String",
+            "String"
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+</details>
+<details>
+<summary>Example:</summary>
+
+```json
+{
+  "diagrams": [
+    {
+      "name": "BaumDiagramm",
+      "palettes": [
+        {
+          "name": "BaumElemente",
+          "nodes": [
+            "KnotenNode"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MatroschkaDiagramm",
+      "palettes": [
+        {
+          "name": "MatroschkaElemente",
+          "nodes": [
+            "MatroschkaNode"
+          ]
+        }
+      ]
+    }
+  ]
 }
 ```
 </details>
