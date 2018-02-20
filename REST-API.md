@@ -690,7 +690,39 @@ Definition for single Geo-Models as Element in REST-API (GeoModels)
 
 </details>
 
+<details>
+<summary>HorizontalLayout:</summary>
 
+```json
+{
+  "childGeoModels": [
+    {
+      //example: rectangle --> textfield
+    }
+  ],
+  "style": "Style",
+  "type": "horizontalLayout"
+}
+```
+
+</details>
+
+<details>
+<summary>VerticalLayout:</summary>
+
+```json
+{
+  "childGeoModels": [
+    {
+      //example: rectangle --> textfield
+    }
+  ],
+  "style": "Style",
+  "type": "verticalLayout"
+}
+```
+
+</details>
 ## GET: /rest/v1/meta-models/:metaModelId/diagrams
 
 Schema of the REST-API response for the parsed Diagram-DSL.
