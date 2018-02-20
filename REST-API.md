@@ -721,8 +721,8 @@ Definition for single Geo-Models as Element in REST-API (GeoModels)
   "type": "verticalLayout"
 }
 ```
-
 </details>
+
 ## GET: /rest/v1/meta-models/:metaModelId/diagrams
 
 Schema of the REST-API response for the parsed Diagram-DSL.
