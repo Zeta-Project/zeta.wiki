@@ -194,9 +194,11 @@ textfield (style: A) {
   identifier: id
   position(x:3, y:4)
   size(width:10, height:15)
+  editable: true
   align(horizontal: right, vertical: middle)
 }
 ```
+A non "editable" textfield does not look like a text input but like a label.
 
 ## Compartment
 
