@@ -114,6 +114,7 @@ Schema of the REST-API response for the parsed Shape-DSL.
           "heightMax": "Integer",
           "heightMin": "Integer"
         },
+        // Future-Element
         "svg": "String",
         "style": "Style",
         "resizing": {
