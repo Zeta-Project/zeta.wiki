@@ -651,6 +651,7 @@ Definition for single Geo-Models as Element in REST-API (GeoModels)
 <summary>Compartement:</summary>
 
 ```json
+// Not implemented
 {
   "size": {
     "width": "Integer",
@@ -673,18 +674,10 @@ Definition for single Geo-Models as Element in REST-API (GeoModels)
 </details>
 
 <details>
-<summary>Repeating:</summary>
+<summary>RepeatingBox:</summary>
 
 ```json
 {
-  "size": {
-    "width": "Integer",
-    "height": "Integer"
-  },
-  "position": {
-    "x": "Integer",
-    "y": "Integer"
-  },
   "editable": "Boolean",
   "for": {
     "each": "String",
@@ -695,8 +688,7 @@ Definition for single Geo-Models as Element in REST-API (GeoModels)
       //example: rectangle --> textfield
     }
   ],
-  "style": "Style",
-  "type": "repeating"
+  "type": "repeatingBox"
 }
 ```
 
