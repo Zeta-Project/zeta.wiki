@@ -13,18 +13,6 @@ Schema of the REST-API response for the parsed Style-DSL.
 {
   "styles": [
     {
-      "allowedHighlighting": {
-        "color": "String",
-        "gradient": {
-          "horizontal": "Boolean",
-          "area": [
-            {
-              "offset": "Integer",
-              "color": "String",
-            }
-          ],
-        }
-      },
       "background": {
         "color": "String",
         "gradient": {
@@ -61,43 +49,7 @@ Schema of the REST-API response for the parsed Style-DSL.
         "width": "Integer",
       },
       "name": "String",
-      "multiselectedHighlighting": {
-        "color": "String",
-        "gradient": {
-          "horizontal": "Boolean",
-          "area": [
-            {
-              "offset": "Integer",
-              "color": "String",
-            }
-          ],
-        }
-      },
-      "selectedHighlighting": {
-        "color": "String",
-        "gradient": {
-          "horizontal": "Boolean",
-          "area": [
-            {
-              "offset": "Integer",
-              "color": "String",
-            }
-          ],
-        }
-      },
-      "transparency": "Double",
-      "unallowedHighlighting": {
-        "color": "String",
-        "gradient": {
-          "horizontal": "Boolean",
-          "area": [
-            {
-              "offset": "Integer",
-              "color": "String",
-            }
-          ],
-        }
-      },
+      "transparency": "Double"
     }
   ]
 }
