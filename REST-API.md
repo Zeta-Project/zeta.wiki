@@ -263,7 +263,6 @@ Schema of the REST-API response for the parsed Shape-DSL.
         },
         "geoModels": [
           {
-            "identifier": "ellipse",
             "size": {
               "width": 10,
               "height": 15
@@ -303,7 +302,6 @@ Schema of the REST-API response for the parsed Shape-DSL.
                 },
                 "childGeoModels": [
                   {
-                    "identifier": "StaticTextForKennNummer",
                     "text": "kennNummer = ",
                     "size": {
                       "width": 10,
@@ -343,7 +341,6 @@ Schema of the REST-API response for the parsed Shape-DSL.
             "type": "ellipse"
           },
           {
-            "identifier": "String",
             "size": {
               "width": 10,
               "height": 15
@@ -403,7 +400,6 @@ Schema of the REST-API response for the parsed Shape-DSL.
             "positionDistance": 1,
             "positionOffset": 1.0,
             "geoModel": {
-              "identifier": "polygonForEdge",
               "points": [
                 {
                   "x": 0,
