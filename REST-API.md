@@ -1,8 +1,8 @@
-* [GET: /rest/v1/meta-models/:metaModelId/style](#get-restv1meta-modelsmetamodelidstyle)
-* [GET: /rest/v1/meta-models/:metaModelId/shape](#get-restv1meta-modelsmetamodelidshape)
-* [GET: /rest/v1/meta-models/:metaModelId/diagram](#get-restv1meta-modelsmetamodeliddiagram)
+* [GET: /rest/v1/meta-models/:metaModelId/styles](#get-restv1meta-modelsmetamodelidstyle)
+* [GET: /rest/v1/meta-models/:metaModelId/shapes](#get-restv1meta-modelsmetamodelidshape)
+* [GET: /rest/v1/meta-models/:metaModelId/diagrams](#get-restv1meta-modelsmetamodeliddiagram)
 
-## GET: /rest/v1/meta-models/:metaModelId/style
+## GET: /rest/v1/meta-models/:metaModelId/styles
 
 Schema of the REST-API response for the parsed Style-DSL.
 
@@ -88,7 +88,7 @@ Schema of the REST-API response for the parsed Style-DSL.
 ```
 </details>
 
-## GET: /rest/v1/meta-models/:metaModelId/shape
+## GET: /rest/v1/meta-models/:metaModelId/shapes
 
 Schema of the REST-API response for the parsed Shape-DSL.
 
@@ -709,7 +709,7 @@ Definition for single Geo-Models as Element in REST-API (GeoModels)
 </details>
 
 
-## GET: /rest/v1/meta-models/:metaModelId/diagram
+## GET: /rest/v1/meta-models/:metaModelId/diagrams
 
 Schema of the REST-API response for the parsed Diagram-DSL.
 
