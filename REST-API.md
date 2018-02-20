@@ -445,7 +445,6 @@ Definition for single Geo-Models as Element in REST-API (GeoModels)
 
 ```json
 {
-  "identifier": "String",
   "startPoint": {
     "x": "Integer",
     "y": "Integer"
@@ -471,7 +470,6 @@ Definition for single Geo-Models as Element in REST-API (GeoModels)
 
 ```json
 {
-  "identifier": "String",
   "points": [
     {
       "x": "Integer",
@@ -495,7 +493,6 @@ Definition for single Geo-Models as Element in REST-API (GeoModels)
 
 ```json
 {
-  "identifier": "String",
   "points": [
     {
       "x": "Integer",
@@ -519,7 +516,6 @@ Definition for single Geo-Models as Element in REST-API (GeoModels)
 
 ```json
 {
-  "identifier": "String",
   "size": {
     "width": "Integer",
     "height": "Integer"
@@ -545,7 +541,6 @@ Definition for single Geo-Models as Element in REST-API (GeoModels)
 
 ```json
 {
-  "identifier": "String",
   "size": {
     "width": "Integer",
     "height": "Integer"
@@ -573,7 +568,6 @@ Definition for single Geo-Models as Element in REST-API (GeoModels)
 
 ```json
 {
-  "identifier": "String",
   "size": {
     "width": "Integer",
     "height": "Integer"
@@ -599,7 +593,6 @@ Definition for single Geo-Models as Element in REST-API (GeoModels)
 
 ```json
 {
-  "identifier": "String",
   "text": "StaticString",
   "size": {
     "width": "Integer",
@@ -635,6 +628,8 @@ Definition for single Geo-Models as Element in REST-API (GeoModels)
     "x": "Integer",
     "y": "Integer"
   },
+  // editable --> false = display textfield as label 
+  "editable": "Boolean",
   "multiline": "Boolean",
   "align": {
     "horizontal": "String",
@@ -657,7 +652,6 @@ Definition for single Geo-Models as Element in REST-API (GeoModels)
 
 ```json
 {
-  "identifier": "String",
   "size": {
     "width": "Integer",
     "height": "Integer"
@@ -683,7 +677,6 @@ Definition for single Geo-Models as Element in REST-API (GeoModels)
 
 ```json
 {
-  "identifier": "String",
   "size": {
     "width": "Integer",
     "height": "Integer"
