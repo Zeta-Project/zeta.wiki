@@ -125,8 +125,10 @@ Schema of the REST-API response for the parsed Shape-DSL.
         "geoModels": [
           //Geo-Models (rectangle)
           {
-            "curveHeight": "Integer",
-            "curveWidth": "Integer",
+            "curve": {
+              "width": "Integer",
+              "height": "Integer"
+            },
             "endPoint": {
               "x": "Integer",
               "y": "Integer"
@@ -184,8 +186,10 @@ Schema of the REST-API response for the parsed Shape-DSL.
             "positionOffset": "Double",
             "geoModel": {
               //Geo-Model (polygon)
-              "curveHeight": "Integer",
-              "curveWidth": "Integer",
+              "curve": {
+                "width": "Integer",
+                "height": "Integer"
+              },
               "endPoint": {
                 "x": "Integer",
                 "y": "Integer"
@@ -541,8 +545,10 @@ Definition for single Geo-Models as Element in REST-API (GeoModels)
     "width": "Integer",
     "height": "Integer"
   },
-  "curveHeight": "Integer",
-  "curveWidth": "Integer",
+  "curve": {
+    "width": "Integer",
+    "height": "Integer"
+  },
   "position": {
     "x": "Integer",
     "y": "Integer"
