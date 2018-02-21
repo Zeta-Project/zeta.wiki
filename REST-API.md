@@ -802,3 +802,13 @@ Schema of the REST-API response for the parsed Diagram-DSL.
 }
 ```
 </details>
+
+### Definitions for Frontend-Development
+**Structure**
+* style
+
+
+* diagram
+
+
+* shape
