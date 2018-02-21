@@ -182,8 +182,10 @@ Schema of the REST-API response for the parsed Shape-DSL.
         "placings": [
           {
             "style": "String",
-            "positionDistance": "Integer",
-            "positionOffset": "Double",
+            "position": {
+              "distance": "Integer",
+              "offset": "Double"
+            },
             "geoModel": {
               //Geo-Model (polygon)
               "curve": {
@@ -401,8 +403,10 @@ Schema of the REST-API response for the parsed Shape-DSL.
         "placings": [
           {
             "style": "PfeilStyle",
-            "positionDistance": 1,
-            "positionOffset": 1.0,
+            "position": {
+              "distance": 1,
+              "offset": 1.0
+            },
             "geoModel": {
               "points": [
                 {
