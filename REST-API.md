@@ -422,7 +422,6 @@ Schema of the REST-API response for the parsed Shape-DSL.
                   "y": -10
                 }
               ],
-              "style": "Style",
               "type": "polygon"
             }
           }
