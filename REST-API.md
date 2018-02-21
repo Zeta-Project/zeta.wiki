@@ -805,10 +805,32 @@ Schema of the REST-API response for the parsed Diagram-DSL.
 
 ### Definitions for Frontend-Development
 **Structure**
-* style
+* editor
+```
+- all JointJS (editor) specific JS-Files
+```
 
+* style
+```
+- StyleGenerator.js
+- StyleGenerator.test.js
+```
 
 * diagram
-
+```
+- DiagramGenerator.js
+- DiagrmGenerator.test.js
+```
 
 * shape
+```
+- ShapeGenerator.js
+- ShapeGenerator.test.js
+- NodeGenerator.js
+- NodeGenerator.test.js
+- EdgeGenerator.js
+- EdgeGenerator.test.js
+- GeoModelGenerator.js
+- GeoModelGenerator.test.js
+```
+Note: Move tests in a seperate directory after new implementation.
