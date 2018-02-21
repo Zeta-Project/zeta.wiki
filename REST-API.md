@@ -102,7 +102,7 @@ Schema of the REST-API response for the parsed Shape-DSL.
       {
         "name": "String",
         "conceptElement": "String",
-        "edgesForNode": [
+        "edges": [
           "String",
           "String"
         ],
@@ -243,7 +243,7 @@ Schema of the REST-API response for the parsed Shape-DSL.
       {
         "name": "KnotenNode",
         "conceptElement": "Knoten",
-        "edgesForNode": [
+        "edges": [
           "hatKindEdge"
         ],
         "size": {
@@ -367,7 +367,7 @@ Schema of the REST-API response for the parsed Shape-DSL.
       {
         "name": "MatroschkaNode",
         "conceptElement": "Knoten",
-        "edgesForNode": [],
+        "edges": [],
         "size": {
           "width": 10,
           "height": 15,
