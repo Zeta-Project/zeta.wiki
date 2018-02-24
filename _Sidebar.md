@@ -7,7 +7,8 @@
 ### Getting started
 
 1. [Installation Guide](https://github.com/Zeta-Project/zeta/wiki/Installation)
-2. [Docker](https://github.com/Zeta-Project/zeta/wiki/Docker)
+2. [Frontend-Development](https://github.com/Zeta-Project/zeta/wiki/Frontend-Development)
+3. [Docker](https://github.com/Zeta-Project/zeta/wiki/Docker)
 
 ### Dokumentation
 
