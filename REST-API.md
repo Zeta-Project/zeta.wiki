@@ -819,7 +819,7 @@ Schema of the REST-API response for the parsed Diagram-DSL.
 * diagram
 ```
 - DiagramGenerator.js
-- DiagrmGenerator.test.js
+- DiagramGenerator.test.js
 ```
 
 * shape
