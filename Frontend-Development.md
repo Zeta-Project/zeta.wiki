@@ -1,10 +1,27 @@
 # General & Frameworks
 
+All relevant files can be found in the [webapp](https://github.com/Zeta-Project/zeta/tree/master/webapp) directory.
+
+For the build management we use the Node Package Manager (npm). <br>
+All scripts and dependencies can be found in [package.json](https://github.com/Zeta-Project/zeta/blob/master/webapp/package.json).
+
+All scripts / commands can be used either in the console or with an IDE.<br>
+
+Commands can be executed in the console like this:
+```
+yarn install
+yarn test
+yarn run dev
+```
+
+For unit tests in the frontend we use [Jest](https://facebook.github.io/jest/), a lightweight framework used by facebook.
+
 # Setup
+The following items are required for development.
+* A working installation of NPM  [(Installation-Guide)](https://docs.npmjs.com/getting-started/installing-node)
+* An IDE that fully supports NPM and Jest. For example, IntelliJ or WebStorm
 
-## IDE
-
-## Debugging
-
-# Tests
+## Tests & Debugging inside the IDE (WebStorm)
+* [Debugging](https://medium.com/@OlegVaraksin/debug-javascript-code-from-webstorm-or-intellij-idea-672edf922f78)
+* [Testing (Jest-Config)](https://www.jetbrains.com/help/webstorm/run-debug-configuration-jest.html)
 
