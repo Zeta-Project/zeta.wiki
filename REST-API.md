@@ -88,6 +88,11 @@ Schema of the REST-API response for the parsed Style-DSL.
 ```
 </details>
 
+Color strings are represented as RGBA:
+```
+color: "rgba(255,255,255,0.5)"
+```
+
 ## GET: /rest/v1/meta-models/:metaModelId/shapes
 
 Schema of the REST-API response for the parsed Shape-DSL.
