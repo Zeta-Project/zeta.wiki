@@ -39,17 +39,14 @@ Schema of the REST-API response for the parsed Style-DSL.
         },
         "italic": "Boolean",
         "name": "String",
-        "size": "Integer",
-        "transparent": "Boolean",
+        "size": "Integer"
       },
       "line": {
         "color": "String",
         "style": "String",
-        "transparent": "Boolean",
-        "width": "Integer",
+        "width": "Integer"
       },
-      "name": "String",
-      "transparency": "Double"
+      "name": "String"
     }
   ]
 }
