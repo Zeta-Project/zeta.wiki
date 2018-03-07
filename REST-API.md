@@ -59,26 +59,19 @@ Schema of the REST-API response for the parsed Style-DSL.
 ```json
 {
   "styles": [
-    {
+     {
       "background": {
-        "color": "#FFFFFF",
+        "color": "rgba(255, 255, 255, 1)"
       },
       "font": {
-        "bold": true,
-        "color": "#000000",
-        "italic": true,
-        "name": "Helvetica",
-        "size": 20,
-        "transparent": "Boolean",
+        "size":20
       },
       "line": {
-        "color": "#000000",
+        "color": "rgba(0, 0, 0, 1)",
         "style": "DASH",
-        "transparent": false,
-        "width": 1,
+        "width": 1
       },
-      "name": "Y",
-      "transparency": 1.0,
+      "name": "Y"
     }
   ]
 }
