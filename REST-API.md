@@ -172,6 +172,7 @@ Schema of the REST-API response for the parsed Shape-DSL.
     "edges": [
       {
         "name": "String",
+        "style": "Style",
         "conceptElement": "String",
         "target": "String",
         "placings": [
@@ -230,7 +231,6 @@ Schema of the REST-API response for the parsed Shape-DSL.
     ]
   }
 }
-
 ```
 </details>
 
