@@ -460,7 +460,8 @@ Each Element contains a unique ID.
     }
   ],
   "style": "Style",
-  "type": "line"
+  "type": "line",
+  "id": "UniqueID"
 }
 ```
 
