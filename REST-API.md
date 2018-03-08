@@ -708,7 +708,8 @@ Each Element contains a unique ID.
       //example: rectangle --> textfield
     }
   ],
-  "type": "repeatingBox"
+  "type": "repeatingBox",
+  "id": "UniqueID"
 }
 ```
 
@@ -726,7 +727,7 @@ Each Element contains a unique ID.
   ],
   "style": "Style",
   "type": "horizontalLayout",
-"id": "UniqueID"
+  "id": "UniqueID"
 }
 ```
 
@@ -744,7 +745,7 @@ Each Element contains a unique ID.
   ],
   "style": "Style",
   "type": "verticalLayout",
-"id": "UniqueID"
+  "id": "UniqueID"
 }
 ```
 </details>
