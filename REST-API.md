@@ -492,7 +492,8 @@ Each Element contains a unique ID.
     }
   ],
   "style": "Style",
-  "type": "polyline"
+  "type": "polyline",
+  "id": "UniqueID"
 }
 ```
 
