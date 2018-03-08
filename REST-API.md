@@ -436,9 +436,10 @@ Schema of the REST-API response for the parsed Shape-DSL.
 
 </details>
 
-### Geo-Models
+### Geo-Elements
 
-Definition for single Geo-Models as Element in REST-API (GeoModels)
+Definition for single Geo-Elements in REST-API.<br>
+Each Element contains a unique ID.
 
 <details>
 <summary>Line:</summary>
