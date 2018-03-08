@@ -264,7 +264,7 @@ Schema of the REST-API response for the parsed Shape-DSL.
           "vertical": false,
           "proportional": true
         },
-        "geoModels": [
+        "geoElements": [
           {
             "size": {
               "width": 10,
@@ -274,7 +274,7 @@ Schema of the REST-API response for the parsed Shape-DSL.
               "x": 3,
               "y": 4
             },
-            "childGeoModels": [
+            "childGeoElements": [
               {
                 "identifier": "überschrift",
                 "size": {
@@ -291,7 +291,8 @@ Schema of the REST-API response for the parsed Shape-DSL.
                   "vertical": "middle"
                 },
                 "style": "Style",
-                "type": "textfield"
+                "type": "textfield",
+                "id": "UniqueID"
               },
               {
                 "identifier": "compartment",
@@ -303,7 +304,7 @@ Schema of the REST-API response for the parsed Shape-DSL.
                   "x": 3,
                   "y": 4
                 },
-                "childGeoModels": [
+                "childGeoElements": [
                   {
                     "text": "kennNummer = ",
                     "size": {
@@ -315,7 +316,8 @@ Schema of the REST-API response for the parsed Shape-DSL.
                       "y": 4
                     },
                     "style": "Style",
-                    "type": "statictext"
+                    "type": "statictext",
+                    "id": "UniqueID"
                   },
                   {
                     "identifier": "kennNummerWert",
@@ -333,15 +335,18 @@ Schema of the REST-API response for the parsed Shape-DSL.
                       "vertical": "middle"
                     },
                     "style": "Style",
-                    "type": "textfield"
+                    "type": "textfield",
+                    "id": "UniqueID"
                   }
                 ],
                 "style": "Style",
-                "type": "compartement"
+                "type": "compartement",
+                "id": "UniqueID"
               }
             ],
             "style": "BlackWhiteStyle",
-            "type": "ellipse"
+            "type": "ellipse",
+            "id": "UniqueID"
           },
           {
             "size": {
@@ -357,13 +362,14 @@ Schema of the REST-API response for the parsed Shape-DSL.
               "each": "hatAttribut",
               "as": "attribut"
             },
-            "childGeoModels": [
+            "childGeoElements": [
               {
                 // textfield...
               }
             ],
             "style": "Style",
-            "type": "repeating"
+            "type": "repeating",
+            "id": "UniqueID"
           }
         ]
       },
@@ -386,7 +392,7 @@ Schema of the REST-API response for the parsed Shape-DSL.
           "vertical": false,
           "proportional": true
         },
-        "geoModels": [
+        "geoElements": [
           // rectangle...
           // repeating...
         ]
@@ -404,7 +410,8 @@ Schema of the REST-API response for the parsed Shape-DSL.
               "distance": 1,
               "offset": 1.0
             },
-            "geoModel": {
+            "geoElement": {
+            "geoElement": {
               "points": [
                 {
                   "x": 0,
@@ -423,7 +430,8 @@ Schema of the REST-API response for the parsed Shape-DSL.
                   "y": -10
                 }
               ],
-              "type": "polygon"
+              "type": "polygon",
+              "id": "UniqueID"
             }
           }
         ]
