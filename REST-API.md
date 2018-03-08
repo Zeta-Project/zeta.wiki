@@ -462,7 +462,7 @@ Each Element contains a unique ID.
     "x": "Integer",
     "y": "Integer"
   },
-  "childGeoModels": [
+  "childGeoElements": [
     {
       //example: rectangle --> textfield
     }
@@ -486,7 +486,7 @@ Each Element contains a unique ID.
       "y": "Integer"
     }
   ],
-  "childGeoModels": [
+  "childGeoElements": [
     {
       //example: rectangle --> textfield
     }
@@ -510,7 +510,7 @@ Each Element contains a unique ID.
       "y": "Integer"
     }
   ],
-  "childGeoModels": [
+  "childGeoElements": [
     {
       //example: rectangle --> textfield
     }
@@ -536,7 +536,7 @@ Each Element contains a unique ID.
     "x": "Integer",
     "y": "Integer"
   },
-  "childGeoModels": [
+  "childGeoElements": [
     {
       //example: rectangle --> textfield
     }
@@ -566,7 +566,7 @@ Each Element contains a unique ID.
     "x": "Integer",
     "y": "Integer"
   },
-  "childGeoModels": [
+  "childGeoElements": [
     {
       //example: rectangle --> textfield
     }
@@ -592,7 +592,7 @@ Each Element contains a unique ID.
     "x": "Integer",
     "y": "Integer"
   },
-  "childGeoModels": [
+  "childGeoElements": [
     {
       //example: rectangle --> textfield
     }
@@ -619,7 +619,7 @@ Each Element contains a unique ID.
     "x": "Integer",
     "y": "Integer"
   },
-  "childGeoModels": [
+  "childGeoElements": [
     {
       //example: rectangle --> textfield
     }
@@ -653,7 +653,7 @@ Each Element contains a unique ID.
     "horizontal": "String",
     "vertical": "String"
   },
-  "childGeoModels": [
+  "childGeoElements": [
     {
       //example: rectangle --> textfield
     }
@@ -680,7 +680,7 @@ Each Element contains a unique ID.
     "x": "Integer",
     "y": "Integer"
   },
-  "childGeoModels": [
+  "childGeoElements": [
     {
       //example: rectangle --> textfield
     }
@@ -703,7 +703,7 @@ Each Element contains a unique ID.
     "each": "String",
     "as": "String"
   },
-  "childGeoModels": [
+  "childGeoElements": [
     {
       //example: rectangle --> textfield
     }
@@ -720,7 +720,7 @@ Each Element contains a unique ID.
 
 ```json
 {
-  "childGeoModels": [
+  "childGeoElements": [
     {
       //example: rectangle --> textfield
     }
@@ -738,7 +738,7 @@ Each Element contains a unique ID.
 
 ```json
 {
-  "childGeoModels": [
+  "childGeoElements": [
     {
       //example: rectangle --> textfield
     }
