@@ -516,7 +516,8 @@ Each Element contains a unique ID.
     }
   ],
   "style": "Style",
-  "type": "polygon"
+  "type": "polygon",
+  "id": "UniqueID"
 }
 ```
 
@@ -541,7 +542,8 @@ Each Element contains a unique ID.
     }
   ],
   "style": "Style",
-  "type": "rectangle"
+  "type": "rectangle",
+  "id": "UniqueID"
 }
 ```
 
@@ -570,7 +572,8 @@ Each Element contains a unique ID.
     }
   ],
   "style": "Style",
-  "type": "roundedRectangle"
+  "type": "roundedRectangle",
+  "id": "UniqueID"
 }
 ```
 
@@ -595,7 +598,8 @@ Each Element contains a unique ID.
     }
   ],
   "style": "Style",
-  "type": "ellipse"
+  "type": "ellipse",
+  "id": "UniqueID"
 }
 ```
 
@@ -621,7 +625,8 @@ Each Element contains a unique ID.
     }
   ],
   "style": "Style",
-  "type": "statictext"
+  "type": "statictext",
+  "id": "UniqueID"
 }
 ```
 
@@ -654,7 +659,8 @@ Each Element contains a unique ID.
     }
   ],
   "style": "Style",
-  "type": "textfield"
+  "type": "textfield",
+  "id": "UniqueID"
 }
 ```
 
@@ -680,7 +686,8 @@ Each Element contains a unique ID.
     }
   ],
   "style": "Style",
-  "type": "compartement"
+  "type": "compartement",
+  "id": "UniqueID"
 }
 ```
 
@@ -718,7 +725,8 @@ Each Element contains a unique ID.
     }
   ],
   "style": "Style",
-  "type": "horizontalLayout"
+  "type": "horizontalLayout",
+"id": "UniqueID"
 }
 ```
 
@@ -735,7 +743,8 @@ Each Element contains a unique ID.
     }
   ],
   "style": "Style",
-  "type": "verticalLayout"
+  "type": "verticalLayout",
+"id": "UniqueID"
 }
 ```
 </details>
