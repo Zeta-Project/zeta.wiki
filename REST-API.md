@@ -117,8 +117,8 @@ Schema of the REST-API response for the parsed Shape-DSL.
           "vertical": "Boolean",
           "proportional": "Boolean"
         },
-        "geoModels": [
-          //Geo-Models (rectangle)
+        "geoElements": [
+          //Geo-Elements (rectangle)
           {
             "curve": {
               "width": "Integer",
@@ -158,13 +158,14 @@ Schema of the REST-API response for the parsed Shape-DSL.
               "each": "String",
               "as": "String"
             },
-            "childGeoModels": [
+            "childGeoElements": [
               {
                 //example: rectangle --> textfield
               }
             ],
             "style": "Style",
-            "type": "String"
+            "type": "String",
+            "id": "UniqueID"
           }
         ]
       }
@@ -182,8 +183,8 @@ Schema of the REST-API response for the parsed Shape-DSL.
               "distance": "Integer",
               "offset": "Double"
             },
-            "geoModel": {
-              //Geo-Model (polygon)
+            "geoElement": {
+              //Geo-Element (polygon)
               "curve": {
                 "width": "Integer",
                 "height": "Integer"
@@ -223,7 +224,8 @@ Schema of the REST-API response for the parsed Shape-DSL.
                 "as": "String"
               },
               "style": "Style",
-              "type": "String"
+              "type": "String",
+              "id": "UniqueID"
             }
           }
         ]
