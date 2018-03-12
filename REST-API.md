@@ -316,7 +316,7 @@ Schema of the REST-API response for the parsed Shape-DSL.
                       "y": 4
                     },
                     "style": "Style",
-                    "type": "statictext",
+                    "type": "staticText",
                     "id": "UniqueID"
                   },
                   {
@@ -335,7 +335,7 @@ Schema of the REST-API response for the parsed Shape-DSL.
                       "vertical": "middle"
                     },
                     "style": "Style",
-                    "type": "textfield",
+                    "type": "textField",
                     "id": "UniqueID"
                   }
                 ],
