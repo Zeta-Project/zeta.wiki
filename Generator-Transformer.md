@@ -8,10 +8,10 @@ class MyTransformer() extends Transformer {
 
   def transform(entity: GraphicalDslInstance) : Future[Transformer] = {
     logger.info(s"Model : $${entity.id}")
-    entity.model.nodes.foreach { node =>
+    entity.nodes.foreach { node =>
       logger.info(node.name)
     }
-    entity.model.edges.foreach { edge =>
+    entity.edges.foreach { edge =>
       logger.info(edge.name)
     }
     Future.successful(this)
@@ -42,8 +42,8 @@ class MyTransformer() extends Transformer {
     val filename = "example.txt"
     val content =
       s"""
-        |Number of nodes : ${entity.nodeMap.size}
-        |Number of edges : ${entity.edgeMap.size}
+        |Number of nodes : ${entity.node.size}
+        |Number of edges : ${entity.edge.size}
       """.stripMargin
 
    filePersistence.create(File(entity.id, filename, content)).map { _ =>
