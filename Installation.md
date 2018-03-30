@@ -6,8 +6,8 @@ To setup Zeta for development mode. You need:
 
 *  [IntelliJ Ultimate Edition.](https://www.jetbrains.com/idea/download/) This is [free for students.](https://www.jetbrains.com/student/)
 *  [MongoDB.](https://www.mongodb.com/download-center)
-*  [NodeJs.](https://nodejs.org/en/download/) *This is legacy and will be removed in the future*
-*  yarn: `npm install -g yarn` *This is legacy and will be removed in the future*
+*  [NodeJs.](https://nodejs.org/en/download/) 
+*  yarn: `npm install -g yarn`
 
 You need to setup 3 things:
 
