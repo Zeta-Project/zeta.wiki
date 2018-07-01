@@ -9,7 +9,7 @@ The Style DSL is used for the design of elements like CSS.
 
 A style is described with:
 ```
-Style <identifier> extends <identifier,identifier> { [Attributes] }
+style <identifier> extends <identifier,identifier> { [Attributes] }
 ```
 ### Attributes
 | Attribute | Type |
