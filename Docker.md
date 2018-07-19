@@ -24,10 +24,18 @@ List of docker-compose services:
 
 ### Getting Started
 
-First all docker images need to be build.
+
+***
+_**Note:** temporarily not used!_
+
+_**Generation works without docker!**_
+
+(First all docker images need to be build.)
 ```sh
 docker-compose up images
 ```
+***
+
 
 To start all services simply run the below command.
 
