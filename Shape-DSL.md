@@ -5,7 +5,7 @@ Zeta defines three different textual DSLs to enable a graphical modeling languag
 
 The shape is one element in shape DSL and is described with:
 
-`shape <identifier> [style <style>] { [<sizeMin>] [<sizeMax>] [<resizing>] [<geometricFigure>] [<anchors>] }`
+`shape <identifier> [style <style>] { [<sizeMin>] [<sizeMax>] [<resizing>] [<geoModels>] [<anchors>] }`
 
 The identifier is a string without a whitespace.
 
@@ -22,8 +22,6 @@ shape SimpleLine {
   }
   anchors {
     position(x:3, y:4)
-    position(xoffset:3, y: 10)
-    position(predefined:(corner))
   }
 }
 ```
@@ -33,8 +31,6 @@ shape SimpleLine {
 #### point
 
 `point(x: <integer>, y: <integer>)`
-
-`point(x: <integer>, y: <integer>, curveBefore: <integer>, curveAfter: <integer>)`
 
 #### size
 
@@ -51,9 +47,6 @@ Absolute:
 
 Relative:
 `position(xoffset: <integer>, y: <integer>)`
-
-???:
-`position(offset: <double>)`
 
 Predefined:
 `position(predefined: corner|center|edges)`
@@ -92,11 +85,11 @@ anchors {
 
 A line has two points.
 
-`line [(style: <style>)] { <point> <point> }`
+`line { [<style>] <point> <point> }`
 
 Example with all attributes:
 ```
-line (style: A) {
+line {
   point(x:1, y:4)
   point(x:3, y:5)
 }
@@ -106,14 +99,14 @@ line (style: A) {
 
 A polyline has two or more points.
 
-`polyline [(style: <style>)] { <point> <point> [...<point>] }`
+`polyline { [<style>] <point> <point> [...<point>] }`
 
 Example with all attributes:
 ```
-polyline (style: A) {
-  point(x:1, y:4, curveBefore:1, curveAfter:1)
-  point(x:2, y:4, curveBefore:1, curveAfter:1)
-  point(x:1, y:6, curveBefore:1, curveAfter:1)
+polyline {
+  point(x:1, y:4)
+  point(x:2, y:4)
+  point(x:1, y:6)
 }
 ```
 
@@ -121,14 +114,14 @@ polyline (style: A) {
 
 A polygon must have two or more points (and can contain other elements??).
 
-`polygon [(style: <style>)] { <point> <point> [...<point>] }`
+`polygon { [<style>] <point> <point> [...<point>] }`
 
 Example with all attributes:
 ```
-polygon (style: A) {
-  point(x:1, y:4, curveBefore:1, curveAfter:1)
-  point(x:4, y:3, curveBefore:1, curveAfter:1)
-  point(x:1, y:2, curveBefore:1, curveAfter:1)
+polygon {
+  point(x:1, y:4)
+  point(x:4, y:3)
+  point(x:1, y:2)
 }
 ```
 
@@ -137,22 +130,13 @@ polygon (style: A) {
 
 The curve attribute gives rounded corners to this rectangle. All corners has the same curve (see curve attribute).
 
-`rectangle [(style: <style>)] { [<position>] <size> [<curve>] [<compartment>] [<geometricFigure>] }`
+`rectangle { [<style>] [<position>] <size> [<curve>] [<compartment>] [<geometricFigure>] }`
 
 Example with all attributes:
 ```
 rectangle (style: A) {
   position(x:3, y:4)
   size(width:10, height:15)
-  curve(width:3, height:10)
-  compartment {
-    identifier: id
-    layout(fixed)
-    spacing: 2
-    margin: 4
-    stretching(horizontal: true, vertical: false)
-    resizing: true
-  }
   line {
     point(x:1, y:4)
     point(x:3, y:5)
@@ -162,21 +146,13 @@ rectangle (style: A) {
 
 ### Ellipse
 
-`ellipse [(style: <style>)] { [<position>] <size> [<compartment>] [<geometricFigure>] }`
+`ellipse { [<style>] [<position>] <size> [<compartment>] [<geometricFigure>] }`
 
 Example with all attributes:
 ```
-ellipse (style: A) {
+ellipse {
   position(x:3, y:4)
   size(width:10, height:15)
-  compartment {
-    identifier: id
-    layout(fixed)
-    spacing: 2
-    margin: 4
-    stretching(horizontal: true, vertical: false)
-    resizing: true
-  }
   line {
     point(x:1, y:4)
     point(x:3, y:5)
@@ -186,11 +162,11 @@ ellipse (style: A) {
 
 ### Textfield
 
-`textfield [(style: <style>)] { identifier: <string> [<position>] <size> [<align>] }`
+`textfield  { [<style>] identifier: <string> [<position>] <size> [<align>] }`
 
 Example with all attributes:
 ```
-textfield (style: A) {
+textfield  {
   identifier: id
   position(x:3, y:4)
   size(width:10, height:15)
@@ -200,47 +176,3 @@ textfield (style: A) {
 ```
 A non "editable" textfield does not look like a text input but like a label.
 
-## Compartment
-
-`compartment { identifier: <string> [<layout>] [<spacing>] [<margin>] [<stretching>] [<resizing>] }`
-
-Example with all attributes:
-```
-compartment {
-  identifier: id
-  layout(fixed)
-  spacing: 2
-  margin: 4
-  stretching(horizontal: true, vertical: false)
-  resizing: true
-}
-```
-
-
-## Connections
-A connection is the second element in shape DSL and is described with:
-
-`connection <identifier> [style <style>] { <connectionType> [...<placing>] }`
-
-The identifier is a string without a whitespace.
-
-The connection type is described with:
-`connection-type: freeform|manhattan`
-
-The placing has a position attribute (see attributes) and a geometric figure or a shape element:
-`{ <position> <geometricFigure>|<shape> }`
-
-Example with all attributes:
-```
-connection Aggregation style X {
-  placing style A {
-    position (offset=1.0)
-    polygon {
-      point(x=0,y=0)
-      point(x=-20,y=10)
-      point(x=-40,y=0)
-      point(x=-20,y=-10)
-    }
-  }
-}
-```
