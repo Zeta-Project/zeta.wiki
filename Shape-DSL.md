@@ -3,27 +3,55 @@ Zeta defines three different textual DSLs to enable a graphical modeling languag
 
 ## Shape
 
-The shape is one element in shape DSL and is described with:
+The DSL shape can consist of edge elements, nodes elements or a combination of both. 
 
-`shape <identifier> [style <style>] { [<sizeMin>] [<sizeMax>] [<resizing>] [<geoModels>] [<anchors>] }`
+An node is described with:
+
+`<node> <identifier> for <conceptElement> {  [<style>] [<sizeMin>] [<sizeMax>] [<resizing>] [<geoModels>] [<anchors>] }`
+
+An edge is described with:
+
+`<edge> <identifier> for <conceptConnection> {  [<style>] <target>  [...<placing>] }`
+
 
 The identifier is a string without a whitespace.
 
-Example with all attributes:
+Example node with edge:
 (all attributes are described later)
 ```
-shape SimpleLine {
-  sizeMin(width:10, height:15)
-  sizeMax(width:20, height:25)
-  resizing(horizontal: true, vertical: false, proportional: true)
-  line {
-    point(x:1, y:4)
-    point(x:3, y:5)
+
+node classNode for Klasse {
+  edges { 
+      aggregation
   }
-  anchors {
-    position(x:3, y:4)
+  sizeMin(width: 200, height: 400)
+  sizeMax(width: 200, height: 400)
+  resizing(horizontal: false, vertical: false, proportional: true)
+  rectangle {
+    size(width: 200, height: 50)
+    position(x: 0, y: 50)
+      textfield {
+      position(x: 0, y: 0)
+        identifier: text1
+        size(width: 10, height: 40)
+        editable: true
+      }
   }
 }
+
+edge aggregation for Klasse.Aggregation {
+    target: Klasse
+    placing {
+        offset: 1.0
+        polygon {
+            point(x: 0, y: 0)
+            point(x: -20, y: 10)
+            point(x: -40, y: 0)
+            point(x: -20, y: -10)
+        }
+    }
+}
+
 ```
 
 ### Attributes
@@ -79,7 +107,7 @@ anchors {
 `align(horizontal: <right|center|left>, vertical: <top|middle|bottom>)`
 
 
-## Geometric Figures
+## Geometric Models
 
 ### Line
 
