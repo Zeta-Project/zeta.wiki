@@ -162,7 +162,8 @@ The curve attribute gives rounded corners to this rectangle. All corners has the
 
 Example with all attributes:
 ```
-rectangle (style: A) {
+rectangle  {
+  style: None
   position(x:3, y:4)
   size(width:10, height:15)
   line {
@@ -203,4 +204,39 @@ textfield  {
 }
 ```
 A non "editable" textfield does not look like a text input but like a label.
+
+### Repeatingbox 
+
+
+
+`repeatingBox{ <editable> <for> [<geometricFigure>] }`
+
+An repeatingbox can repeat geomodels.
+
+#### Attention, this geomodel is fully implemented, but is not supported by the currently used Jointjs version.
+
+Example with all attributes:
+
+```
+repeatingBox {
+    editable: true
+    for(each: hasMap, as: keyValuePair)
+    
+    rectangle {
+      ...
+      textfield {
+        ...
+        identifier: keyValuePair.key
+      }
+      statictext {
+          textBody: “=”
+      }
+      textfield {
+        ...
+        identifier: keyValuePair.value
+      }
+    }
+  }
+}
+```
 
