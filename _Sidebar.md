@@ -1,15 +1,18 @@
-## Zeta-Wiki
-
-1. [Wiki Home](https://github.com/Zeta-Project/zeta/wiki). 
-2. [Concepts](https://github.com/Zeta-Project/zeta/wiki/Conceptions)
-3. [DSL 2.0 Example](https://github.com/Zeta-Project/zeta/wiki/DSL-2.0-Example---Tree)
+# Zeta-Wiki
+### 1. Basic information
+###### 1.1 [Wiki Home](https://github.com/Zeta-Project/zeta/wiki).
+###### 1.2 [Technologys](https://github.com/Zeta-Project/yzeta/wiki/Zeta-Technologys)
+###### 1.3 [Architecture](https://github.com/Zeta-Project/yzeta/wiki/Zeta-Architecture)
 
 ### Getting started
+###### 2.1 [Installation Guide](https://github.com/Zeta-Project/zeta/wiki/Installation)
+###### 2.2 [Frontend-Development](https://github.com/Zeta-Project/zeta/wiki/Frontend-Development)
+###### 2.3 [Docker](https://github.com/Zeta-Project/zeta/wiki/Docker) 
+###### 2.4 [Install on Server](https://github.com/Zeta-Project/zeta/wiki/Install-on-Server)
 
-1. [Installation Guide](https://github.com/Zeta-Project/zeta/wiki/Installation)
-2. [Frontend-Development](https://github.com/Zeta-Project/zeta/wiki/Frontend-Development)
-3. [Docker](https://github.com/Zeta-Project/zeta/wiki/Docker)
-4. [Install on Server](https://github.com/Zeta-Project/zeta/wiki/Install-on-Server)
+[Concepts](https://github.com/Zeta-Project/zeta/wiki/Conceptions)
+[DSL 2.0 Example](https://github.com/Zeta-Project/zeta/wiki/DSL-2.0-Example---Tree)
+
 
 ### Dokumentation
 
