@@ -8,4 +8,4 @@ Model-driven generation of graphical editors. The goal is to generate simulation
 
 ### What you can find in this wiki
 
-In this wiki you will find documentations of the DSLs and other parts of the program as well as introductions to the work on this project.
+In this wiki you will find documentations of the DSLs and other parts of the program as well as introductions to the work on this project. 
