@@ -11,7 +11,7 @@ In this wiki you will find an explanation of how the development system is set u
 
 ##### The first section contains **basic informations** about Zeta.
 * **Wiki Home** - _There you are_
-* **Technologys** - _A collection of a short descriptions of the technologies used_
+* **[Technologys](https://github.com/Zeta-Project/zeta/wiki/Technologies)** - _A collection of a short descriptions of the technologies used_
 * **Architecture** - _An overview of the architecture of Zeta_
 
 ##### Next, the **Developer Guide** describes how set up the System
