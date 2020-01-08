@@ -9,24 +9,23 @@ In this wiki you will find an explanation of how the development system is set u
 
 ### Table of Content
 
-The first section contains **basic informations** about Zeta.
-* **Wiki Home** - There you are
-* **Technologys** - A collection of a short descriptions of the technologies used.
-* **Architecture** - An overview of the architecture of Zeta.   
+##### The first section contains **basic informations** about Zeta.
+* **Wiki Home** - _There you are_
+* **Technologys** - _A collection of a short descriptions of the technologies used_
+* **Architecture** - _An overview of the architecture of Zeta_
 
-Next, the **Developer Guide** describes how set up the System
-* **Development Environment** - How to setup the local developer mode
-* **Setup local via Docker** - How to install and run Zeta fully automised via docker
-* **Setup on Server via Docker** - How to install and run Zeta fully on a Server automised via docker
-* **Guidelines** - Some Rules and Guidelines for Developing
+##### Next, the **Developer Guide** describes how set up the System
+* **Development Environment** - _How to setup the local developer mode_
+* **Setup local via Docker** - _How to install and run Zeta fully automised via docker_
+* **Setup on Server via Docker** - _How to install and run Zeta fully on a Server automised via docker_
+* **Guidelines** - _Some Rules and Guidelines for Developing_
 
-In the futher **Documentation** you can finde a general explanation of how Zeta works and a descriptions of the relationships and the components.
-* **Conceptions**
-* **DSL Example**
-* **Textual DSLs**
-* * **Style** 
-* * **Shape**
-* * **Diagram**
-* **Rest API**
-* **Exporter for Graphical DSL Instance**
-* **Generator Transformer**
+##### In the futher **Documentation** you can finde a general explanation of how Zeta works and a descriptions of the relationships and the components.
+* **Textual DSLs** - _Description of the textual DSLs_
+* * **Style** - _Defines layouts and design features of elements_
+* * **Shape** - _Required for the definition of forms_
+* * **Diagram** - _The very sufficient base DSL_
+* **Examples** - _Examples that were built from the diagram and the Shape DSL_
+* **Rest API** - _Explanation of the offerd rest API_
+* **Exporter for Graphical DSL Instance** - _Description of the data schema of the transfer between back- and frontend_
+* **Generator Transformer** - _Description of the Generator Transformer_
