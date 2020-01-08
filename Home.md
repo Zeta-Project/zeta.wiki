@@ -10,9 +10,9 @@ In this wiki you will find an explanation of how the development system is set u
 ### Table of Content
 
 ##### The first section contains **basic informations** about Zeta.
-* **Wiki Home** - _There you are_
+* **[Wiki Home](https://github.com/Zeta-Project/zeta/wiki)** - _There you are_
 * **[Technologys](https://github.com/Zeta-Project/zeta/wiki/Technologies)** - _A collection of a short descriptions of the technologies used_
-* **Architecture** - _An overview of the architecture of Zeta_
+* **[Zeta Architecture](https://github.com/Zeta-Project/zeta/wiki/Zeta-Architecture)** - _An overview of the architecture of Zeta_
 
 ##### Next, the **Developer Guide** describes how set up the System
 * **Development Environment** - _How to setup the local developer mode_
