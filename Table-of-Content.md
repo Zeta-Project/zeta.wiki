@@ -2,7 +2,7 @@
 * **[Wiki Home](https://github.com/Zeta-Project/zeta/wiki)** - _There you are_
 * **[Zeta Architecture](https://github.com/Zeta-Project/zeta/wiki/Zeta-Architecture)** - _An overview of the architecture of Zeta_
 * **[Technologys](https://github.com/Zeta-Project/zeta/wiki/Technologies)** - _A collection of a short descriptions of the technologies used_
-* **[yFiles](https://github.com/Zeta-Project/zeta/wiki/yFiles)** _extensive class libraries for high-quality diagramming_
+* **[yFiles](https://github.com/Zeta-Project/zeta/wiki/yFiles)** - _An extensive class libraries for high-quality diagramming_
 
 
 ##### Next, the **Developer Guide** describes how set up the System
