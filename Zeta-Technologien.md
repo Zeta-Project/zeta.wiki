@@ -1,12 +1,12 @@
 Folgend werden die in Zeta verwendeten Technologien erklärt und eingeordnet. [English Version](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys-EN)
 
-* [(Ace/Brace)](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#ace-editor-brace)
-* [Webpack](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#webpack)
-* [Node.js](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#nodejs)
-* [NPM](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#npm)
-* [Yarn](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Yarn)
-* [Bower](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Bower)
-* [Polymer](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Polymer)
+* [(Ace/Brace)](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologien#ace-editor-brace)
+* [Webpack](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologien#webpack)
+* [Node.js](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologien#nodejs)
+* [NPM](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologien#npm)
+* [Yarn](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologien#Yarn)
+* [Bower](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologien#Bower)
+* [Polymer](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologien#Polymer)
 * Docker
 
 ## Ace-Editor (Brace)
