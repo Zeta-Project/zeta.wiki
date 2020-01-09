@@ -9,6 +9,7 @@
 * **[Development Environment](https://github.com/Zeta-Project/zeta/wiki/Installation)** - _How to setup the local developer mode_
 * **[Setup local via Docker](https://github.com/Zeta-Project/zeta/wiki/Docker)** - _How to install and run Zeta fully automised via docker_
 * **[Setup on Server via Docker](https://github.com/Zeta-Project/zeta/wiki/Install-on-Server)** - _How to install and run Zeta fully on a Server automised via docker_
+* **[Frontend Development]([Frontend Development](https://github.com/Zeta-Project/zeta/wiki/Frontend-Development))**
 * **[Development Guidelines](https://github.com/Zeta-Project/zeta/wiki/Development-Guidlines)** - _Some Rules and Guidelines for Developing_
 
 ##### In the futher **Documentation** you can finde a general explanation of how Zeta works and a descriptions of the relationships and the components.
