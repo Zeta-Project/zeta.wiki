@@ -21,10 +21,11 @@ In this wiki you will find an explanation of how the development system is set u
 * **[Development Guidelines](https://github.com/Zeta-Project/zeta/wiki/Development-Guidlines)** - _Some Rules and Guidelines for Developing_
 
 ##### In the futher **Documentation** you can finde a general explanation of how Zeta works and a descriptions of the relationships and the components.
-* **Textual DSLs** - _Description of the textual DSLs_
+* **[Textual DSLs](https://github.com/Zeta-Project/zeta/wiki/Textual-DSLs)** - _Description of the textual DSLs_
 * * **[Style](https://github.com/Zeta-Project/zeta/wiki/Style-DSL)** - _Defines layouts and design features of elements_
 * * **[Shape](https://github.com/Zeta-Project/zeta/wiki/Shape-DSL)** - _Required for the definition of forms_
 * * **[Diagram](https://github.com/Zeta-Project/zeta/wiki/Diagram-DSL)** - _The very sufficient base DSL_
+* * **[Concept](https://github.com/Zeta-Project/zeta/wiki/Concept-DSL)** - _With this DSL the underlying data structure for the later model instance can be defined._
 * **[Examples](https://github.com/Zeta-Project/zeta/wiki/DSL-2.0-Example)** - _Examples that were built from the diagram and the Shape DSL_
 * **[Rest API](https://github.com/Zeta-Project/zeta/wiki/REST-API)** - _Explanation of the offerd rest API_
 * **[Exporter for Graphical DSL Instance](https://github.com/Zeta-Project/zeta/wiki/Exporter-for-Graphical-DSL-Instance)** - _Description of the data schema of the transfer between back- and frontend_
