@@ -10,6 +10,7 @@
 * [Installation Guide](https://github.com/Zeta-Project/zeta/wiki/Installation)
 * [Setup local via Docker](https://github.com/Zeta-Project/zeta/wiki/Docker)
 * [Setup on Server via Docker](https://github.com/Zeta-Project/zeta/wiki/Install-on-Server)
+* [Frontend Development](https://github.com/Zeta-Project/zeta/wiki/Frontend-Development)
 * [Development Guidelines](https://github.com/Zeta-Project/zeta/wiki/Development-Guidlines)
 
 #### Documentation
