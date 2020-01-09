@@ -43,7 +43,7 @@ To start all services simply run the below command.
 docker-compose up -d api
 ```
 
-On first run this can take up to 30min (thx to SBT). After this time Zeta is available via [http://localhost:9000](http://localhost:9000)
+On first run this can take up to 30min (thx to SBT). After this time Zeta is available via [http://localhost](http://localhost)
 
 ## Create a Generator
 Two steps are required to create a generator.
