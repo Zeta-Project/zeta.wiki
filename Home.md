@@ -26,7 +26,7 @@ In this wiki you will find an explanation of how the development system is set u
 * * **[Shape](https://github.com/Zeta-Project/zeta/wiki/Shape-DSL)** - _Required for the definition of forms_
 * * **[Diagram](https://github.com/Zeta-Project/zeta/wiki/Diagram-DSL)** - _The very sufficient base DSL_
 * * **[Concept](https://github.com/Zeta-Project/zeta/wiki/Concept-DSL)** - _With this DSL the underlying data structure for the later model instance can be defined._
-* **[Examples](https://github.com/Zeta-Project/zeta/wiki/DSL-2.0-Example)** - _Examples that were built from the diagram and the Shape DSL_
+* **[Examples DSL 2.0](https://github.com/Zeta-Project/zeta/wiki/DSL-2.0-Example)** - _Examples that were built from the diagram and the Shape DSL_
 * **[Rest API](https://github.com/Zeta-Project/zeta/wiki/REST-API)** - _Explanation of the offerd rest API_
 * **[Exporter for Graphical DSL Instance](https://github.com/Zeta-Project/zeta/wiki/Exporter-for-Graphical-DSL-Instance)** - _Description of the data schema of the transfer between back- and frontend_
 * **[Generator Transformer](https://github.com/Zeta-Project/zeta/wiki/Generator-Transformer)** - _Description of the Generator Transformer_
