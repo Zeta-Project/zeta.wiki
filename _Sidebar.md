@@ -13,8 +13,11 @@
 * [Development Guidelines](https://github.com/Zeta-Project/zeta/wiki/Development-Guidlines)
 
 #### Documentation
-* [Diagram](https://github.com/Zeta-Project/zeta/wiki/Diagram-DSL)
-* [Concept](https://github.com/Zeta-Project/zeta/wiki/Concept-DSL)
+* [Textual DSLs](https://github.com/Zeta-Project/zeta/wiki/Textual-DSLs)
+* * [Style](https://github.com/Zeta-Project/zeta/wiki/Style-DSL)
+* * [Shape](https://github.com/Zeta-Project/zeta/wiki/Shape-DSL)
+* * [Diagram](https://github.com/Zeta-Project/zeta/wiki/Diagram-DSL)
+* * [Concept](https://github.com/Zeta-Project/zeta/wiki/Concept-DSL)
 * [Examples DSL 2.0](https://github.com/Zeta-Project/zeta/wiki/DSL-2.0-Example)
 * [Rest API](https://github.com/Zeta-Project/zeta/wiki/REST-API)
 * [Exporter for Graphical DSL Instance](https://github.com/Zeta-Project/zeta/wiki/Exporter-for-Graphical-DSL-Instance)
