@@ -1,33 +1,66 @@
 You can install and run Zeta fully automised via docker-compose.
-<br>A distinction is made between the initial step and the update step.
 
 ***
-This is the prefered way. First you have to install docker with docker-compose:
+Actually there are two debian-based server instances provided from HTWG Konstanz:
+* http://zeta-dev.syslab.in.htwg-konstanz.de/
+* http://zeta.syslab.in.htwg-konstanz.de/
 
-Note: If you are using Docker on Windows, you must allocate at least 3 to 4 GB of memory to the Docker machine.
+This servers are reachable over HTWG Konstanz VPN only.
+
 ***
+A distinction is made between the initial step and the update step.
 
 ### Install
-1. Install [docker](https://docs.docker.com/engine/installation/linux/) (tested with Docker version 1.12.3]
-2. [Manage Docker as a non-root user](https://docs.docker.com/engine/installation/linux/linux-postinstall/)
-3. Install [docker-compose](https://docs.docker.com/compose/install/)
-4. Checkout this repository on your server system.
+
+1. prerequisites
+```sh
+apt-get update
+apt-get install apt-transport-https ca-certificates curl gnupg2 software-properties-common
+```
+
+2. add docker repository and install
+```sh
+curl -fsSL https://download.docker.com/linux/debian/gpg | apt-key add -
+add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/debian $(lsb_release -cs) stable"
+apt-get update
+apt-get install docker-ce docker-ce-cli containerd.io
+```
+
+3. install/copy docker-compose
+```sh
+curl -L "https://github.com/docker/compose/releases/download/1.24.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+chmod +x /usr/local/bin/docker-compose
+```
+
+4. checkout zeta repository
+```sh
+cd /opt/
+git clone https://github.com/Zeta-Project/zeta.git
+```
+
 5. Build & Start all containers ([more Information!](https://github.com/Zeta-Project/zeta/blob/dev/docker-compose.yml))
 ```sh
-docker-compose up -d api
+cd /opt/zeta/
+docker-compose up -d api   #-d stands for detach, so run containers in background. But you have to wait some time till webapp is reachable although the starting in console is done.
 ```
 
 ### Update
 1. Shutdown
 ```sh
+cd /opt/zeta/
 docker-compose down
 ```
-2. update repo (`git pull`)
+2. update repo
+```sh
+cd /opt/zeta/
+git pull
+```
 3. remove old docker image (zeta-sbt:1.0.6)
 ```sh
 docker rmi zeta-sbt:1.0.6
 ```
 4. Build & Start
 ```sh
-docker-compose up -d api
+cd /opt/zeta/
+docker-compose up -d api   #-d stands for detach, so run containers in background. But you have to wait some time till webapp is reachable although the starting in console is done.
 ```
