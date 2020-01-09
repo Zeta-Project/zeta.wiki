@@ -1,2 +1,2 @@
-Informations about yFiles  
-![yFiles Logo](https://github.com/Zeta-Project/zeta/blob/dev/webapp/assets/yFiles_Logo.png)
+![yFiles Logo](https://github.com/Zeta-Project/zeta/blob/dev/webapp/assets/yFiles_Logo.png)  
+The yFiles diagramming software components are extensive class libraries that enable you to add high-quality diagramming functionality to your own software applications. This librarie is used in the concept Editor. [yFiles](https://www.yworks.com/products/yfiles)
