@@ -2,8 +2,8 @@
 #### Basic information
 * [Wiki Home](https://github.com/Zeta-Project/zeta/wiki).
 * [Table of Content](https://github.com/Zeta-Project/zeta/wiki/Table-of-Content)
-* [Technologys](https://github.com/Zeta-Project/yzeta/wiki/Zeta-Technologys)
-* [Architecture](https://github.com/Zeta-Project/yzeta/wiki/Zeta-Architecture)
+* [Technologys](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys)
+* [Architecture](https://github.com/Zeta-Project/zeta/wiki/Zeta-Architecture)
 
 #### Developer Guide
 * [Installation Guide](https://github.com/Zeta-Project/zeta/wiki/Installation)
