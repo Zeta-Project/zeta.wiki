@@ -2,7 +2,7 @@ Folgend werden die in Zeta verwendeten Technologien erklärt und eingeordnet.
 
 * [(Ace (Brace)](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#ace-editor-brace)
 * [Webpack](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#webpack)
-* [Node.js](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#node.js)
+* [Node.js](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#nodejs)
 * [NPM](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#npm)
 * [Yarn](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Yarn)
 * [Bower](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Bower)
