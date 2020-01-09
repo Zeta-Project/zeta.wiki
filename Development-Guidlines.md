@@ -24,7 +24,8 @@ You could configure all rules globally and locally. To enable and disable the gl
 ### Change process
 
 Linter-rules change requests are placed in the slack channel and are changed after approval.
-
+## JavaScript Guidelines
+Here you can find coding standards for source code in the JavaScript programming language. Like other programming style guides, the issues covered span not only aesthetic issues of formatting, but other types of conventions or coding standards as well. However, this document focuses primarily on the hard-and-fast rules that we follow universally
 ## Codestyle
 
 In the Zeta API project we use IntelliJ as favoured IDE.<br>
