@@ -1,5 +1,5 @@
 ## General
-Zeta defines three different textual DSLs to enable a graphical modeling language.
+Zeta defines three different [textual DSLs](https://github.com/Zeta-Project/zeta/wiki/Textual-DSLs) to enable a graphical modeling language.
 
 ## Diagram
 The diagram DSL is the link between the textual DSL's and the graphical editor (meta model).<br>
