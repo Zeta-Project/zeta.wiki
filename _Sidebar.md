@@ -4,6 +4,7 @@
 * [Table of Content](https://github.com/Zeta-Project/zeta/wiki/Table-of-Content)
 * [Technologys](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys)
 * [Architecture](https://github.com/Zeta-Project/zeta/wiki/Zeta-Architecture)
+* [yFiles](https://github.com/Zeta-Project/zeta/wiki/yFiles)
 
 #### Developer Guide
 * [Installation Guide](https://github.com/Zeta-Project/zeta/wiki/Installation)
