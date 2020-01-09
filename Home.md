@@ -15,9 +15,9 @@ In this wiki you will find an explanation of how the development system is set u
 * **[Zeta Architecture](https://github.com/Zeta-Project/zeta/wiki/Zeta-Architecture)** - _An overview of the architecture of Zeta_
 
 ##### Next, the **Developer Guide** describes how set up the System
-* **Development Environment** - _How to setup the local developer mode_
-* **Setup local via Docker** - _How to install and run Zeta fully automised via docker_
-* **Setup on Server via Docker** - _How to install and run Zeta fully on a Server automised via docker_
+* **[Development Environment](https://github.com/Zeta-Project/zeta/wiki/Installation)** - _How to setup the local developer mode_
+* **[Setup local via Docker](https://github.com/Zeta-Project/zeta/wiki/Docker)** - _How to install and run Zeta fully automised via docker_
+* **[Setup on Server via Docker](https://github.com/Zeta-Project/zeta/wiki/Install-on-Server)** - _How to install and run Zeta fully on a Server automised via docker_
 * **Guidelines** - _Some Rules and Guidelines for Developing_
 
 ##### In the futher **Documentation** you can finde a general explanation of how Zeta works and a descriptions of the relationships and the components.
