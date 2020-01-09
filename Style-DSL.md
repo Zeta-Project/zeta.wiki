@@ -1,5 +1,5 @@
 ## General
-Zeta defines three different textual DSLs to enable a graphical modeling language.<br>
+Zeta defines three different [textual DSLs](https://github.com/Zeta-Project/zeta/wiki/Textual-DSLs) to enable a graphical modeling language.<br>
 
 ## Style DSL
 The Style DSL is used for the design of elements like CSS.
