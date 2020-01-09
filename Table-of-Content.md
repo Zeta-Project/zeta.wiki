@@ -1,7 +1,9 @@
 ##### The first section contains **basic informations** about Zeta.
 * **[Wiki Home](https://github.com/Zeta-Project/zeta/wiki)** - _There you are_
-* **[Technologys](https://github.com/Zeta-Project/zeta/wiki/Technologies)** - _A collection of a short descriptions of the technologies used_
 * **[Zeta Architecture](https://github.com/Zeta-Project/zeta/wiki/Zeta-Architecture)** - _An overview of the architecture of Zeta_
+* **[Technologys](https://github.com/Zeta-Project/zeta/wiki/Technologies)** - _A collection of a short descriptions of the technologies used_
+* **[yFiles](https://github.com/Zeta-Project/zeta/wiki/yFiles)** _extensive class libraries for high-quality diagramming_
+
 
 ##### Next, the **Developer Guide** describes how set up the System
 * **[Development Environment](https://github.com/Zeta-Project/zeta/wiki/Installation)** - _How to setup the local developer mode_
