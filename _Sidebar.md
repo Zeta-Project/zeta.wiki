@@ -9,6 +9,7 @@
 * [Frontend-Development](https://github.com/Zeta-Project/zeta/wiki/Frontend-Development)
 * [Docker](https://github.com/Zeta-Project/zeta/wiki/Docker) 
 * [Install on Server](https://github.com/Zeta-Project/zeta/wiki/Install-on-Server)
+* [Troubleshooting]
 
 [Concepts](https://github.com/Zeta-Project/zeta/wiki/Conceptions)
 [DSL 2.0 Example](https://github.com/Zeta-Project/zeta/wiki/DSL-2.0-Example---Tree)
