@@ -1,4 +1,4 @@
-Folgend werden die in Zeta verwendeten Technologien erklärt und eingeordnet.
+Folgend werden die in Zeta verwendeten Technologien erklärt und eingeordnet. [English Version](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys-EN)
 
 * [(Ace/Brace)](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#ace-editor-brace)
 * [Webpack](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#webpack)
