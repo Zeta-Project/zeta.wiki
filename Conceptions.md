@@ -149,22 +149,6 @@ node <Component> for <Komponente> { // 'Komponente' is a Concept element
     }
   }
 }
- Use Case 1
-Diagramm Bearbeiten
-Hauptakteur
-User
-Auslöser
-Klick auf Concept Model Button
-Vorbedingungen
-Ein Projekt wurde angelegt
-Eine Definition wurde geladen
-Die drei DSL wurden geladen
-Nachbedingungen im Erfolgsfall
-Die angepasste definition.js kann lokal gespeichert werden
-Die angepasste definition.js kann auf dem Server gespeichert werden.
-Hauptszenario (Normallfall) 
-Das Bearbeiten des Concept Models verändert die definition.js in echtzeit. Speichern ist nicht nötig.
-Erweiterungen (Fehler, Ausnahmen, …) 
-Der User muss im Ausnahmefall manuell Speichern.
+
 
 ```
