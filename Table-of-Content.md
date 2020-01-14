@@ -1,8 +1,8 @@
 ##### The first section contains **basic informations** about Zeta.
 * **[Wiki Home](https://github.com/Zeta-Project/zeta/wiki)** - _There you are_
 * **[Zeta Workflow](https://github.com/Zeta-Project/zeta/workflow)** - _An abstracted model and description of the Zeta workflow_
-* **[Zeta Architecture](https://github.com/Zeta-Project/zeta/wiki/Zeta-Architecture)** - _An overview of the architecture of Zeta_
 * **[Technologys](https://github.com/Zeta-Project/zeta/wiki/Technologies)** - _A collection of a short descriptions of the technologies used_
+* **[Zeta Architecture](https://github.com/Zeta-Project/zeta/wiki/Zeta-Architecture)** - _An overview of the architecture of Zeta_
 * **[yFiles](https://github.com/Zeta-Project/zeta/wiki/yFiles)** - _An extensive class libraries for high-quality diagramming_
 
 
