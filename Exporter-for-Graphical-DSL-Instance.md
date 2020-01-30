@@ -13,13 +13,13 @@ Definition of the top level of the GraphicalDSL instance.
 
 ```json
 {
-  "name": "String",
-  "graphicalDslId": "String",
-  "nodes": [],
-  "edges": [], 
-  "attributes": [],
-  "attributeValues": {},
-  "methods": []
+   "name": "String",
+   "classes": [],
+   "references": [],
+   "enums": [],
+   "attributes": [],
+   "methods": [],
+   "uiState":"{json}"
 }
 ```
 
@@ -29,20 +29,18 @@ Definition of the top level of the GraphicalDSL instance.
 | Key | Type | Description |
 | ------------- |:-------------:|:-------------:|
 | name | String | Name of the graphical DSL instance |
-| graphicalDslId| String | Identifier of the graphical DSL instance |
-| nodes | List of Nodes | List of all in the graphical DSL instance modeled nodes |
-| edges | List of Edges | List of all in the graphical DSL instance modeled edges |
+| classes | List of Nodes | List of all in the graphical DSL instance modeled nodes |
+| references | List of Edges | List of all in the graphical DSL instance modeled edges |
+| enums | Empty list | Deprecated data structures |
 | attributes | Empty list | Deprecated data structures |
-| attributeValues | empty object | Deprecated data structures |
 | methods | empty list | Deprecated data structures |
+| uiState | JSON structure | Actually: Empty. In Future: The UI state of the (yFiles) graph |
 
 </details>
 
 #### Deprecated data structures
 
-At the highest level, the definition of attributes is no longer supported by the back end, making the transfer of possible attributes unnecessary. However, since the model in the backend still expects the entities, an empty placeholder must also be passed.<br>
-
-The definition of methods is generally no longer supported by the backend, so that a meaningful specification of methods is not possible in the lower levels of the GraphicalDslInstance.
+At the highest level, the definitions of enums, attributes and methods are no longer supported by the back end. However, since the model in the backend still expects the entities, an empty placeholder must also be passed.<br>
 
 ### Nodes
 
