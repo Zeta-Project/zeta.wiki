@@ -1,1 +1,1 @@
-asd123
+With the **graphical Concept DSL** the underlying data structure for the later model instance can be defined.
