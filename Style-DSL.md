@@ -1,4 +1,3 @@
-## Style DSL
 The Style DSL is used for the design of elements like CSS.
 * A defined Style can inherit from one or more other styles.
 * The attribute **description** is required (can also be an empty string). 
