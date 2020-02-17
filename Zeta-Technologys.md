@@ -43,6 +43,10 @@ ES6 hilft Ihnen mit dem Konzept der Module. Ein Modul ist nichts anderes als ein
 html5shiv und respond.js - für legacy Browsers (sollte entfernt werden, schlanker und übersichtlicher)
 
 ## Yarn
+Ein alternativer Package Manager zu npm. Mit dem Package Manager Yarn haben Entwickler weiterhin Zugriff auf die npm-Registry, sollen aber gleichzeitig Pakete schneller installieren und Abhängigkeiten lückenlos über Maschinen oder sichere Offline-Umgebungen verwalten können. Yarn besitzt dabei dasselbe Featureset wie bestehende Workflows, soll aber eben schneller, sicherer und verlässlicher sein.
+
 ## Bower
+Bower is a web based Package Manager and can manage components that contain HTML, CSS, JavaScript, fonts or image files. Bower doesn’t concatenate or minify code or do anything else - it just installs the right versions of the packages you need and their dependencies.
+
 ## Polymer
 
