@@ -1,9 +1,4 @@
-## General
-Zeta defines three different [textual DSLs](https://github.com/Zeta-Project/zeta/wiki/Textual-DSLs) to enable a graphical modeling language.
-
-## Shape
-
-The DSL shape can consist of edge elements, nodes elements or a combination of both. 
+The **shape DSL**  can consist of edge elements, nodes elements or a combination of both. 
 
 An node is described with:
 
