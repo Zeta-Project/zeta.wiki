@@ -7,5 +7,13 @@ the new graphical editor. The main part here takes place in the Frotend. The use
 
 The graphical definition of a metamodel has countless advantages which have already been discussed in literature. These advantages are reflected especially in complex models. The presented approach generates a JSON structure derived from the graphical metamodel. The generated JSON file has a notable size even for simple metamodels.
 The frontend architecture is shown below.
+
+![Zeta Architecture overview](https://raw.githubusercontent.com/Zeta-Project/zeta/dev/webapp/assets/Zeta-Architecture-Zeta-Overview.png)
+
+These classes are building the core functionality of the concept editor. Javascript classes which are mainly holding data are represented by zylinders. Arrows define the line of actions. For example to export a graph app.js has to create a new Exporter. The Exporter creates a Exportet-Metamodel and fills it with information from graph.js.
+Eventtrigger are handled by different classes. The switch of focus for example is processed by properties.js.
+
+![Zeta Architecture overview](https://raw.githubusercontent.com/Zeta-Project/zeta/dev/webapp/assets/Zeta_architecture_02.PNG)
+
 ![](https://github.com/Zeta-Project/zeta/blob/dev/webapp/assets/yZeta-Architecture.png)
 ![](https://github.com/Zeta-Project/zeta/blob/dev/webapp/assets/ZetaFrontendArchitektur.png)
