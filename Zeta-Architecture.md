@@ -5,13 +5,19 @@ the new graphical editor. The main part here takes place in the Frotend. The use
 
 ![Zeta Architecture](https://raw.githubusercontent.com/Zeta-Project/zeta/dev/webapp/assets/Zeta_architecture.PNG)
 
-The graphical definition of a metamodel has countless advantages which have already been discussed in literature. These advantages are reflected especially in complex models. The presented approach generates a JSON structure derived from the graphical metamodel. The generated JSON file has a notable size even for simple metamodels.
-The frontend architecture is shown below.
+The graphical definition of a model has advantages which have already been discussed in literature. These advantages are reflected especially in complex models. The presented approach generates a JSON structure derived from the graphical metamodel. The generated JSON file has a notable size even for simple metamodels.
+
+### Technical Overview
+The following figure shows a technical overview of the Zeta architecture.  
+
 
 ![Zeta Architecture overview](https://raw.githubusercontent.com/Zeta-Project/zeta/dev/webapp/assets/Zeta-Architecture-Zeta-Overview.png)
 
+### Class diagram (concept Editor)
+
 These classes are building the core functionality of the concept editor. Javascript classes which are mainly holding data are represented by zylinders. Arrows define the line of actions. For example to export a graph app.js has to create a new Exporter. The Exporter creates a Exportet-Metamodel and fills it with information from graph.js.
-Eventtrigger are handled by different classes. The switch of focus for example is processed by properties.js.
+Eventtrigger are handled by different classes. The switch of focus for example is processed by properties.js. 
+[class diagramm](https://raw.githubusercontent.com/Zeta-Project/zeta/dev/webapp/assets/Zeta_architecture_02.PNG)
 
 ![Zeta Architecture overview](https://raw.githubusercontent.com/Zeta-Project/zeta/dev/webapp/assets/Zeta_architecture_02.PNG)
 
