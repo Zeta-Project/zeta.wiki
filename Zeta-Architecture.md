@@ -8,7 +8,8 @@ the new graphical editor. The main part here takes place in the Frotend. The use
 The graphical definition of a model has advantages which have already been discussed in literature. These advantages are reflected especially in complex models. The presented approach generates a JSON structure derived from the graphical metamodel. The generated JSON file has a notable size even for simple metamodels.
 
 ### Technical Overview
-The following figure shows a technical overview of the Zeta architecture.  
+The following figure shows a technical overview of the Zeta architecture. 
+[technical overview](https://raw.githubusercontent.com/Zeta-Project/zeta/dev/webapp/assets/Zeta-Architecture-Zeta-Overview.png)
 
 
 ![Zeta Architecture overview](https://raw.githubusercontent.com/Zeta-Project/zeta/dev/webapp/assets/Zeta-Architecture-Zeta-Overview.png)
