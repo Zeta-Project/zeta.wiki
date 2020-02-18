@@ -5,48 +5,47 @@ The technologies used in Zeta are explained and classified below. _[German Versi
 * [Node.js](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#nodejs)
 * [NPM](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#npm)
 * [Yarn](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Yarn)
+* [Browserify](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Browserify)
 * [Bower](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Bower)
 * [Polymer](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Polymer)
+* [Play Framework](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Play-Framework) 
 * Docker
 
 ## Ace-Editor (Brace)
---TRANSLATE-- Ace (Ajax.org Cloud9 Editor) ist ein einbettbarer open source Code-Editor für JavaScript- und Web-Anwendungen, welcher neben einer Vielzahl von Features vor allem Autovervollständigung und Syntax Highlighting für über 100 Sprachen bietet. Brace ist dabei eine browserify kompatible Variante des Ace-Editors.
-Im Zeta Projekt wird brace zur Definition der DSL’s im Zeta Code-Editor (DSL-Editor) verwendet. Aufgrund von Kompatibilitätsproblemen mit Webpack konnte hier nicht direkt der Ace-Editor verwendet werde.
+Ace (Ajax.org Cloud9 Editor) is an embeddable open source code editor for JavaScript and web applications, which offers a variety of features, especially auto-completion and syntax highlighting for over 100 languages. Brace is a browserify compatible variant of the Ace-Editor. In the Zeta project, brace is used to define DSL's in the Zeta code editor (DSL editor). Due to compatibility problems with Webpack, the Ace-Editor could not be used directly.
+
 ## Webpack
---TRANSLATE-- Webpack ist ein Modul-Packer, der JavaScript-Dateien für die Nutzung im Browser zu einer oder wenigen Dateien (js-Bundles) bündelt. Mit entsprechenden Plug-ins können neben JavaScript-Dateien auch Elemente wie HTML,CSS oder SVG Dateien konvertiert werden. Die Standardbezeichnung der Konfigurationsdatei lautet webpack.config.js. Webpack erfordert allerdings die Installation von Node.js. Wichtig ist dabei zubeachten, dass es einen wesentlichen Unterschied zwischen Modul-Packern und Modul-Ladern. Während Module loader Werkzeuge Module erst zur Laufzeit laden, packen module packer die Module bevor sie im Browser geladen werden. Ähnliche Technologien sind Gulp, Grunt oder node-browserify.
+Webpack is a module packer that bundles JavaScript files for use in the browser into one or a few files (js bundles). With appropriate plug-ins, also elements such as HTML, CSS or SVG files can be converted to JavaScript files. The default name of the created configuration file is webpack.config.js. However, webpack requires the installation of Node.js. It is important to note that there is a significant difference between module packers and module loaders. While module loader tools load modules at runtime, module packers pack the modules before they are loaded in the browser. Similar technologies are Gulp, Grunt or node-browserify.
+
 ## Node.js
---TRANSLATE-- Node.js ist kein Framework oder Bibliothek, sondern eine auf der JavaScript-Engine V8 basierende Server-Seitige Laufzeitumgebung. Node.js wird hauptsächlich zur Entwicklung von skalierbaren Netzwerkanwendungen eingesetzt. Durch Node.js wird ermöglicht Server-Seitig mit JavaScript zu entwickeln. Da JavaScript eine Ereignisgesteuerte Architektur vorgibt, is Node.js im Verhältnis zu vergleichbaren Technologien schlank und effizient.
-* serverseitige Plattform zum Betrieb von Netzwerkanwendungen
-* Event- und nicht Thread-basiert → ressourcenschonend
-* bietet einen eignen Webserver, theoretisch auf Apache oder nginx zu verzichten
-* verfügt über integrierte Module; über npm Module nachladen
+Node.js is not a framework or library, but a server-side runtime environment based on the JavaScript engine V8. Node.js is mainly used to develop scalable network applications. Node.js enables server-side development with JavaScript. Since JavaScript provides an event-driven architecture, Node.js is lean and efficient compared to similar technologies.
+* Server-side platform for the operation of network applications
+* Event-based and not thread-based → resource-saving
+* offers an own webserver
+* has integrated modules(npm modules can be added)
 
 
 ## NPM
---TRANSLATE-- NPM ist ein Paketmanager zur Verwaltung von Modulen für node.js, so auch der Name (Node Package Manager). In den letzten Jahren hat sich NPM allerdings zu einem weit verbreiteten Standard in der JavaScript-Welt entwickelt. Das NPM Repository gilt mittlerweile laut Aussage von Node.js als weltweit größtes Ökosystem für OSS-Bibliotheken. Eine vergleichbare Technologie ist z.B. Maven, ein Paketmanager für Java.
+--TRANSLATE-- NPM is a package manager for the administration of modules for node.js, so also the name (Node Package Manager). In recent years, however, NPM has become a widely used standard in the JavaScript world. According to Node.js, the NPM repository is now considered the world's largest ecosystem for OSS libraries. A comparable technology is, for example, Maven, a package manager for Java.
+
 ## Yarn
-->Bearbeiten<-
---TRANSLATE-- YARN (Yet Another Resource Negotiator) ist der Ressourcenverwalter von Hadoop 2.0. Dieser agiert ähnlich wie ein Betriebssystem für das Hadoop Cluster.
- 
-Wenn eine Applikation auf Hadoop gestartet wird, dann teilt dieser der Applikation die nötigen Ressourcen: CPU, RAM, Festplatten und Netzwerk zu und sagt wo diese ihre Prozesse starten darf.
- 
-Die Applikation wird dann von YARN überwacht und verwaltet bis sie beendet ist.
+YARN is a package manager like NPM, which has been improved with reliability, security and performance. With the Package Manager Yarn, developers still have access to the npm registry, but at the same time should be able to install packages faster and manage dependencies seamlessly across machines or secure offline environments. Yarn has the same set of features as existing workflows, but should be faster, more secure and more reliable.
 
 ## Browserify
---TRANSLATE--
-Browserify ist ein Open-Source-JavaScript-Tool, mit dem Entwickler Module im Node.js-Stil schreiben können, die zur Verwendung im Browser kompiliert werden. Mit Browserify können Sie require im Browser verwenden, genauso wie Sie es in Node verwenden würden.
+Browserify is an open source JavaScript tool that allows developers to write Node.js style modules that are compiled for use in the browser. With Browserify, you can use require in the browser just as you would use it in Node.
 
 ## Es 6 modules
---TRANSLATE--
-ES6 hilft Ihnen mit dem Konzept der Module. Ein Modul ist nichts anderes als ein Teil des in eine Datei geschriebenen JavaScript-Codes. ... Vereinfacht ausgedrückt, helfen Ihnen die Module, den Code in Ihr Modul zu schreiben und nur die Teile des Codes freizulegen, auf die andere Teile Ihres Codes zugreifen sollten.
-## Zeta Silhouette
-html5shiv und respond.js - für legacy Browsers (sollte entfernt werden, schlanker und übersichtlicher)
+ES6 is a Java Script module manager.  A module is nothing more than a part of the JavaScript code written in a file. ES6 helps you write code into modules and expose only those parts of the code that other parts of the code should access.
 
-## Yarn
-Ein alternativer Package Manager zu npm. Mit dem Package Manager Yarn haben Entwickler weiterhin Zugriff auf die npm-Registry, sollen aber gleichzeitig Pakete schneller installieren und Abhängigkeiten lückenlos über Maschinen oder sichere Offline-Umgebungen verwalten können. Yarn besitzt dabei dasselbe Featureset wie bestehende Workflows, soll aber eben schneller, sicherer und verlässlicher sein.
+## Zeta Silhouette
+html5shiv und respond.js - for legacy Browsers (should be removed, slimmer and clearer)
+
 
 ## Bower
 Bower is a web based Package Manager and can manage components that contain HTML, CSS, JavaScript, fonts or image files. Bower doesn’t concatenate or minify code or do anything else - it just installs the right versions of the packages you need and their dependencies.
+
+## Play Framework
+The Play Framework is an open-source web application framework which follows the model–view–controller (MVC) architectural pattern. It is written in Scala and usable from other programming languages that are compiled to JVM Bytecode, e.g. Java. It aims to optimize developer productivity by using convention over configuration, hot code reloading and display of errors in the browser.
 
 ## Polymer
 
