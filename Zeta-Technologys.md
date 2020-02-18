@@ -6,6 +6,8 @@ The technologies used in Zeta are explained and classified below. _[German Versi
 * [NPM](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#npm)
 * [Yarn](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Yarn)
 * [Browserify](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Browserify)
+* [ES 6 Modules](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Es-6-modules)
+* [Silhouette](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Zeta-Silhouette)
 * [Bower](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Bower)
 * [Polymer](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Polymer)
 * [Play Framework](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Play-Framework) 
