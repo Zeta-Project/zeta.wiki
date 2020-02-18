@@ -1,4 +1,4 @@
-With the **graphical Concept DSL** the underlying data structure for the later model instance can be defined.
+With the **graphical Concept DSL** the underlying data structure for the later model instance can be defined. It can seen as a Rule Builder.
 
 ![](https://raw.githubusercontent.com/Zeta-Project/zeta/dev/webapp/assets/concept_editor.PNG)
 ### Toolbar
