@@ -12,7 +12,10 @@ Commands can be executed in the console like this:
 yarn install
 yarn test
 yarn run dev
+yarn start
+yarn startRemote
 ```
+![](https://raw.githubusercontent.com/Zeta-Project/zeta/dev/webapp/assets/Zeta-Architecture-yFiles-Concept-Editor-Dev-Environment.png)
 
 For unit tests in the frontend we use [Jest](https://facebook.github.io/jest/), a lightweight framework used by facebook.
 
