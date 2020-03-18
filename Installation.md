@@ -36,6 +36,7 @@ You need to setup 3 things:
     * View | Tool Windows | SBT -> press the blue refresh button
     * Run | Edit Configurations... -> `+` -> Play 2 App
         * Play2 Module = `api`
+          make sure it is plain `api` without a number. If there is not plain `api`, wait for Indexing.
         * Environment variables -> `...`
             * name = `ZETA_DEPLOYMENT`  value = `development`
     * Run the new Configuration
@@ -49,7 +50,13 @@ To start Zeta in development mode, you need to start 3 things.
 2. **Webapp:**
     In commandline navigate to Zeta/webapp/. Now call: `yarn run dev`
 3. **IntelliJ IDEA:**
-    Start the Play2 configuration you have created.
+   Make sure that all sbt packages are loaded and indexing is complete. This may take some time. Feel free to grab a snack or coffee while waiting. 
+   Start the Play2 configuration you created. If you are getting an error in zeta/api/server/server.sbt file caused by ZetaBuild, try to delete the two folders:
+   * `zeta/api/project/project`
+   * `zeta/api/project/target`
+
+   afterwards press: `File | Invalidate Caches/ Restart ...` . Than try to run Play2 again.
+
 
 If you change something in the code. You just need to press refresh and IntelliJ will recompile the project.
 
