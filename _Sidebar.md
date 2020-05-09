@@ -13,7 +13,7 @@
 * [Setup on Server via Docker](https://github.com/Zeta-Project/zeta/wiki/Install-on-Server)
 * [Frontend Development](https://github.com/Zeta-Project/zeta/wiki/Frontend-Development)
 * [Development Guidelines](https://github.com/Zeta-Project/zeta/wiki/Development-Guidlines)
-* [Vue.js Framework] https://github.com/Zeta-Project/zeta/wiki/Vue.js-Framework)
+* [Vue.js Framework] (https://github.com/Zeta-Project/zeta/wiki/Vue.js-Framework)
 #### Documentation
 * [Textual DSLs](https://github.com/Zeta-Project/zeta/wiki/Textual-DSLs)
 * * [Style](https://github.com/Zeta-Project/zeta/wiki/Style-DSL)
