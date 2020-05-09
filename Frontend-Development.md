@@ -1,7 +1,7 @@
 # General & Frameworks
 
 ## Vue.js Framework
-In this project, we use Vue.js. It is a progressive framework for building user interfaces. Unlike other monolithic frameworks, Vue is designed from the ground up to be incrementally adoptable. The core library is focused on the view layer only, and is easy to pick up and integrate with other libraries or existing projects. We start our project in the ../webapp folder with <npm run serve> to open our local host.
+In this project, we use Vue.js. It is a progressive framework for building user interfaces. Unlike other monolithic frameworks, Vue is designed from the ground up to be incrementally adoptable. The core library is focused on the view layer only, and is easy to pick up and integrate with other libraries or existing projects. We start our project in the  [webapp](https://github.com/Zeta-Project/zeta/tree/master/webapp) directory with <npm run serve> to open our local host.
 
 
 All relevant files can be found in the [webapp](https://github.com/Zeta-Project/zeta/tree/master/webapp) directory.
