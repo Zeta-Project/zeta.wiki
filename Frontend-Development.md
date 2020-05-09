@@ -1,7 +1,7 @@
 # General & Frameworks
 
-# Vue.js Framework
-Vue is a progressive framework for building user interfaces. Unlike other monolithic frameworks, Vue is designed from the ground up to be incrementally adoptable. The core library is focused on the view layer only, and is easy to pick up and integrate with other libraries or existing projects.
+## Vue.js Framework
+In this project, we use Vue.js. It is a progressive framework for building user interfaces. Unlike other monolithic frameworks, Vue is designed from the ground up to be incrementally adoptable. The core library is focused on the view layer only, and is easy to pick up and integrate with other libraries or existing projects. We start our project in the ../webapp folder with <npm run serve> to open our local host.
 
 
 All relevant files can be found in the [webapp](https://github.com/Zeta-Project/zeta/tree/master/webapp) directory.
@@ -23,7 +23,7 @@ yarn startRemote
 
 For unit tests in the frontend we use [Jest](https://facebook.github.io/jest/), a lightweight framework used by facebook.
 
-# Setup
+## Setup
 The following items are required for development.
 * A working installation of NPM  [(Installation-Guide)](https://docs.npmjs.com/getting-started/installing-node)
 * An IDE that fully supports NPM and Jest. For example, IntelliJ or WebStorm
