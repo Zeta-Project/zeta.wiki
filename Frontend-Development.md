@@ -1,7 +1,17 @@
 # General & Frameworks
 
 ## Vue.js Framework
-In this project, we use Vue.js. It is a progressive framework for building the user interface. Unlike other monolithic frameworks, Vue is designed from the ground up to be incrementally adoptable and YFiles supports the integration of Vue.js. Therefore we had to integrate the Vue-CLI setup. Now the application is separated into different single-files components that use Vue events to communicate different interactions. 
+Before the integration of Vue.js, the project did not have a framework for Front-end development. As a result, a complex project structure with a lot of dependencies was developed.
+Vue.js is a progressive framework for building the user interface. It do not need a complex installation and is designed from the ground up to be incrementally adoptable.
+It works with single-file components that put all code from HTML to CSS to Javascript in one file, making the code clearer, leaner and easier to understand.
+An other benefit to use this Framework is that YFiles supports the integration of Vue.js.
+
+It is necessary to integrate the Vue-CLI setup. The application is now separated into different single-files components that use Vue events to communicate different interactions.
+To start the project, you need to type into the command line in the webpack folder:
+
+
+ - npm run serve
+
 
 
 The core library is focused on the view layer only, and is easy to pick up and integrate with other libraries or existing projects. We start our project in the  [webapp](https://github.com/Zeta-Project/zeta/tree/master/webapp) directory with <npm run serve> to open our local host.
