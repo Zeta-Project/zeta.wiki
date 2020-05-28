@@ -3,7 +3,9 @@
 Check out this repository. It needs to be located in an folder called **Zeta**
 
 To setup Zeta for development mode. You need:
-
+*  [Java 11 jdk](https://openjdk.java.net/install/)
+*  [sbt Version >= 1.1.6](https://www.scala-sbt.org/download.html)
+*  [Docker](https://docs.docker.com/get-docker/)
 *  [IntelliJ Ultimate Edition.](https://www.jetbrains.com/idea/download/) This is [free for students.](https://www.jetbrains.com/student/)
 *  [MongoDB.](https://www.mongodb.com/download-center/community)
 *  [NodeJs.](https://nodejs.org/en/download/) 
