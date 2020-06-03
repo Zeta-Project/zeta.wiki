@@ -18,14 +18,6 @@ All scripts and dependencies can be found in [package.json](https://github.com/Z
 
 All scripts / commands can be used either in the console or with an IDE.<br>
 
-Commands can be executed in the console like this:
-```
-yarn install
-yarn test
-yarn run dev
-yarn start
-yarn startRemote
-```
 ![](https://raw.githubusercontent.com/Zeta-Project/zeta/dev/webapp/assets/Zeta-Architecture-yFiles-Concept-Editor-Dev-Environment.png)
 
 For unit tests in the frontend we use [Jest](https://facebook.github.io/jest/), a lightweight framework used by facebook.
