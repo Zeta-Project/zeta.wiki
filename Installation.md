@@ -25,7 +25,7 @@ You need to setup 3 things:
       your folder structure should now be like:
         * `<your-path>/yfiles-for-html`
         * `<your-path>/zeta`
-    * open `<your-path>/zeta/webapp/package.jason`
+    * open `<your-path>/zeta/webapp/package.json`
     * change the value of `"yfiles"` to `"../../yfiles-for-html"` 
     * cd into the webapp directory
     * call: `yarn`
