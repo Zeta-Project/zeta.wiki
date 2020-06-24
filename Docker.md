@@ -23,7 +23,19 @@ List of docker-compose services:
 - **webapp** Webapplication for generators
 
 ### Getting Started
+To build the **webapp** container, you have to set the repository environment first.
+At first, you have to create a developer token with your Github account. 
+1. Login on the Github page.
+2. Navigate to your accout settings.
+3. Under the `Developer setting` create a `Personal access token`.
+4. Select the `repo` scope and push the `Generate token` button at the bottom of the page.
+5. Copy your Token, and **keep it secrete**.
+6. To set the env variable, there are two ways to do this:
+  - Create in the root folder of the repository the `.env` file and insert the token like `TOKEN=<Your token>`.
+  - Set the env variable for your shell session. On Unix systems use `export TOKEN=<Your token>`.
 
+Now you can create the frontend container with `docker-compose build` or specific for the frontend `docker-compose build webapp`.
+ 
 
 ***
 _**Note:** temporarily not used!_
