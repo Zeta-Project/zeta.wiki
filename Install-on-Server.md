@@ -39,6 +39,7 @@ git clone https://github.com/Zeta-Project/zeta.git
 ```
 
 5. Build & Start all containers ([more Information!](https://github.com/Zeta-Project/zeta/blob/dev/docker-compose.yml))
+Follow the instruction from [here](https://github.com/Zeta-Project/zeta/wiki/Docker#getting-started) before you build the container
 ```sh
 cd /opt/zeta/
 docker-compose up -d api   #-d stands for detach, so run containers in background. But you have to wait some time till webapp is reachable although the starting in console is done.
