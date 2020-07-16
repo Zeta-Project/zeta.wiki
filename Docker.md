@@ -3,7 +3,7 @@ You can install and run Zeta fully automised via  docker-compose and also necess
 ***
 
 **Note:**
-If you are using Docker on Windows, you must allocate at least 3 to 4 GB of memory to the Docker machine. 
+If you are using Docker on Windows or Mac, you must allocate at least 3 to 4 GB of memory to the Docker machine. 
 
 ***
 
