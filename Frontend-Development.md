@@ -16,7 +16,7 @@ All relevant files can be found in the [webapp](https://github.com/Zeta-Project/
 For the build management we use yarn. <br>
 All scripts and dependencies can be found in [package.json](https://github.com/Zeta-Project/zeta/blob/dev/webapp/package.json).
 
-In This Diagram, you can see the structure of the Webapp and it´s dependencies. 
+In This Diagram, you can see the structure of the webapp, it´s dependencies and function. 
 
 ![](https://raw.githubusercontent.com/Zeta-Project/zeta/dev/webapp/assets/Zeta-Architecture-yFiles-Concept-Editor-Dev-Environment.png)
 
