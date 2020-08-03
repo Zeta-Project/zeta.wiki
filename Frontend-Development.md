@@ -13,7 +13,7 @@ The core library is focused on the view layer only, and is easy to pick up and i
 
 All relevant files can be found in the [webapp](https://github.com/Zeta-Project/zeta/tree/dev/webapp) directory.
 
-For the build management we use the Node Package Manager (npm). <br>
+For the build management we use yarn. <br>
 All scripts and dependencies can be found in [package.json](https://github.com/Zeta-Project/zeta/blob/master/webapp/package.json).
 
 ![](https://raw.githubusercontent.com/Zeta-Project/zeta/dev/webapp/assets/Zeta-Architecture-yFiles-Concept-Editor-Dev-Environment.png)
