@@ -2,13 +2,18 @@ With the **graphical Concept DSL** the underlying data structure for the later m
 
 The following illustrations show examples of the rules for a simple Petri net. 
 
-![](https://raw.githubusercontent.com/Zeta-Project/zeta/dev/webapp/assets/concept_editor.PNG)
 ### Toolbar
-The following functions are available in the toolbar: Save, Zoom to original size, Fit Content, Cut, Copy, Paste, Undo, Redo, Snapping, activet grid, Run Layout
-![](https://raw.githubusercontent.com/Zeta-Project/zeta/dev/webapp/assets/concept_editor_toolbar.PNG)
+The following functions are available in the toolbar: Save, Zoom to original size, Fit Content, Cut, Copy, Paste, Undo, Redo, Snapping, activet grid, Run Layout:
+![](https://raw.githubusercontent.com/Zeta-Project/zeta/dev/webapp/assets/property_panal.PNG)
+In this picture you can see how the active grid looks and how the snapping option works.
 
-### Edit Node
-![](https://raw.githubusercontent.com/Zeta-Project/zeta/dev/webapp/assets/concept_editor_editNode.PNG)
+### Edit
+When activating toggle editing in the toolbar you can edit the Nodes and the Edges. For editing you can use the property panel on the right or inline edditing. Select the node and click the field you want to edit.
 
-### Edit Node with Properties
-![](https://raw.githubusercontent.com/Zeta-Project/zeta/dev/webapp/assets/concept_editor_editNodeProperties.PNG)
+#### Edges
+For edges you can select the kind of edge you want to use and click at the node you want to conect it to.
+![](https://raw.githubusercontent.com/Zeta-Project/zeta/dev/webapp/assets/edge_editing.PNG)
+
+#### Node
+There ar multiple options you can change for nodes. You can change the name of the node and the discribtion. You can make a node abstract and you can add or remove methods and attributes and rename those. By hovering to the left you can add new Nodes from the drag and drop panel. Just click at the kind of node you want to add and pull it into you graph diagram.
+![](https://raw.githubusercontent.com/Zeta-Project/zeta/dev/webapp/assets/property_panal.PNG)
