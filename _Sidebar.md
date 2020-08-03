@@ -2,7 +2,7 @@
 #### Basic information
 * [Table of Content](https://github.com/Zeta-Project/zeta/wiki/Table-of-Content)
 * [Wiki Home](https://github.com/Zeta-Project/zeta/wiki)
-* [Zeta Workflow](https://github.com/Zeta-Project/zeta/wiki/Workflow)
+* [Workflow](https://github.com/Zeta-Project/zeta/wiki/Workflow)
 * [Technologies](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys)
 * [Architecture](https://github.com/Zeta-Project/zeta/wiki/Zeta-Architecture)
 * [yFiles](https://github.com/Zeta-Project/zeta/wiki/yFiles)
