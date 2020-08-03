@@ -16,10 +16,9 @@ All relevant files can be found in the [webapp](https://github.com/Zeta-Project/
 For the build management we use yarn. <br>
 All scripts and dependencies can be found in [package.json](https://github.com/Zeta-Project/zeta/blob/dev/webapp/package.json).
 
-In This Diagram, you can see the structure of the webapp, it´s dependencies and function. 
+In This Diagram, you can see the structure of the webapp, it´s dependencies and functions. 
 
-![](https://raw.githubusercontent.com/Zeta-Project/zeta/dev/webapp/assets/Zeta-Architecture-yFiles-Concept-Editor-Dev-Environment.png)
-![](https://user-images.githubusercontent.com/56830738/89215350-cbf18500-d5c8-11ea-9298-f1ca6945c92c.jpg)
+![Dependency diagram](https://user-images.githubusercontent.com/56830738/89215350-cbf18500-d5c8-11ea-9298-f1ca6945c92c.jpg)
 ## Unit tests
 For unit tests in the frontend we use [Jest](https://facebook.github.io/jest/), a lightweight framework used by facebook.
 
