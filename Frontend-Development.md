@@ -8,7 +8,7 @@ In addition, YFiles supports the integration of Vue.js.
 
 It is necessary to integrate the Vue-CLI setup. The application is now separated into different single-files components that use Vue events to communicate different interactions.
 
-The core library is focused on the view layer only, and is easy to pick up and integrate with other libraries or existing projects. We start our project in the  [webapp](https://github.com/Zeta-Project/zeta/tree/master/webapp) directory with "yarn run serve" to open our local host.
+The core library is focused on the view layer only, and is easy to pick up and integrate with other libraries or existing projects. We start our project in the  [webapp](https://github.com/Zeta-Project/zeta/tree/dev/webapp) directory with "yarn run serve" to open our local host.
 
 
 All relevant files can be found in the [webapp](https://github.com/Zeta-Project/zeta/tree/master/webapp) directory.
