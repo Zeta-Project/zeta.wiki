@@ -4,6 +4,7 @@ The following illustrations show examples of the rules for a simple Petri net.
 
 ### Toolbar
 The following functions are available in the toolbar: Save, Zoom to original size, Fit Content, Cut, Copy, Paste, Undo, Redo, Snapping, activet grid, Run Layout:
+![](https://raw.githubusercontent.com/Zeta-Project/zeta/refactoring/webapp/assets/property_panal.PNG)
 ![](https://raw.githubusercontent.com/Zeta-Project/zeta/dev/webapp/assets/property_panal.PNG)
 In this picture you can see how the active grid looks and how the snapping option works.
 
@@ -12,8 +13,10 @@ When activating toggle editing in the toolbar you can edit the Nodes and the Edg
 
 #### Edges
 For edges you can select the kind of edge you want to use and click at the node you want to conect it to.
+![](https://raw.githubusercontent.com/Zeta-Project/zeta/refactoring/webapp/assets/edge_editing.PNG)
 ![](https://raw.githubusercontent.com/Zeta-Project/zeta/dev/webapp/assets/edge_editing.PNG)
 
 #### Node
 There ar multiple options you can change for nodes. You can change the name of the node and the discribtion. You can make a node abstract and you can add or remove methods and attributes and rename those. By hovering to the left you can add new Nodes from the drag and drop panel. Just click at the kind of node you want to add and pull it into you graph diagram.
+![](https://raw.githubusercontent.com/Zeta-Project/zeta/refactoring/webapp/assets/property_panal.png)
 ![](https://raw.githubusercontent.com/Zeta-Project/zeta/dev/webapp/assets/property_panal.PNG)
