@@ -11,7 +11,7 @@ It is necessary to integrate the Vue-CLI setup. The application is now separated
 The core library is focused on the view layer only, and is easy to pick up and integrate with other libraries or existing projects. We start our project in the  [webapp](https://github.com/Zeta-Project/zeta/tree/dev/webapp) directory with "yarn run serve" to open our local host.
 
 
-All relevant files can be found in the [webapp](https://github.com/Zeta-Project/zeta/tree/master/webapp) directory.
+All relevant files can be found in the [webapp](https://github.com/Zeta-Project/zeta/tree/dev/webapp) directory.
 
 For the build management we use the Node Package Manager (npm). <br>
 All scripts and dependencies can be found in [package.json](https://github.com/Zeta-Project/zeta/blob/master/webapp/package.json).
