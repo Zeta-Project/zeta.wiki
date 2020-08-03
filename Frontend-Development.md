@@ -19,7 +19,7 @@ All scripts and dependencies can be found in [package.json](https://github.com/Z
 In This Diagram, you can see the structure of the webapp, it´s dependencies and function. 
 
 ![](https://raw.githubusercontent.com/Zeta-Project/zeta/dev/webapp/assets/Zeta-Architecture-yFiles-Concept-Editor-Dev-Environment.png)
-![](file:///C:/Users/Admin/Downloads/Frontend.jpg)
+![](https://user-images.githubusercontent.com/56830738/89214952-09a1de00-d5c8-11ea-98b2-dfbcfba3f74b.jpg)
 ## Unit tests
 For unit tests in the frontend we use [Jest](https://facebook.github.io/jest/), a lightweight framework used by facebook.
 
