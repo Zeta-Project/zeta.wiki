@@ -22,8 +22,8 @@ For unit tests in the frontend we use [Jest](https://facebook.github.io/jest/), 
 
 ## Setup
 The following items are required for development.
-* A working installation of NPM  [(Installation-Guide)](https://docs.npmjs.com/getting-started/installing-node)
-* An IDE that fully supports NPM and Jest. For example, IntelliJ or WebStorm
+* A working installation of yarn  [(Installation-Guide)](https://classic.yarnpkg.com/en/docs/cli/install)
+* An IDE that fully supports yarn and Jest. For example, IntelliJ or WebStorm
 
 ## Tests & Debugging inside the IDE (WebStorm)
 * [Debugging](https://medium.com/@OlegVaraksin/debug-javascript-code-from-webstorm-or-intellij-idea-672edf922f78)
