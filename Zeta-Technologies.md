@@ -1,20 +1,21 @@
 The technologies used in Zeta are explained and classified below. _[German Version](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologien)_
 
-* [(Ace/Brace)]
-* [Webpack]
-* [Node.js]
-* [NPM]
-* [Yarn]
-* [Browserify]
-* [ES 6 Modules](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Es-6-modules)
-* [Silhouette](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Zeta-Silhouette)
-* [Bower](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Bower)
-* [Play Framework](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Play-Framework) 
-* Docker
+* (Ace/Brace)
 * Babel
+* Bower
+* Browserify
+* Docker
+* ES 6 Modules
 * jest
+* Node.js
+* NPM
+* Play Framework 
 * puppeteer
+* Silhouette
 * vue.js
+* Webpack
+* Yarn
+
 
 ## Ace-Editor (Brace)
 Ace (Ajax.org Cloud9 Editor) is an embeddable open source code editor for JavaScript and web applications, which offers a variety of features, especially auto-completion and syntax highlighting for over 100 languages. Brace is a browserify compatible variant of the Ace-Editor. In the Zeta project, brace is used to define DSL's in the Zeta code editor (DSL editor). Due to compatibility problems with Webpack, the Ace-Editor could not be used directly.
