@@ -65,6 +65,6 @@ Puppeteer API is not designed for testing and it doesn't provide you with the wh
 
 ## vue.js
 
-Vue.js is a progressive framework for building user interfaces. It uses a virtual DOM and works with single file components for better performance and reusability. you can read more information about vue.js in[Frontend Development](https://github.com/Zeta-Project/zeta/wiki/Frontend-Development)
+Vue.js is a progressive framework for building user interfaces. It uses a virtual DOM and works with single file components for better performance and reusability. you can read more information about vue.js in [Frontend Development](https://github.com/Zeta-Project/zeta/wiki/Frontend-Development).
 
 
