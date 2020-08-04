@@ -12,6 +12,7 @@ The technologies used in Zeta are explained and classified below. _[German Versi
 * [Polymer](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Polymer)
 * [Play Framework](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Play-Framework) 
 * Docker
+* [Babel]
 
 ## Ace-Editor (Brace)
 Ace (Ajax.org Cloud9 Editor) is an embeddable open source code editor for JavaScript and web applications, which offers a variety of features, especially auto-completion and syntax highlighting for over 100 languages. Brace is a browserify compatible variant of the Ace-Editor. In the Zeta project, brace is used to define DSL's in the Zeta code editor (DSL editor). Due to compatibility problems with Webpack, the Ace-Editor could not be used directly.
@@ -48,6 +49,9 @@ Bower is a web based Package Manager and can manage components that contain HTML
 
 ## Play Framework
 The Play Framework is an open-source web application framework which follows the model–view–controller (MVC) architectural pattern. It is written in Scala and usable from other programming languages that are compiled to JVM Bytecode, e.g. Java. It aims to optimize developer productivity by using convention over configuration, hot code reloading and display of errors in the browser.
+
+## Babel
+The Javascript compiler transforms modern Javascript into old Javascript, so that it is executable even for elderly browsers. The compiler can translate the new syntax into older syntax and thereby changes the source code of Javascript programs. This helps when target systems do not support new functions. 
 
 ## Polymer
 
