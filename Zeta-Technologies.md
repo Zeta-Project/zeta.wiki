@@ -1,11 +1,11 @@
 The technologies used in Zeta are explained and classified below. _[German Version](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologien)_
 
-* [(Ace/Brace)](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#ace-editor-brace)
-* [Webpack](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#webpack)
-* [Node.js](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#nodejs)
-* [NPM](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#npm)
-* [Yarn](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Yarn)
-* [Browserify](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Browserify)
+* [(Ace/Brace)]
+* [Webpack]
+* [Node.js]
+* [NPM]
+* [Yarn]
+* [Browserify]
 * [ES 6 Modules](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Es-6-modules)
 * [Silhouette](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Zeta-Silhouette)
 * [Bower](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Bower)
