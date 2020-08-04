@@ -7,9 +7,18 @@ Vue.js uses a virtual dom. A virtual DOM can be thought of as an abstract duplic
 
 It works with single-file component that put all code from HTML to CSS to Javascript in one file, making the code clearer, leaner and easier to understand. Dynamic bundling makes it possible to store HTML, JavaScript and CSS in separate files - nevertheless, the principle of a closed component applies here. Normally, all three components are written to one file. Small components have the advantage of being testable, maintainable and easy to extend. These components therefore follow the principle of Separation of Concerns. This principle means that responsibilities are strictly separated. A single component fulfils exactly one task, no more and no less. This ensures that the component can be used universally.
 
-In addition, YFiles supports the integration of Vue.js.
+The advantages and therefore the reason for using Vue.js in this project are listed below:
+- Existing interface connection with yFiles
+- Good documentation with best-practice examples
+- Does not require additional languages such as Typescript or JSX
+- Modular and slim design
+- Flexibility: Gradual integration of the existing project 
+- Good performance
+- Tooling (vue-CLi, vue-DevTools for Chrome)
+- Large and lively community for problem solving
+- Teaching at the HTWG, easier access for follow-up projects
 
-It is necessary to integrate the Vue-CLI setup. The application is now separated into different single-files components that use Vue events to communicate different interactions.
+It is necessary to integrate the Vue-CLI setup. The application is now separated into different single-files components that use Vue events to communicate different interactions. The[Installation Guide](https://cli.vuejs.org/guide/installation.html) explains how to set up the Vue-CLI.
 
 The core library is focused on the view layer only, and is easy to pick up and integrate with other libraries or existing projects. We start our project in the  [webapp](https://github.com/Zeta-Project/zeta/tree/dev/webapp) directory with "yarn run serve" to open our local host.
 
