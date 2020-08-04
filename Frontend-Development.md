@@ -32,7 +32,7 @@ In This Diagram, you can see the structure of the webapp, it´s dependencies and
 
 ![Dependency diagram](https://user-images.githubusercontent.com/56830738/89215350-cbf18500-d5c8-11ea-9298-f1ca6945c92c.jpg)
 ## Unit tests
-For unit tests in the frontend we use [Jest], a lightweight framework used by facebook. Additionally, yFiles needs its own test-environment, therefore we also use puppeeter. Unfortunately there is a problem with unit testing: regular unit tests with Jest are executed in Node and use JSDOM to simulate a browser environment.  Unfortunately, JSDOM is not yet mature enough to work with yFiles. Therefore, unit tests in this environment can only be executed by stubbing/mocking yFiles.
+For unit tests in the frontend we use Jest, a lightweight framework used by facebook. Additionally, yFiles needs its own test-environment, therefore we also use puppeeter. Unfortunately there is a problem with unit testing: regular unit tests with Jest are executed in Node and use JSDOM to simulate a browser environment.  Unfortunately, JSDOM is not yet mature enough to work with yFiles. Therefore, unit tests in this environment can only be executed by stubbing/mocking yFiles.
 However, you can run integration/acceptance tests for yFiles components together with Puppeteer and a remote browser. The tests are executed by starting the application and running "yarn run serve-integration tests" followed by "yarn run test:integration".
 
 ## Setup
