@@ -30,8 +30,9 @@ In This Diagram, you can see the structure of the webapp, it´s dependencies and
 
 ![Dependency diagram](https://user-images.githubusercontent.com/56830738/89215350-cbf18500-d5c8-11ea-9298-f1ca6945c92c.jpg)
 ## Unit tests
-For unit tests in the frontend we use Jest, a lightweight framework used by facebook. Additionally, yFiles needs its own test-environment, therefore we also use puppeeter. Unfortunately there is a problem with unit testing and yFiles: regular unit tests with Jest are executed in Node and use JSDOM to simulate a browser environment.  Unfortunately, JSDOM is not yet mature enough to work with yFiles. Therefore, unit tests in this environment can only be executed by stubbing/mocking yFiles.
+For unit tests in the frontend we use Jest, a lightweight framework used by facebook. yFiles needs its own testing-environment, because regular unit tests with Jest are executed in Node and use JSDOM to simulate a browser environment. Unfortunately, JSDOM is not yet mature enough to work with yFiles therefore we also use a puppeeter environment. Unit tests in this environment can only be executed by stubbing/mocking yFiles.
 However, you can run integration/acceptance tests for yFiles components together with Puppeteer and a remote browser. The tests are executed by starting the application and running "yarn run serve-integration tests" followed by "yarn run test:integration".
+For testing Vue-components, there is a specific Jest module needed. Vue-Files consist of different kinds of code, such as HTML and JavaScript Code. These two specific testing setups prevent that vue and yFiles can be tested at the same time (for now). yFiles needs a specific environment for testing and vue needs specific jest modules, which causes import and execution error while testing.
 
 ## Setup
 The following items are required for development.
