@@ -1,4 +1,4 @@
-The technologies used in Zeta are explained and classified below. _[German Version](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologien)_
+The technologies used in Zeta are explained and classified below.
 
 * (Ace/Brace)
 * Babel
@@ -41,7 +41,7 @@ Node.js is not a framework or library, but a server-side runtime environment bas
 * has integrated modules(npm modules can be added)
 
 ## NPM
---TRANSLATE-- NPM is a package manager for the administration of modules for node.js, so also the name (Node Package Manager). In recent years, however, NPM has become a widely used standard in the JavaScript world. According to Node.js, the NPM repository is now considered the world's largest ecosystem for OSS libraries. A comparable technology is, for example, Maven, a package manager for Java.
+NPM is a package manager for the administration of modules for node.js, so also the name (Node Package Manager). In recent years, however, NPM has become a widely used standard in the JavaScript world. According to Node.js, the NPM repository is now considered the world's largest ecosystem for OSS libraries. A comparable technology is, for example, Maven, a package manager for Java.
 
 ## Play Framework
 The Play Framework is an open-source web application framework which follows the model–view–controller (MVC) architectural pattern. It is written in Scala and usable from other programming languages that are compiled to JVM Bytecode, e.g. Java. It aims to optimize developer productivity by using convention over configuration, hot code reloading and display of errors in the browser.
