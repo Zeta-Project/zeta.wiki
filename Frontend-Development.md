@@ -2,10 +2,8 @@
 
 ## Vue.js Framework
 Before the integration of Vue.js, the project did not have a framework for Front-End development. As a result, a complex and non-transparent project structure was established.
-Vue.js is a progressive framework for building the User Interface. It does not need a complex installation and is designed from the ground up to be incrementally adoptable.
-Vue.js uses a virtual dom. A virtual DOM can be thought of as an abstract duplicate of the actual DOM.  The size of the copy is much smaller because it contains only those parts that can actually change. Whenever DOM updates are to be made, they are first made one by one in the virtual DOM. An intelligent algorithm then compares the differences in one go in the actually rendered DOM.
-
-It works with single-file component that put all code from HTML to CSS to Javascript in one file, making the code clearer, leaner and easier to understand. Dynamic bundling makes it possible to store HTML, JavaScript and CSS in separate files - nevertheless, the principle of a closed component applies here. Normally, all three components are written to one file. Small components have the advantage of being testable, maintainable and easy to extend. These components therefore follow the principle of Separation of Concerns. This principle means that responsibilities are strictly separated. A single component fulfils exactly one task, no more and no less. This ensures that the component can be used universally. For further information we recommend looking at the [Vue.js Homepage](https://vuejs.org/).
+Vue.js is a progressive framework for building the User Interface. 
+It uses a virtual DOM and works with single-file components that put all code from HTML to CSS to Javascript in one file, making the code clearer, leaner and easier to understand. Dynamic bundling makes it possible to store HTML, JavaScript and CSS in separate files - nevertheless, the principle of a closed component applies here. Normally, all three components are written to one file. Small components have the advantage of being testable, maintainable and easy to extend. These components therefore follow the principle of Separation of Concerns. This principle means that responsibilities are strictly separated. This ensures that the component can be used universally. For further information we recommend looking at the [Vue.js Homepage](https://vuejs.org/).
 
 The advantages and therefore the reason for using Vue.js in this project are listed below:
 - Existing interface connection with yFiles
