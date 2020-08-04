@@ -9,10 +9,12 @@ The technologies used in Zeta are explained and classified below. _[German Versi
 * [ES 6 Modules](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Es-6-modules)
 * [Silhouette](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Zeta-Silhouette)
 * [Bower](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Bower)
-* [Polymer](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Polymer)
 * [Play Framework](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologys#Play-Framework) 
 * Docker
-* [Babel]
+* Babel
+* jest
+* puppeteer
+* vue.js
 
 ## Ace-Editor (Brace)
 Ace (Ajax.org Cloud9 Editor) is an embeddable open source code editor for JavaScript and web applications, which offers a variety of features, especially auto-completion and syntax highlighting for over 100 languages. Brace is a browserify compatible variant of the Ace-Editor. In the Zeta project, brace is used to define DSL's in the Zeta code editor (DSL editor). Due to compatibility problems with Webpack, the Ace-Editor could not be used directly.
@@ -53,5 +55,16 @@ The Play Framework is an open-source web application framework which follows the
 ## Babel
 The Javascript compiler transforms modern Javascript into old Javascript, so that it is executable even for elderly browsers. The compiler can translate the new syntax into older syntax and thereby changes the source code of Javascript programs. This helps when target systems do not support new functions. 
 
-## Polymer
+## jest
+Jest is a JavaScript testing framework maintained by Facebook, Inc. with a focus on simplicity. It works with projects using: Babel, TypeScript, Node.js, React, Angular and Vue.js. It aims to work out of the box and config free. Tests are parallelized by running them in their own processes to maximize performance.
+
+## puppeteer
+Puppeeter is a Node.js library created by Google, which provides a convenient API to control Headless Chrome.
+Puppeteer API is not designed for testing and it doesn't provide you with the whole functionality of a testing framework. Therefore, it can be used with Jest JavaScript testing framework.
+ We use Puppeeter in combination with jest to create tests.
+
+## vue.js
+
+Vue.js is a progressive framework for building user interfaces. It uses a virtual DOM and works with single file components for better performance and reusability. you can read more information about vue.js in[Frontend Development](https://github.com/Zeta-Project/zeta/wiki/Frontend-Development)
+
 
