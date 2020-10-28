@@ -17,20 +17,24 @@ You need to setup 3 things:
 1.  **MongoDB:**
     * to start, call in commandline: `mongod(.exe) --dbpath "*full path to where i want my dockerfiles to be stored*"`.
     * you can also create a batch/shell script containing this command. In windows you should replace `mongod` with the full path to mongod in double quotes. It also helps to add a `pause` / `read` at the end to catch possible errors if MongoDB shuts down unexpectedly.
-2. **Webapp:**
-    * If you are working under windows. Execute all webapp commands in MINGW (comes with git).
+2. **Frontend:**
+    * ~If you are working under windows. Execute all frontend commands in MINGW (comes with git).~
     * make sure yarn is installed.
-    * place a folder with a valid yFiles version in the same folder as the cloned zeta-folder.
-      Rename the folder to `yfiles-for-html`
-      your folder structure should now be like:
-        * `<your-path>/yfiles-for-html`
-        * `<your-path>/zeta`
-    * open `<your-path>/zeta/webapp/package.json`
-    * change the value of `"yfiles"` to `"../../yfiles-for-html"` 
-    * cd into the webapp directory
+    * clone the y-files repositories at the same level as your zeta repo. It should look like this:
+```
+.
+├── yFiles-dev-key
+├── yFiles-for-html
+│   ├── impl
+│   └── typings
+└── zeta
+    ├── api
+    ├── frontend
+    └── mongodb
+```
+    * cd into the frontend directory
     * call: `yarn`
-    * call: `./node_modules/.bin/bower install --allow-root`
-    * to start, call: `yarn start`
+    * to start, call: `yarn serve`
 3. **IntelliJ IDEA:**
     * File | Open -> folder Zeta/api
     * VCS | Enable Version Control Integration -> git
@@ -63,3 +67,7 @@ To start Zeta in development mode, you need to start 3 things.
 If you change something in the code. You just need to press refresh and IntelliJ will recompile the project.
 
 **If you intend to change anything in the webapp. Remove it from the webapp and add it into the play app**
+
+***
+
+***
