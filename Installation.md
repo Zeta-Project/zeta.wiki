@@ -21,17 +21,17 @@ You need to setup 3 things:
     * ~If you are working under windows. Execute all frontend commands in MINGW (comes with git).~
     * make sure yarn is installed.
     * clone the y-files repositories at the same level as your zeta repo. It should look like this:
-```
-.
-├── yFiles-dev-key
-├── yFiles-for-html
-│   ├── impl
-│   └── typings
-└── zeta
-    ├── api
-    ├── frontend
-    └── mongodb
-```
+      ```bash
+        .
+        ├── yFiles-dev-key
+        ├── yFiles-for-html
+        │   ├── impl
+        │   └── typings
+        └── zeta
+            ├── api
+            ├── frontend
+            └── mongodb
+      ```
     * cd into the frontend directory
     * call: `yarn`
     * to start, call: `yarn serve`
