@@ -57,6 +57,12 @@ docker-compose up -d api
 
 On first run this can take up to 30min (thx to SBT). After this time Zeta is available via [http://localhost](http://localhost)
 
+## Error Handling
+If MongoDB is failing to start with an error connected to WiredTiger, check out this post:
+https://stackoverflow.com/questions/54911021/unable-to-start-docker-mongo-image-on-windows
+
+The problem should be fixed after modifying the docker-compose file. Maybe you have to create a docker volume "mongodata" first.
+
 ## Create a Generator
 Two steps are required to create a generator.
 
