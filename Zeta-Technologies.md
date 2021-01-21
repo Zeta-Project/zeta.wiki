@@ -12,6 +12,7 @@ The technologies used in Zeta are explained and classified below.
 * Play Framework 
 * puppeteer
 * vue.js
+* Vuetify
 * Webpack
 * Yarn
 
@@ -53,6 +54,9 @@ Puppeteer API is not designed for testing and it doesn't provide you with the wh
 
 ## vue.js
 Vue.js is a progressive framework for building user interfaces. It uses a virtual DOM and works with single file components for better performance and reusability. you can read more information about vue.js in [Frontend Development](https://github.com/Zeta-Project/zeta/wiki/Frontend-Development).
+
+## Vuetify
+Vuetify is a framework that can be used to develop rich and engaging UIs for web and mobile applications. This library is based on the existing vue.js.
 
 ## Webpack
 Webpack is a module packer that bundles JavaScript files for use in the browser into one or a few files (js bundles). With appropriate plug-ins, also elements such as HTML, CSS or SVG files can be converted to JavaScript files. The default name of the created configuration file is webpack.config.js. However, webpack requires the installation of Node.js. It is important to note that there is a significant difference between module packers and module loaders. While module loader tools load modules at runtime, module packers pack the modules before they are loaded in the browser. Similar technologies are Gulp, Grunt or node-browserify.
