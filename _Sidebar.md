@@ -6,6 +6,7 @@
 * [Technologies](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologies)
 * [Architecture](https://github.com/Zeta-Project/zeta/wiki/Zeta-Architecture)
 * [yFiles](https://github.com/Zeta-Project/zeta/wiki/yFiles)
+* [Team SS 20 - WS 20/21 Präsentation](https://github.com/Zeta-Project/zeta/wiki/Team-SS-20---WS-20-21-Pr%C3%A4sentation)
 
 #### Developer Guide
 * [Installation Guide](https://github.com/Zeta-Project/zeta/wiki/Installation)
