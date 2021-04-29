@@ -129,3 +129,9 @@ diagram petriNet {
     }
 }
 ```
+
+## Model Instance Editor Examples
+
+![Petri Net Model Instance Editor Example 1](https://github.com/Zeta-Project/zeta/blob/dev/api/wiki/petri-net-example-model-editor-1.png)
+![Petri Net Model Instance Editor Example 2](https://github.com/Zeta-Project/zeta/blob/dev/api/wiki/petri-net-example-model-editor-2.png)
+![Petri Net Model Instance Editor Example 3](https://github.com/Zeta-Project/zeta/blob/dev/api/wiki/petri-net-example-model-editor-3.png)
