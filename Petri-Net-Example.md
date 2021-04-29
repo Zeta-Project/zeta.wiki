@@ -6,7 +6,8 @@ This is an example project of a petri net.
 
 ## Shape DSL
 
-`node placeNode for Place {
+```
+node placeNode for Place {
     edges { 
         arcPlaceTransition
     }
@@ -74,4 +75,5 @@ edge arcTransitionPlace for Transition.Arc2 {
             point(x: 10, y: -5)
         }
     }
-}`
+}
+```
