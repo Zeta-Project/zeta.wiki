@@ -77,3 +77,55 @@ edge arcTransitionPlace for Transition.Arc2 {
     }
 }
 ```
+
+## Style DSL
+
+```
+style placeStyle {
+    description = "Style for place"
+    line-color = black
+    line-style = dashed
+    line-width = 3
+    background-color = white
+}
+
+style tokenStyle {
+    description = "Style for token"
+    line-color = black
+    line-style = dashed
+    line-width = 3
+    background-color = black
+}
+
+style transitionStyle {
+    description = "Style for transition"
+    line-color = black
+    line-style = dashed
+    line-width = 3
+    background-color = black
+}
+
+style defaultEdge {
+    description = "Style for default edge"
+    line-width = 1
+    line-color = black
+}
+
+style arrow {
+    description = "Style for arrow"
+    line-width = 3
+    background-color = black
+}
+```
+
+## Diagram DSL
+
+```
+diagram petriNet {
+    palette node {
+        placeNode
+        transitionNode
+        tokenNode
+    }
+}
+```
