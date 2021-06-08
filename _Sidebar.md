@@ -25,6 +25,7 @@
 * [Exporter for Graphical DSL Instance](https://github.com/Zeta-Project/zeta/wiki/Exporter-for-Graphical-DSL-Instance)
 * [Generator Transformer](https://github.com/Zeta-Project/zeta/wiki/Generator-Transformer)
 * [Petri Net Example](https://github.com/Zeta-Project/zeta/wiki/Petri-Net-Example)
+* [State Diagram Example](https://github.com/Zeta-Project/zeta/wiki/State-Diagram-Example)
 #### Futher Informations
 * [Troubleshooting](https://github.com/Zeta-Project/zeta/wiki/Troubleshooting)
 * [Concepts](https://github.com/Zeta-Project/zeta/wiki/Conceptions)
