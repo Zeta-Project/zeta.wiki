@@ -159,7 +159,7 @@ diagram petriNet {
 ![Petri Net Model Instance Editor Example 1](https://github.com/Zeta-Project/zeta/blob/dev/api/wiki/petrinet-example.PNG)
 
 ### Example 2: Beer bottle filling line
-
+[Source](http://www.informatikdidaktik.de/HyFISCH/Informieren/Nebenlaeufigkeit/PetriNetze.pdf)
 ![Petri Net Model Instance Editor Example 2](https://github.com/Zeta-Project/zeta/blob/dev/api/wiki/petrinet-example2.PNG)
 
 ### Example 3: colored Petrinet
