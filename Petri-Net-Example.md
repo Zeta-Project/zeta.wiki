@@ -12,20 +12,28 @@ node placeNode for Place {
         arcPlaceTransition
     }
     style: placeStyle
-    sizeMin(width: 200, height: 400)
-    sizeMax(width: 200, height: 400)
+    sizeMin(width: 50, height: 50)
+    sizeMax(width: 50, height: 50)
     resizing(horizontal: false, vertical: false, proportional: false)
     ellipse {
         size(width: 50, height: 50)
         position(x: 0, y: 50)
+         textfield {
+            style: labelStyle
+            identifier: placeName
+            position(x: -25, y: -40)
+            size(width: 125, height: 15)
+            editable: true
+            align(horizontal: middle, vertical: middle)
+        }
     }
 }
 
 node tokenNode for Token {
     edges {}
     style: tokenStyle
-    sizeMin(width: 200, height: 400)
-    sizeMax(width: 200, height: 400)
+    sizeMin(width: 10, height: 10)
+    sizeMax(width: 10, height: 10)
     resizing(horizontal: false, vertical: false, proportional: false)
     ellipse {
         size(width: 10, height: 10)
@@ -38,12 +46,20 @@ node transitionNode for Transition {
         arcTransitionPlace
     }
     style: transitionStyle
-    sizeMin(width: 200, height: 400)
-    sizeMax(width: 200, height: 400)
+    sizeMin(width: 20, height: 50)
+    sizeMax(width: 20, height: 50)
     resizing(horizontal: false, vertical: false, proportional: false)
     rectangle {
         size(width: 20, height: 50)
         position(x: 0, y: 50)
+         textfield {
+            style: labelStyle
+            identifier: transitionName
+            position(x: -10, y: -40)
+            size(width: 125, height: 15)
+            editable: true
+            align(horizontal: middle, vertical: middle)
+        }
     }
 }
 
@@ -116,6 +132,12 @@ style arrow {
     line-width = 3
     background-color = black
 }
+
+style labelStyle {
+   description = "Style for label"
+   background-color = white
+}
+
 ```
 
 ## Diagram DSL
@@ -132,13 +154,13 @@ diagram petriNet {
 
 ## Model Instance Editor Examples
 
-### Example 1
+### Example 1: tank process
 
-![Petri Net Model Instance Editor Example 1](https://github.com/Zeta-Project/zeta/blob/dev/api/wiki/petri-net-example-model-editor-1.png)
+![Petri Net Model Instance Editor Example 1](https://github.com/Zeta-Project/zeta/blob/dev/api/wiki/petrinet-example.PNG)
 
-### Example 2
+### Example 2: Beer bottle filling line
 
-![Petri Net Model Instance Editor Example 2](https://github.com/Zeta-Project/zeta/blob/dev/api/wiki/petri-net-example-model-editor-2.png)
+![Petri Net Model Instance Editor Example 2](https://github.com/Zeta-Project/zeta/blob/dev/api/wiki/petrinet-example2.PNG)
 
 ### Example 3
 
