@@ -162,6 +162,6 @@ diagram petriNet {
 
 ![Petri Net Model Instance Editor Example 2](https://github.com/Zeta-Project/zeta/blob/dev/api/wiki/petrinet-example2.PNG)
 
-### Example 3
+### Example 3: colored Petrinet
 
-![Petri Net Model Instance Editor Example 3](https://github.com/Zeta-Project/zeta/blob/dev/api/wiki/petri-net-example-model-editor-3.png)
+![Petri Net Model Instance Editor Example 3](https://github.com/Zeta-Project/zeta/blob/dev/api/wiki/petrinet-example3.png)
