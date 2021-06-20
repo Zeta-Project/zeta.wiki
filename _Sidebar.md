@@ -20,7 +20,6 @@
 * * [Shape](https://github.com/Zeta-Project/zeta/wiki/Shape-DSL)
 * * [Diagram](https://github.com/Zeta-Project/zeta/wiki/Diagram-DSL)
 * [Concept DSL](https://github.com/Zeta-Project/zeta/wiki/Concept-DSL)
-* [Examples DSL 2.0](https://github.com/Zeta-Project/zeta/wiki/DSL-2.0-Example)
 * [Rest API](https://github.com/Zeta-Project/zeta/wiki/REST-API)
 * [Exporter for Graphical DSL Instance](https://github.com/Zeta-Project/zeta/wiki/Exporter-for-Graphical-DSL-Instance)
 * [Generator Transformer](https://github.com/Zeta-Project/zeta/wiki/Generator-Transformer)
