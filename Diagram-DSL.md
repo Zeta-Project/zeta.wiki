@@ -1,9 +1,7 @@
 The **diagram DSL** is the link between the textual DSL's and the graphical editor (meta model).<br>
 It includes nodes in separated palettes to configure the graphical editor.
 
-**Note:** You can define multiple diagram to support several diagram types within in th graphical editors.
-
-**_Multiple diagrams are currently not implemented in the frontend!_**
+**Note:** You can define multiple diagram to support several diagram types within in the graphical editors.
 
 A diagram is described with:
 ```
