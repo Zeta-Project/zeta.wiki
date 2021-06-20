@@ -1,5 +1,3 @@
-![Concept Editor Image](https://github.com/Zeta-Project/zeta/blob/dev/api/wiki/concept-editor.PNG)
-
 With the **graphical Concept DSL** the underlying data structure for the later model instance can be defined. It can seen as a Rule Builder.
 
 The following illustrations show examples of the rules for a simple Petri net. 
@@ -15,3 +13,6 @@ For edges you can select the kind of edge you want to use and click at the node 
 
 #### Node
 There are multiple options you can change for nodes. You can change the name of the node and the description. You can make a node abstract and you can add or remove methods and attributes and rename those. By hovering to the left you can add new Nodes from the drag and drop panel. Just click at the kind of node you want to add and pull it into you graph diagram.
+
+
+![Concept Editor Image](https://github.com/Zeta-Project/zeta/blob/dev/api/wiki/concept-editor.PNG)
