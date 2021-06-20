@@ -6,3 +6,5 @@ The basic structure is given by the DSLs which were defined specifically for the
 
 Graphical DSL:  
 **[Concept](https://github.com/Zeta-Project/zeta/wiki/Concept-DSL)** - The graphical DSL is also called Meta Model. With this DSL the underlying data structure for the later model instance can be defined.
+
+![DSL](https://github.com/Zeta-Project/zeta/blob/dev/api/wiki/dsls.PNG)
