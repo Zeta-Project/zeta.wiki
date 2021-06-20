@@ -27,7 +27,7 @@ style <identifier> extends <identifier,identifier> { [Attributes] }
 
 *Color = javafx.scene.paint.Color
 
-### Example with Image
+### Example
 ```
 style corperateStyle {
   background-color = red
