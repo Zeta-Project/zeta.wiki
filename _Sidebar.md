@@ -27,6 +27,6 @@
 * Examples
 * * [Petri Net Example](https://github.com/Zeta-Project/zeta/wiki/Petri-Net-Example)
 * * [State Diagram Example](https://github.com/Zeta-Project/zeta/wiki/State-Diagram-Example)
-#### Futher Informations
+#### Further Informations
 * [Troubleshooting](https://github.com/Zeta-Project/zeta/wiki/Troubleshooting)
 * [Zeta before migration](https://github.com/Zeta-Project/zeta/wiki/Zeta-before-migration-to-yfiles)
