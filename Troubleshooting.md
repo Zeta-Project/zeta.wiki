@@ -1,4 +1,4 @@
-### Ubuntu 18.10+ ~~and Java(FX) 8~~
+### Ubuntu 18.10+
 
 To start zeta dev environment Java 11 is necessary.
 In case of Ubuntu 18.10+ you have to add ubuntu bionic repository first:
