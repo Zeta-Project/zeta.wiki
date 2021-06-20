@@ -1,4 +1,4 @@
-![Zeta Logo](https://avatars3.githubusercontent.com/u/29041085?s=150&v=4)
+<img src="https://avatars3.githubusercontent.com/u/29041085?s=150&v=4" alt="Snowplow logo" title="Snowplow" align="right" />
 
 Zeta is a tool for automatically generating a graphical DSL from a range of textual DSLs. In combination with a suitable meta-model, you render these text definitions for a generator that creates a graphical editor for the web. So it can bee seen as a Model-driven generation of graphical editors with the goal to generate simulations from a graphical DSL.
 
