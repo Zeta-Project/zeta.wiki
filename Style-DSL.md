@@ -28,7 +28,6 @@ style <identifier> extends <identifier,identifier> { [Attributes] }
 *Color = javafx.scene.paint.Color
 
 ### Example with Image
-![Style_DSL_Example](https://github.com/Zeta-Project/zeta/blob/master/wiki/style_dsl_example_wiki.png)
 ```
 style corperateStyle {
   background-color = red
