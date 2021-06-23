@@ -17,10 +17,10 @@ After installation you have to checkout this repository on your local system.
 
 List of Docker Compose services:
 
-- **images** Build generator images
-- **api** Webpage, Auth, REST API, ...
-- **mongodb** NoSQL database
-- **webapp** Web application for generators
+- **images:** Build generator images
+- **api:** Webpage, Auth, REST API, ...
+- **mongodb:** NoSQL database
+- **webapp:** Web application for generators
 
 ## Getting Started
 To build the **webapp** container, you have to set the repository environment first.
