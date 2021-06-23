@@ -65,7 +65,7 @@ The problem should be fixed after modifying the docker-compose file. Maybe you h
 Two steps are required to create a generator.
 
 1. **Create a Docker Image**
-First you need to create a Docker image for the execution of a generator. A few examples can be found in the [images](./api/images/generator) directory. An example how to build an image can be found in [createDockerImages.sh](/api/createDockerImages.sh), which is primarly used by the images service (docker-compose).
+First you need to create a Docker image for the execution of a generator. A few examples can be found in the images directory. An example how to build an image can be found in createDockerImages.sh, which is primarly used by the images service (docker-compose).
 
 2. **Make the Docker Image available**
 After an image was created we need to create a document in the database which links to the Docker image. The created document will make the previous created Docker image available for users.
