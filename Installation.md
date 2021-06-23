@@ -70,7 +70,8 @@ To start Zeta in development mode, you need to start 3 things.
    Make sure that all sbt packages are loaded and indexing is complete. This may take some time. Feel free to grab a snack or coffee while waiting. 
    Start the Play2 configuration you created. If you are getting an error in zeta/api/server/server.sbt file caused by ZetaBuild, try to delete the two folders:
    * `zeta/api/project/project`
-   * `zeta/api/project/target`<br>
+   * `zeta/api/project/target`
+
    Afterwards press: `File | Invalidate Caches/ Restart ...`. Then try to run Play2 again.
 
 If you change something in the code you just need to press refresh and IntelliJ will recompile the project.
