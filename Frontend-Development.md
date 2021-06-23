@@ -31,9 +31,9 @@ For unit tests in the frontend we use Jest, a lightweight framework used by Face
 For testing Vue components, a specific Jest module is needed. Vue files consist of different kinds of code, such as HTML and JavaScript. These two specific testing setups prevent that Vue and yFiles can be tested at the same time (for now). yFiles needs a specific environment for testing and Vue needs specific Jest modules, which causes import and execution error while testing.
 
 ### Setup
-The following items are required for development.
+The following items are required for development:
 * A working installation of Yarn [(Installation Guide)](https://classic.yarnpkg.com/en/docs/cli/install)
-* An IDE that fully supports Yarn and Jest, for example IntelliJ or WebStorm.
+* An IDE that fully supports Yarn and Jest, for example IntelliJ or WebStorm
 
 ### Tests & Debugging inside the IDE (WebStorm)
 * [Debugging](https://medium.com/@OlegVaraksin/debug-javascript-code-from-webstorm-or-intellij-idea-672edf922f78)
