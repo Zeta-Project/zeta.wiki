@@ -27,8 +27,8 @@ To build the **webapp** container, you have to set the repository environment fi
 At first, you have to create a developer token with your GitHub account. 
 1. Login on the GitHub page.
 2. Navigate to your accout settings.
-3. Under the `Developer setting` create a `Personal access token`.
-4. Select the `repo` scope and push the `Generate token` button at the bottom of the page.
+3. Under `Developer settings` create a personal access token.
+4. Select the `repo` scope and push the `Generate new token` button at the bottom of the page.
 5. Copy your token and **keep it secret**.
 6. To set the env variable, there are two ways to do this:
   - Create in the root folder of the repository the `.env` file and insert the token like `TOKEN=<Your token>`.
@@ -64,8 +64,8 @@ The problem should be fixed after modifying the docker-compose file. Maybe you h
 ## Create a Generator
 Two steps are required to create a generator.
 
-1. **Create a Docker Image**
+1. **Create a Docker Image:**
 First you need to create a Docker image for the execution of a generator. A few examples can be found in the images directory. An example how to build an image can be found in createDockerImages.sh, which is primarly used by the images service (docker-compose).
 
-2. **Make the Docker Image available**
+2. **Make the Docker Image available:**
 After an image was created we need to create a document in the database which links to the Docker image. The created document will make the previous created Docker image available for users.
