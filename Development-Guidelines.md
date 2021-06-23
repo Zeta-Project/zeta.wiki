@@ -1,9 +1,9 @@
 ## Scala Guidelines
 In the Zeta API project we use the linter [Scalastyle](https://github.com/scalastyle) for the Scala language.
 The following is a fairly simple set of Scala and JavaScript guidelines.
-The Scalastyle is based on the linter rules.
-The documentation can be found on the official page: [www.scalastyle.org](http://www.scalastyle.org/)
-All implemented rules and their usage can be found here: [Available rules and documentation (V.1.0.0)](http://www.scalastyle.org/rules-1.0.0.html)
+The Scalastyle is based on the linter rules.<br>
+The documentation can be found on the official page: [www.scalastyle.org](http://www.scalastyle.org/)<br>
+All implemented rules and their usage can be found here: [Available rules and documentation (V.1.0.0)](http://www.scalastyle.org/rules-1.0.0.html)<br>
 All linter rules for this project are configured in [/api/scalastyle-config.xml](https://github.com/Zeta-Project/zeta/blob/master/api/scalastyle-config.xml)
 
 ### Usage
