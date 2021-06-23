@@ -1,6 +1,6 @@
 ## Setup
 
-Check out this repository. It needs to be located in an folder called **zeta**
+Check out this repository. It needs to be located in an folder called **zeta**.
 
 To setup Zeta for development mode, you need:
 * [Java 11 JDK](https://openjdk.java.net/install/)
