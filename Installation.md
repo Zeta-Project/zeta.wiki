@@ -64,8 +64,8 @@ To start Zeta in development mode, you need to start 3 things.
 
 1. **MongoDB:**
    Execute your script **or** call in command line: `mongod(.exe) --dbpath "*full path to where I want my Docker files to be stored*"`.
-2. **Webapp:**
-   In command line, navigate to zeta/webapp/. Now call: `yarn run dev`.
+2. **Frontend:**
+   In command line, navigate to zeta/frontend/. Now call: `yarn serve`.
 3. **IntelliJ IDEA:**
    Make sure that all sbt packages are loaded and indexing is complete. This may take some time. Feel free to grab a snack or coffee while waiting. 
    Start the Play2 configuration you created. If you are getting an error in zeta/api/server/server.sbt file caused by ZetaBuild, try to delete the two folders:
