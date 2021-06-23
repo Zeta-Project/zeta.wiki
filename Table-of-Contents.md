@@ -12,7 +12,7 @@
 * [Setup local via Docker](https://github.com/Zeta-Project/zeta/wiki/Docker)
 * [Setup on Server via Docker](https://github.com/Zeta-Project/zeta/wiki/Install-on-Server)
 * [Frontend Development](https://github.com/Zeta-Project/zeta/wiki/Frontend-Development)
-* [Development Guidelines](https://github.com/Zeta-Project/zeta/wiki/Development-Guidlines)
+* [Development Guidelines](https://github.com/Zeta-Project/zeta/wiki/Development-Guidelines)
 
 #### In the further **documentation** you can find general explanations of how Zeta works and a description of the relationships and the components.
 * [Textual DSLs](https://github.com/Zeta-Project/zeta/wiki/Textual-DSLs)
