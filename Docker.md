@@ -29,7 +29,7 @@ At first, you have to create a developer token with your GitHub account.
 2. Navigate to your accout settings.
 3. Under the `Developer setting` create a `Personal access token`.
 4. Select the `repo` scope and push the `Generate token` button at the bottom of the page.
-5. Copy your token and **keep it secrete**.
+5. Copy your token and **keep it secret**.
 6. To set the env variable, there are two ways to do this:
   - Create in the root folder of the repository the `.env` file and insert the token like `TOKEN=<Your token>`.
   - Set the env variable for your shell session. On Unix systems use `export TOKEN=<Your token>`.
