@@ -1,5 +1,5 @@
 # Zeta-Wiki
-#### Basic information
+#### Basic Information
 * [Table of Contents](https://github.com/Zeta-Project/zeta/wiki/Table-of-Contents)
 * [Wiki Home](https://github.com/Zeta-Project/zeta/wiki)
 * [Technologies](https://github.com/Zeta-Project/zeta/wiki/Zeta-Technologies)
