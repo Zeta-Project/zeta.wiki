@@ -794,24 +794,24 @@ Schema of the REST API response for the parsed Diagram DSL.
 
 **Structure**
 
-* editor
+* Editor
 ```
 - all JointJS (editor) specific JS-Files
 ```
 
-* style
+* Style
 ```
 - StyleGenerator.js
 - StyleGenerator.test.js
 ```
 
-* diagram
+* Diagram
 ```
 - DiagramGenerator.js
 - DiagramGenerator.test.js
 ```
 
-* shape
+* Shape
 ```
 - ShapeGenerator.js
 - ShapeGenerator.test.js
