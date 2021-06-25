@@ -1,23 +1,21 @@
-The **shape DSL**  can consist of edge elements, nodes elements or a combination of both. 
+The **Shape DSL** can consist of edge elements, node elements or a combination of both.
 
-An node is described with:
+A node is described with:
 
-`<node> <identifier> for <conceptElement> {  [<style>] [<sizeMin>] [<sizeMax>] [<resizing>] [<geoModels>] [<anchors>] }`
+`<node> <identifier> for <conceptElement> { [<style>] [<sizeMin>] [<sizeMax>] [<resizing>] [<geoModels>] [<anchors>] }`
 
 An edge is described with:
 
-`<edge> <identifier> for <conceptConnection> {  [<style>] <target>  [...<placing>] }`
-
+`<edge> <identifier> for <conceptConnection> { [<style>] <target> [...<placing>] }`
 
 The identifier is a string without a whitespace.
 
-Example node with edge:
-(all attributes are described later)
-```
+Example node with edge (all attributes are described later):
 
+```
 node classNode for Klasse {
-  edges { 
-      aggregation
+  edges {
+    aggregation
   }
   sizeMin(width: 200, height: 400)
   sizeMax(width: 200, height: 400)
@@ -25,37 +23,36 @@ node classNode for Klasse {
   rectangle {
     size(width: 200, height: 50)
     position(x: 0, y: 50)
-      textfield {
+    textfield {
       position(x: 0, y: 0)
-        identifier: text1
-        size(width: 10, height: 40)
-        editable: true
-      }
+      identifier: text1
+      size(width: 10, height: 40)
+      editable: true
+    }
   }
 }
 
 edge aggregation for Klasse.Aggregation {
-    target: Klasse
-    placing {
-        offset: 1.0
-        polygon {
-            point(x: 0, y: 0)
-            point(x: -20, y: 10)
-            point(x: -40, y: 0)
-            point(x: -20, y: -10)
-        }
+  target: Klasse
+  placing {
+    offset: 1.0
+    polygon {
+      point(x: 0, y: 0)
+      point(x: -20, y: 10)
+      point(x: -40, y: 0)
+      point(x: -20, y: -10)
     }
+  }
 }
-
 ```
 
 ### Attributes
 
-#### point
+#### Point
 
 `point(x: <integer>, y: <integer>)`
 
-#### size
+#### Size
 
 `sizeMin(width: <integer>, height: <integer>)`
 
@@ -63,18 +60,15 @@ edge aggregation for Klasse.Aggregation {
 
 `size(width: <integer>, height: <integer>)`
 
-#### position
+#### Position
 
-Absolute:
-`position(x: <integer>, y: <integer>)`
+Absolute: `position(x: <integer>, y: <integer>)`
 
-Relative:
-`position(xoffset: <integer>, y: <integer>)`
+Relative: `position(xoffset: <integer>, y: <integer>)`
 
-Predefined:
-`position(predefined: corner|center|edges)`
+Predefined: `position(predefined: corner|center|edges)`
 
-#### anchors
+#### Anchors
 
 `anchors { <position> [...<position>] }`
 
@@ -83,28 +77,27 @@ The position element could be absolute, relative or predefined in this context.
 Example with all attributes:
 ```
 anchors {
-  position(x:3, y:4)
-  position(xoffset:3, y: 10)
-  position(predefined:(corner))
+  position(x: 3, y: 4)
+  position(xoffset: 3, y: 10)
+  position(predefined: (corner))
 }
 ```
 
-#### resizing
+#### Resizing
 
 `resizing(horizontal: <boolean>, vertical: <boolean>, proportional: <boolean>)`
 
-#### curve
+#### Curve
 
 `curve(width: <integer>, height: <integer>)`
 
-#### align
+#### Align
 
 `align(horizontal: <right|center|left>, vertical: <top|middle|bottom>)`
 
+### Geometric Models
 
-## Geometric Models
-
-### Line
+#### Line
 
 A line has two points.
 
@@ -113,12 +106,12 @@ A line has two points.
 Example with all attributes:
 ```
 line {
-  point(x:1, y:4)
-  point(x:3, y:5)
+  point(x: 1, y: 4)
+  point(x: 3, y: 5)
 }
 ```
 
-### Polyline
+#### Polyline
 
 A polyline has two or more points.
 
@@ -127,111 +120,105 @@ A polyline has two or more points.
 Example with all attributes:
 ```
 polyline {
-  point(x:1, y:4)
-  point(x:2, y:4)
-  point(x:1, y:6)
+  point(x: 1, y: 4)
+  point(x: 2, y: 4)
+  point(x: 1, y: 6)
 }
 ```
 
-### Polygon
+#### Polygon
 
-A polygon must have two or more points (and can contain other elements??).
+A polygon must have two or more points (and can contain other elements).
 
 `polygon { [<style>] <point> <point> [...<point>] }`
 
 Example with all attributes:
 ```
 polygon {
-  point(x:1, y:4)
-  point(x:4, y:3)
-  point(x:1, y:2)
+  point(x: 1, y: 4)
+  point(x: 4, y: 3)
+  point(x: 1, y: 2)
 }
 ```
 
+#### Rectangle
 
-### Rectangle
-
-The curve attribute gives rounded corners to this rectangle. All corners has the same curve (see curve attribute).
+The curve attribute gives rounded corners to this rectangle. All corners have the same curve (see curve attribute).
 
 `rectangle { [<style>] [<position>] <size> [<curve>] [<compartment>] [<geometricFigure>] }`
 
 Example with all attributes:
 ```
-rectangle  {
+rectangle {
   style: None
-  position(x:3, y:4)
-  size(width:10, height:15)
+  position(x: 3, y: 4)
+  size(width: 10, height: 15)
   line {
-    point(x:1, y:4)
-    point(x:3, y:5)
+    point(x: 1, y: 4)
+    point(x: 3, y: 5)
   }
 }
 ```
 
-### Ellipse
+#### Ellipse
 
 `ellipse { [<style>] [<position>] <size> [<compartment>] [<geometricFigure>] }`
 
 Example with all attributes:
 ```
 ellipse {
-  position(x:3, y:4)
-  size(width:10, height:15)
+  position(x: 3, y: 4)
+  size(width: 10, height: 15)
   line {
-    point(x:1, y:4)
-    point(x:3, y:5)
+    point(x: 1, y: 4)
+    point(x: 3, y: 5)
   }
 }
 ```
 
-### Textfield
+#### Textfield
 
-`textfield  { [<style>] identifier: <string> [<position>] <size> [<align>] }`
+`textfield { [<style>] identifier: <string> [<position>] <size> [<align>] }`
 
 Example with all attributes:
 ```
-textfield  {
+textfield {
   identifier: id
-  position(x:3, y:4)
-  size(width:10, height:15)
+  position(x: 3, y: 4)
+  size(width: 10, height: 15)
   editable: true
   align(horizontal: right, vertical: middle)
 }
 ```
+
 A non "editable" textfield does not look like a text input but like a label.
 
-### Repeatingbox 
+#### Repeating Box
 
+A repeating box can repeat geomodels.
 
+`repeatingBox { <editable> <for> [<geometricFigure>] }`
 
-`repeatingBox{ <editable> <for> [<geometricFigure>] }`
-
-An repeatingbox can repeat geomodels.
-
-#### Attention, this geomodel is fully implemented, but is not supported by the currently used Jointjs version.
+##### Attention: This geomodel is fully implemented, but not supported by the currently used JointJS version.
 
 Example with all attributes:
-
 ```
 repeatingBox {
-    editable: true
-    for(each: hasMap, as: keyValuePair)
-    
-    rectangle {
+  editable: true
+  for(each: hasMap, as: keyValuePair)
+  rectangle {
+    ...
+    textfield {
       ...
-      textfield {
-        ...
-        identifier: keyValuePair.key
-      }
-      statictext {
-          textBody: “=”
-      }
-      textfield {
-        ...
-        identifier: keyValuePair.value
-      }
+      identifier: keyValuePair.key
+    }
+    statictext {
+      textBody: “=”
+    }
+    textfield {
+      ...
+      identifier: keyValuePair.value
     }
   }
 }
 ```
-
