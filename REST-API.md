@@ -89,6 +89,7 @@ Schema of the REST API response for the parsed Shape DSL.
 
 <details>
 <summary>Definition:</summary>
+
 ```json
 {
   "shapes": {
@@ -237,6 +238,7 @@ Schema of the REST API response for the parsed Shape DSL.
 
 <details>
 <summary>Example:</summary>
+
 ```json
 {
   "shapes": {
@@ -446,6 +448,7 @@ Definition for single geo elements in REST API. Each element contains a unique I
 
 <details>
 <summary>Line:</summary>
+
 ```json
 {
   "startPoint": {
@@ -470,6 +473,7 @@ Definition for single geo elements in REST API. Each element contains a unique I
 
 <details>
 <summary>Polyline:</summary>
+
 ```json
 {
   "points": [
@@ -492,6 +496,7 @@ Definition for single geo elements in REST API. Each element contains a unique I
 
 <details>
 <summary>Polygon:</summary>
+
 ```json
 {
   "points": [
@@ -514,6 +519,7 @@ Definition for single geo elements in REST API. Each element contains a unique I
 
 <details>
 <summary>Rectangle:</summary>
+
 ```json
 {
   "size": {
@@ -538,6 +544,7 @@ Definition for single geo elements in REST API. Each element contains a unique I
 
 <details>
 <summary>RoundedRectangle:</summary>
+
 ```json
 {
   "size": {
@@ -566,6 +573,7 @@ Definition for single geo elements in REST API. Each element contains a unique I
 
 <details>
 <summary>Ellipse:</summary>
+
 ```json
 {
   "size": {
@@ -590,6 +598,7 @@ Definition for single geo elements in REST API. Each element contains a unique I
 
 <details>
 <summary>Statictext:</summary>
+
 ```json
 {
   "text": "StaticString",
@@ -615,6 +624,7 @@ Definition for single geo elements in REST API. Each element contains a unique I
 
 <details>
 <summary>Textfield:</summary>
+
 ```json
 {
   "identifier": "String",
@@ -647,6 +657,7 @@ Definition for single geo elements in REST API. Each element contains a unique I
 
 <details>
 <summary>Compartement:</summary>
+
 ```json
 // Not implemented
 {
@@ -672,6 +683,7 @@ Definition for single geo elements in REST API. Each element contains a unique I
 
 <details>
 <summary>RepeatingBox:</summary>
+
 ```json
 {
   "editable": "Boolean",
@@ -692,6 +704,7 @@ Definition for single geo elements in REST API. Each element contains a unique I
 
 <details>
 <summary>HorizontalLayout:</summary>
+
 ```json
 {
   "childGeoElements": [
@@ -708,6 +721,7 @@ Definition for single geo elements in REST API. Each element contains a unique I
 
 <details>
 <summary>VerticalLayout:</summary>
+
 ```json
 {
   "childGeoElements": [
@@ -728,6 +742,7 @@ Schema of the REST API response for the parsed Diagram DSL.
 
 <details>
 <summary>Definition:</summary>
+
 ```json
 {
   "diagrams": [
@@ -762,6 +777,7 @@ Schema of the REST API response for the parsed Diagram DSL.
 
 <details>
 <summary>Example:</summary>
+
 ```json
 {
   "diagrams": [
