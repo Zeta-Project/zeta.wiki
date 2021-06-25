@@ -1,14 +1,13 @@
-* [GET: /rest/v1/meta-models/:metaModelId/styles](#get-restv1meta-modelsmetamodelidstyle)
-* [GET: /rest/v1/meta-models/:metaModelId/shapes](#get-restv1meta-modelsmetamodelidshape)
-* [GET: /rest/v1/meta-models/:metaModelId/diagrams](#get-restv1meta-modelsmetamodeliddiagram)
+* [GET: /rest/v1/meta-models/:metaModelId/style](#get-metamodel-style)
+* [GET: /rest/v1/meta-models/:metaModelId/shape](#get-metamodel-shape)
+* [GET: /rest/v1/meta-models/:metaModelId/diagram](#get-metamodel-diagram)
 
-## GET: /rest/v1/meta-models/:metaModelId/styles
+## GET Metamodel Style
 
-Schema of the REST-API response for the parsed Style-DSL.
+Schema of the REST API response for the parsed Style DSL.
 
 <details>
 <summary>Definition:</summary>
-
 ```json
 {
   "styles": [
@@ -55,7 +54,6 @@ Schema of the REST-API response for the parsed Style-DSL.
 
 <details>
 <summary>Example:</summary>
-
 ```json
 {
   "styles": [
@@ -80,16 +78,15 @@ Schema of the REST-API response for the parsed Style-DSL.
 
 Color strings are represented as RGBA:
 ```
-color: "rgba(255,255,255,0.5)"
+color: "rgba(255, 255, 255, 0.5)"
 ```
 
-## GET: /rest/v1/meta-models/:metaModelId/shapes
+## GET Metamodel Shape
 
-Schema of the REST-API response for the parsed Shape-DSL.
+Schema of the REST API response for the parsed Shape DSL.
 
 <details>
 <summary>Definition:</summary>
-
 ```json
 {
   "shapes": {
@@ -238,7 +235,6 @@ Schema of the REST-API response for the parsed Shape-DSL.
 
 <details>
 <summary>Example:</summary>
-
 ```json
 {
   "shapes": {
@@ -439,19 +435,15 @@ Schema of the REST-API response for the parsed Shape-DSL.
     ]
   }
 }
-
 ```
-
 </details>
 
-### Geo-Elements
+### Geo Elements
 
-Definition for single Geo-Elements in REST-API.<br>
-Each Element contains a unique ID.
+Definition for single geo elements in REST API. Each element contains a unique ID.
 
 <details>
 <summary>Line:</summary>
-
 ```json
 {
   "startPoint": {
@@ -472,12 +464,10 @@ Each Element contains a unique ID.
   "id": "UniqueID"
 }
 ```
-
 </details>
 
 <details>
 <summary>Polyline:</summary>
-
 ```json
 {
   "points": [
@@ -496,12 +486,10 @@ Each Element contains a unique ID.
   "id": "UniqueID"
 }
 ```
-
 </details>
 
 <details>
 <summary>Polygon:</summary>
-
 ```json
 {
   "points": [
@@ -520,12 +508,10 @@ Each Element contains a unique ID.
   "id": "UniqueID"
 }
 ```
-
 </details>
 
 <details>
 <summary>Rectangle:</summary>
-
 ```json
 {
   "size": {
@@ -546,12 +532,10 @@ Each Element contains a unique ID.
   "id": "UniqueID"
 }
 ```
-
 </details>
 
 <details>
 <summary>RoundedRectangle:</summary>
-
 ```json
 {
   "size": {
@@ -576,12 +560,10 @@ Each Element contains a unique ID.
   "id": "UniqueID"
 }
 ```
-
 </details>
 
 <details>
 <summary>Ellipse:</summary>
-
 ```json
 {
   "size": {
@@ -602,12 +584,10 @@ Each Element contains a unique ID.
   "id": "UniqueID"
 }
 ```
-
 </details>
 
 <details>
 <summary>Statictext:</summary>
-
 ```json
 {
   "text": "StaticString",
@@ -629,12 +609,10 @@ Each Element contains a unique ID.
   "id": "UniqueID"
 }
 ```
-
 </details>
 
 <details>
 <summary>Textfield:</summary>
-
 ```json
 {
   "identifier": "String",
@@ -663,12 +641,10 @@ Each Element contains a unique ID.
   "id": "UniqueID"
 }
 ```
-
 </details>
 
 <details>
 <summary>Compartement:</summary>
-
 ```json
 // Not implemented
 {
@@ -690,12 +666,10 @@ Each Element contains a unique ID.
   "id": "UniqueID"
 }
 ```
-
 </details>
 
 <details>
 <summary>RepeatingBox:</summary>
-
 ```json
 {
   "editable": "Boolean",
@@ -712,12 +686,10 @@ Each Element contains a unique ID.
   "id": "UniqueID"
 }
 ```
-
 </details>
 
 <details>
 <summary>HorizontalLayout:</summary>
-
 ```json
 {
   "childGeoElements": [
@@ -730,12 +702,10 @@ Each Element contains a unique ID.
   "id": "UniqueID"
 }
 ```
-
 </details>
 
 <details>
 <summary>VerticalLayout:</summary>
-
 ```json
 {
   "childGeoElements": [
@@ -750,13 +720,12 @@ Each Element contains a unique ID.
 ```
 </details>
 
-## GET: /rest/v1/meta-models/:metaModelId/diagrams
+## GET Metamodel Diagram
 
-Schema of the REST-API response for the parsed Diagram-DSL.
+Schema of the REST API response for the parsed Diagram DSL.
 
 <details>
 <summary>Definition:</summary>
-
 ```json
 {
   "diagrams": [
@@ -788,9 +757,9 @@ Schema of the REST-API response for the parsed Diagram-DSL.
 }
 ```
 </details>
+
 <details>
 <summary>Example:</summary>
-
 ```json
 {
   "diagrams": [
@@ -821,8 +790,10 @@ Schema of the REST-API response for the parsed Diagram-DSL.
 ```
 </details>
 
-### Definitions for Frontend-Development
+### Definitions for frontend development
+
 **Structure**
+
 * editor
 ```
 - all JointJS (editor) specific JS-Files
@@ -851,4 +822,5 @@ Schema of the REST-API response for the parsed Diagram-DSL.
 - GeoModelGenerator.js
 - GeoModelGenerator.test.js
 ```
-Note: Move tests in a seperate directory after new implementation.
+
+Note: Move the tests in a separate directory after a new implementation.
