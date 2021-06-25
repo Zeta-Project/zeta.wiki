@@ -60,7 +60,7 @@ Nodes represent the instances of entities defined in the concept.
 ```
 
 <details>
-<summary>Definition of a Node:</summary>
+<summary>Definition of a node:</summary>
 
 | Key | Type | Description |
 | ------------- |:-------------:|:-------------:|
@@ -92,7 +92,7 @@ Edges represent the instances of references defined in the concept for specific 
 ```
 
 <details>
-<summary>Definition of an Edge:</summary>
+<summary>Definition of an edge:</summary>
 
 | Key | Type | Description |
 | ------------- |:-------------:|:-------------:|
@@ -113,7 +113,7 @@ The connection between those two areas is made using the name of the attribute. 
 
 #### attributes
 
-"Attributes" defines the properties required for the specific attribute. These can differ from the properties defined in the concept and must therefore be specified individually for each attribute.
+"attributes" defines the properties required for the specific attribute. These can differ from the properties defined in the concept and must therefore be specified individually for each attribute.
 
 ```json
 "attributes": [
@@ -166,8 +166,6 @@ The connection between those two areas is made using the name of the attribute. 
    ]
 }
 ```
-
-A value consists of the following two entries:
 
 <details>
 <summary>Definition of an attribute value:</summary>
