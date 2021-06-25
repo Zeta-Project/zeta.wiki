@@ -28,4 +28,4 @@
 * [Troubleshooting](https://github.com/Zeta-Project/zeta/wiki/Troubleshooting)
 * [Zeta before migration to yFiles](https://github.com/Zeta-Project/zeta/wiki/Zeta-before-migration-to-yFiles)
 * * [Architecture](https://github.com/Zeta-Project/zeta/wiki/Zeta-Architecture)
-* * [Zeta Workflow](https://github.com/Zeta-Project/zeta/wiki/Zeta-Workflow)
+* * [Workflow](https://github.com/Zeta-Project/zeta/wiki/Zeta-Workflow)
