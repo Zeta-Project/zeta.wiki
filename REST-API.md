@@ -8,6 +8,7 @@ Schema of the REST API response for the parsed Style DSL.
 
 <details>
 <summary>Definition:</summary>
+
 ```json
 {
   "styles": [
@@ -54,6 +55,7 @@ Schema of the REST API response for the parsed Style DSL.
 
 <details>
 <summary>Example:</summary>
+
 ```json
 {
   "styles": [
