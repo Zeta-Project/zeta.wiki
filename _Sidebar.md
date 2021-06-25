@@ -21,7 +21,7 @@
 * [REST API](https://github.com/Zeta-Project/zeta/wiki/REST-API)
 * [Exporter for Graphical DSL Instance](https://github.com/Zeta-Project/zeta/wiki/Exporter-for-Graphical-DSL-Instance)
 * [Generator Transformer](https://github.com/Zeta-Project/zeta/wiki/Generator-Transformer)
-* [Examples](https://github.com/Zeta-Project/zeta/wiki/Examples-of-Concept-DSLs)
+* [Example Projects](https://github.com/Zeta-Project/zeta/wiki/Example-Projects)
 * * [Petri Net Example](https://github.com/Zeta-Project/zeta/wiki/Petri-Net-Example)
 * * [State Diagram Example](https://github.com/Zeta-Project/zeta/wiki/State-Diagram-Example)
 #### Further Information
