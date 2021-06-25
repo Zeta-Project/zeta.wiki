@@ -193,7 +193,7 @@ textfield {
 
 A non "editable" textfield does not look like a text input but like a label.
 
-#### Repeating Box
+#### RepeatingBox
 
 A repeating box can repeat geomodels.
 
