@@ -16,6 +16,10 @@ These classes are building the core functionality of the concept editor. JavaScr
 
 ![Zeta Architecture 2](https://github.com/Zeta-Project/zeta/blob/dev/api/wiki/assets/zeta-architecture-2.PNG)
 
+The following illustration shows the yZeta architecture.
+
 ![yZeta Architecture](https://github.com/Zeta-Project/zeta/blob/dev/api/wiki/assets/yzeta-architecture.png)
+
+Lastly, the Zeta frontend architecture is shown in the following figure.
 
 ![Zeta Frontend Architecture](https://github.com/Zeta-Project/zeta/blob/dev/api/wiki/assets/zeta-frontend-architecture.png)
