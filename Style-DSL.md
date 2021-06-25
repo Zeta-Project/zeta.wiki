@@ -1,12 +1,13 @@
 The **Style DSL** is used for the design of elements like CSS.
-* A defined Style can inherit from one or more other styles.
+* A defined style can inherit from one or more other styles.
 * The attribute **description** is required (can also be an empty string). 
 * Colors can be defined as hex-code (e.g. #ff0000) or as color-name (e.g. red).
 
 A style is described with:
 ```
-style <identifier> extends <identifier,identifier> { [Attributes] }
+style <identifier> extends <identifier, identifier> { [attributes] }
 ```
+
 ### Attributes
 | Attribute | Type |
 | ------------- |:-------------:|
@@ -29,7 +30,7 @@ style <identifier> extends <identifier,identifier> { [Attributes] }
 
 ### Example
 ```
-style corperateStyle {
+style corporateStyle {
   background-color = red
   line-color = blue
   line-width = 4
@@ -41,7 +42,8 @@ style corperateStyle {
   font-bold = false
 }
 ```
-### Example with all supported attributes inlcuding Style inheritance
+
+### Example with all supported attributes including style inheritance
 ```
 style X extends Y, Z {
   description = "Style for a connection between an interface and its implementing class"
