@@ -8,4 +8,4 @@ sudo apt-add-repository "deb http://de.archive.ubuntu.com/ubuntu/ bionic univers
 
 ### IntelliJ sbt project "api" import
 
-Check that the "project" module is the source root. In some cases IntelliJ defines the server module to it. In this case it can help to delete all /target folders in the api project, to detach the sbt project in "sbt view" and to import the sbt project again (sometimes it can help to restart IntelliJ first and to follow the suggestion for importing).
+Check that the "project" module is the source root. In some cases IntelliJ defines the server module to it. In this case it can help to delete all "target" folders in the api project, to detach the sbt project in "sbt view" and to import the sbt project again (sometimes it can help to restart IntelliJ first and to follow the suggestion for importing).
