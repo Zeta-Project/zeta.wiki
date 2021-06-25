@@ -20,6 +20,6 @@ The following illustration shows the yZeta architecture.
 
 ![yZeta Architecture](https://github.com/Zeta-Project/zeta/blob/dev/api/wiki/assets/yzeta-architecture.png)
 
-Lastly, the Zeta frontend architecture is shown in the following figure.
+Lastly, the Zeta frontend architecture is shown in the figure below.
 
 ![Zeta Frontend Architecture](https://github.com/Zeta-Project/zeta/blob/dev/api/wiki/assets/zeta-frontend-architecture.png)
