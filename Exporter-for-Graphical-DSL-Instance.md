@@ -1,15 +1,15 @@
 ## General
-The data schema described here is expected for the transfer of an instance of the GraphicalDSL instance from the frontend to the backend. <br>
+The data schema described here is expected for the transfer of an instance of the graphical DSL instance from the frontend to the backend.
 
 ## Graphical DSL Instance
-The model used for the generation is then filled from this predefined data structure in the backend. The data to be transported is read from the UI state of the JointJs framework used in the frontend. <br>
+The model used for the generation is then filled from this predefined data structure in the backend. The data to be transported is read from the UI state of the JointJS framework used in the frontend.
 
-## Exporter structure
-Basically, the data is transmitted in a JSON format, which has the in Basic structure defined entities at the top level.
+## Exporter Structure
+Basically, the data is transmitted in a JSON format, which has the in basic structure defined entities at the top level.
 
-### Basic structure
+### Basic Structure
 
-Definition of the top level of the GraphicalDSL instance.
+Definition of the top level of the graphical DSL instance.
 
 ```json
 {
@@ -35,12 +35,11 @@ Definition of the top level of the GraphicalDSL instance.
 | attributes | Empty list | Deprecated data structures |
 | methods | empty list | Deprecated data structures |
 | uiState | JSON structure | Actually: Empty. In Future: The UI state of the (yFiles) graph |
-
 </details>
 
-#### Deprecated data structures
+#### Deprecated Data Structures
 
-At the highest level, the definitions of enums, attributes and methods are no longer supported by the back end. However, since the model in the backend still expects the entities, an empty placeholder must also be passed.<br>
+At the highest level, the definitions of enums, attributes and methods are no longer supported by the backend. However, since the model in the backend still expects the entities, an empty placeholder must also be passed.
 
 ### Nodes
 
@@ -108,13 +107,13 @@ Edges represent the instances of references defined in the concept for specific 
 
 ### Attributes
 
-The definition of an attribute is divided into two areas. On the one hand, attributes defines the properties of an attribute, while attributeValues stores the values belonging to the respective attributes.
+The definition of an attribute is divided into two areas. On the one hand, "attributes" defines the properties of an attribute, while "attributeValues" stores the values belonging to the respective attributes.
 
-The connection between the two areas is made using the name of the attribute. The name is defined in attributes and used as a key in attributeValues. These must match.
+The connection between those two areas is made using the name of the attribute. The name is defined in "attributes" and used as a key in "attributeValues". These must match.
 
 #### attributes
 
-Attributes defines the properties required for the specific attribute. These can differ from the properties defined in the concept and must therefore be specified individually for each attribute.
+"Attributes" defines the properties required for the specific attribute. These can differ from the properties defined in the concept and must therefore be specified individually for each attribute.
 
 ```json
 "attributes": [
@@ -136,9 +135,8 @@ Attributes defines the properties required for the specific attribute. These can
 ]
 ```
 
-
 <details>
-<summary>Definition on an Attribute:</summary>
+<summary>Definition of an attribute:</summary>
 
 | Key | Type | Description |
 | ------------- |:-------------:|:-------------:|
@@ -154,10 +152,9 @@ Attributes defines the properties required for the specific attribute. These can
 | transient | Boolean | Deprecated propertie |
 </details>
 
-
 #### attributeValues
 
-An attributeVvalue is defined by the name of the attribute that contains an list of values. Each value must define the type of the attribute again in addition to the actual value. Regardless of whether the 'Mulitline' property of the attribute is set or not, a list of attributes is always expected.
+"attributeValues" is defined by the name of the attribute that contains a list of values. Each value must define the type of the attribute again in addition to the actual value. Regardless of whether the multiline property of the attribute is set or not, a list of attributes is always expected.
 
 ```json
 "attributeValues": {
@@ -173,7 +170,7 @@ An attributeVvalue is defined by the name of the attribute that contains an list
 A value consists of the following two entries:
 
 <details>
-<summary>Definition of an attributeValue:</summary>
+<summary>Definition of an attribute value:</summary>
 
 | Key | Type | Description |
 | ------------- |:-------------:|:-------------:|
@@ -181,15 +178,14 @@ A value consists of the following two entries:
 | type | String | Type of the Attribute |
 </details>
 
-An attribute always returns a list of values, regardless of whether mulitline is set in the properties or not.
+An attribute always returns a list of values, regardless of whether multiline is set in the properties or not.
 
-The type information is defined both in attributes and in AttributeValue, which leads to redundancy. Therefore, care should be taken to always use the same type. Or it is recommended to resolve this redundancy in the future.
+The type information is defined both in "attributes" and in "attributeValues", which leads to redundancy. Therefore, care should be taken to always use the same type. Or it is recommended to resolve this redundancy in the future.
 
 ## Example
 
-
 <details>
-<summary>Example</summary>
+<summary>Example:</summary>
 
 ```json
 {
@@ -297,5 +293,4 @@ The type information is defined both in attributes and in AttributeValue, which 
   "methods": []
 }
 ```
-
 </details>
