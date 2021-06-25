@@ -137,7 +137,6 @@ style labelStyle {
    description = "Style for label"
    background-color = white
 }
-
 ```
 
 ## Diagram DSL
@@ -154,14 +153,15 @@ diagram petriNet {
 
 ## Model Instance Editor Examples
 
-### Example 1: tank process
+### Example 1: Tank Process
 
 ![Petri Net Model Instance Editor Example 1](https://github.com/Zeta-Project/zeta/blob/dev/api/wiki/petrinet-example.PNG)
 
-### Example 2: Beer bottle filling line
-[Source](http://www.informatikdidaktik.de/HyFISCH/Informieren/Nebenlaeufigkeit/PetriNetze.pdf)
-![Petri Net Model Instance Editor Example 2](https://github.com/Zeta-Project/zeta/blob/dev/api/wiki/petrinet-example2.PNG)
+### Example 2: Beer Bottle Filling Line
 
-### Example 3: colored Petrinet
+![Petri Net Model Instance Editor Example 2](https://github.com/Zeta-Project/zeta/blob/dev/api/wiki/petrinet-example2.PNG)
+[Source](http://www.informatikdidaktik.de/HyFISCH/Informieren/Nebenlaeufigkeit/PetriNetze.pdf)
+
+### Example 3: Colored Petri Net
 
 ![Petri Net Model Instance Editor Example 3](https://github.com/Zeta-Project/zeta/blob/dev/api/wiki/petrinet-example3.png)
