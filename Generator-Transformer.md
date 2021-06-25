@@ -1,6 +1,6 @@
 ## Basic Generator
 
-The Basic Generator is a simple implementation of a Transformer and is used as default on new generators.
+The basic generator is a simple implementation of a transformer and is used as default on new generators.
 
 ```scala
 class MyTransformer() extends Transformer {
