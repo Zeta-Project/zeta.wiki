@@ -1,1 +1,1 @@
-In the `project-example` folder you can find some examples of concept dsls.
+In the `project-examples` folder you can find some examples of Zeta projects with usage of all DSLs.
